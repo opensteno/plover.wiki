@@ -134,7 +134,7 @@ If you are running a packaged version of Plover like what is installed from the 
 plover -s plover_plugins install -e /path/to/plugin/directory
 ```
 
-On Windows you will need to use `plover_console.exe` instead of `plover.exe`. Note that what is exposed through that interface is essentially the `pip` command, so the `-e` in the example is the "editable" flag for `pip` which lets you just restart Plover to see your changes rather than having to reinstall the plugin each time. That means you also have the freedom to install plugins from local filepaths, from git, etc. as you would install any Python package with `pip`.
+On Windows you will need to use `plover_console.exe` instead of `plover.exe`. Note that what is exposed through that interface is essentially the `pip` command, so the `-e` in the example is the "editable" flag for `pip` which lets you just restart Plover to see your changes rather than having to reinstall the plugin each time. That means you also have the freedom to install plugins from local file paths, from git, etc. as you would install any Python package with `pip`.
 
 If you are running Plover from source instead, Plover will be using whatever Python environment you execute Plover from. You can still use the above command if plover is in the PATH of the environment you're running from and you've already installed the [plugin manager](https://github.com/benoit-pierre/plover_plugins_manager) into your environment, otherwise you would just use `pip` commands like normal to install your plugin into the Python environment you're using:
 
@@ -148,7 +148,7 @@ Once you've finished testing your plugin works as expected, you're ready to publ
 
 Those guidelines up front:
 * Your plugin's name as defined in your setup files should start with `plover-` to avoid clashing with general Python package namespaces
-* Your plugin must define one of its keywords to be `plover_plugin` as this is how the plugin manager finds it on PyPI
+* Your plugin's setup files must define one of its keywords to be `plover_plugin` as this is how the plugin manager finds it on PyPI
 * Your plugin's setup files must define its long_description as a file in .rst format; if you use another format like .md the plugin manager may not display the README as expected
 * Your plugin should only use features that the distributed version of Plover supports in order to prevent errors for end users; that version can be verified by looking at Plover's setup files
 
@@ -161,6 +161,6 @@ python setup.py sdist bdist_wheel
 twine upload dist/*
 ```
 
-See its documentation for more information on how to install it and set it up. You don't need to publish to Test PyPI as it suggests unless you want to as part of your workflow. One thing to note about twine is it will automatically convert your `plover_x_name` snake case name for your plugin into a `plover-x-name` hyphenated name.
+See its documentation for more information on how to install it and set it up. You don't need to publish to Test PyPI as it suggests unless you want to as part of your workflow. One thing to note about twine is it will automatically convert your `plover_x_name` snake case name for your plugin into a `plover-x-name` hyphenated name for the package it uploads.
 
 Once published, your plugin will appear in the plugin manager anywhere from right away to a few hours later depending on end user caching. If you make updates to your plugin and need to publish that, just make sure to bump the version in your setup files and otherwise the steps are exactly the same.
