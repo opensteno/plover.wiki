@@ -128,7 +128,7 @@ class Main:
         pass
 
     def start(self) -> None:
-        # Called to start the extension or the user enables the extension.
+        # Called to start the extension or when the user enables the extension.
         # It can be used to start a new thread for example.
         pass
 
