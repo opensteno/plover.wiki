@@ -90,7 +90,7 @@ class ExampleDictionary(StenoDictionary):
 
     def __load(self, filename: str) -> None:
         # If you are not maintaing your own state format, self.update is usually
-        # called here to add strokes / definitions to the dictionary state
+        # called here to add strokes / definitions to the dictionary state.
         pass
 
     def __save(self, filename: str) -> None:
@@ -99,6 +99,44 @@ class ExampleDictionary(StenoDictionary):
 ```
 
 ### plover.extension
+
+Extension plugins are used to execute arbitrary code. They are started when Plover starts and can be enabled or disabled in the Plover Configure -> Plugins menu. They are ideal for background processes that should run concurrently to the main stenography engine but can be used to perform one-time actions as well.
+
+Examples:
+* [plover_websocket_server](https://github.com/nsmarkop/plover_websocket_server)
+* [plover_focus_track](https://github.com/benoit-pierre/plover/blob/extension_focus_track/plover/extension/focus_track.py)
+
+#### API
+
+setup.cfg:
+
+```ini
+...
+[options.entry_points]
+plover.extension =
+    example_extension = plover_example_extension.main:Main
+...
+```
+
+plover_example_extension/main.py:
+
+```python
+...
+class Main:
+    def __init__(self, engine: plover.engine.StenoEngine) -> None:
+        # Called once to initialize an instance which lives until Plover exits.
+        pass
+
+    def start(self) -> None:
+        # Called to start the extension or the user enables the extension.
+        # It can be used to start a new thread for example.
+        pass
+
+    def stop(self) -> None:
+        # Called when Plover exits or the user disables the extension.
+        pass
+    ...
+```
 
 ### plover.gui
 
