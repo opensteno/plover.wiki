@@ -144,9 +144,9 @@ pip install -e /path/to/plugin/directory
 
 ### Publishing
 
-Once you've finished testing your plugin works as expected, you're ready to publish it to be installed by other users that are not developers. This is done by uploading your package to [PyPI, the Python Package Index](https://pypi.org/) with some conditions around it.
+Once you've finished testing your plugin works as expected, you're ready to publish it to be installed by other users that are not developers. This is done by uploading your package to [PyPI, the Python Package Index](https://pypi.org/) with some guidelines around it.
 
-Those conditions up front:
+Those guidelines up front:
 * Your plugin's name as defined in your setup files should start with `plover-` to avoid clashing with general Python package namespaces
 * Your plugin must define one of its keywords to be `plover_plugin` as this is how the plugin manager finds it on PyPI
 * Your plugin's setup files must define its long_description as a file in .rst format; if you use another format like .md the plugin manager may not display the README as expected
