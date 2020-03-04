@@ -1,5 +1,3 @@
-# Plugins
-
 Plugins can be made for Plover to extend its functionality in various ways, from the tools available in the GUI to the types of dictionaries supported. They are available starting from Plover version 4.0.
 
 ## How to Install Plugins
