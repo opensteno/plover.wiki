@@ -154,6 +154,48 @@ class Main:
 
 ### plover.meta
 
+Meta plugins are used for defining custom formatting actions that get added to the translator. Unlike commands, meta plugins have access to the previously translated text so they can be used for manipulating the stenography translation process.
+
+Examples:
+
+* [plover_merge_words](https://github.com/morinted/plover_merge_words)
+* [plover_retro_quotes](https://github.com/arxanas/plover_retro_quotes)
+* [plover_last_translation](https://github.com/nsmarkop/plover_last_translation)
+
+#### API
+
+The following would be for a new meta called "example_meta".
+
+setup.cfg:
+
+```ini
+...
+[options.entry_points]
+plover.meta =
+    example_meta = plover_example_meta.meta:example
+...
+```
+
+plover_example_meta/meta.py:
+
+```python
+def example(context: plover.formatting._Context, argument: str) -> plover.formatting._Action:
+    ...
+```
+
+The string argument is optional, and if not provided by the stroke definition after a `:` will always be sent as `''`.
+
+You will want to use either `context.new_action()` or `context.copy_last_action()` as the basis for your output value. See the source code for the various properties around an action that can be set or modified. To access the previously translated text, you can call `context.last_*` methods.
+
+Dictionary format:
+
+```json
+{
+    "S-": "{:example_meta:argument}",
+    "T-": "{:example_meta}"
+}
+```
+
 ### plover.system
 
 ## Development Workflow
