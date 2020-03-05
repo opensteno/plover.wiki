@@ -306,7 +306,7 @@ NUMBERS: Dict[str, str] = {}
 # this is not strictly required and can just be '' since the undo macro has been
 # implemented which allows dictionary entries to be defined as the undo stroke:
 # https://github.com/openstenoproject/plover/wiki/Dictionary-Format#undo--delete-last-stroke
-UNDO_STROKE_STENO: str = "*"
+UNDO_STROKE_STENO: str = '*'
 
 # A list of regex input -> regex output rules for orthography. For example, in English
 # +ly, artistic + ly = artistically is defined as: (r'^(.*[aeiou]c) \^ ly$', r'\1ally')
@@ -346,7 +346,7 @@ KEYMAPS: Dict[str, Dict[str, Union[str, Tuple[str, ...]]]] = {
 
 # The path to your default dictionaries. Note it's not an actual folder path, but
 # is sort of a relative one similar to paths defined in setup files (but different)
-DICTIONARIES_ROOT: str = "asset:plover_example_system:dictionaries"
+DICTIONARIES_ROOT: str = 'asset:plover_example_system:dictionaries'
 
 # The filenames of files in DICTIONARIES_ROOT that are the default dictionaries.
 # Note that they will appear to the user in the order / priority they appear here.
@@ -363,8 +363,8 @@ DICTIONARIES_ROOT: str = "asset:plover_example_system:dictionaries"
 # copies or otherwise added dictionaries to the system themselves. There is
 # currently no good way to handle this sort of dictionary versioning in Plover
 DEFAULT_DICTIONARIES: Tuple[str, ...] = (
-    "plover_example_system_other_stuff.json",
-    "plover_example_system_main.json",
+    'plover_example_system_other_stuff.json',
+    'plover_example_system_main.json',
 )
 ```
 
