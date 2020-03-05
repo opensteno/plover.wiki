@@ -14,6 +14,8 @@ Much of Plover's built-in functionary is actually implemented via this plugin ar
 
 The following is each type of plugin available to develop in the packaged version of Plover and their relevant technical information.
 
+Some examples are given for each type of plugin, but also check out the setup files in the [main Plover repository](https://github.com/openstenoproject/plover) to find a bunch of plugins built into the release.
+
 ### plover.command
 
 Command plugins are used for executing arbitrary logic in response to a stroke. The logic can interact with the stenography engine itself but can also do completely separate tasks. It is not recommended to use command plugins to manipulate the stenography translation process as other plugin types are generally more suited for that.
@@ -104,6 +106,7 @@ Extension plugins are used to execute arbitrary code. They are started when Plov
 
 Examples:
 * [plover_websocket_server](https://github.com/nsmarkop/plover_websocket_server)
+* [plover_auto_reconnect_machine](https://github.com/tschulte/plover_auto_reconnect_machine)
 * [plover_focus_track](https://github.com/benoit-pierre/plover/blob/extension_focus_track/plover/extension/focus_track.py)
 
 #### API
@@ -152,15 +155,61 @@ class Main:
 
 ### plover.macro
 
+Macro plugins are used for defining strokes that add translations to or modify translations in the translator based on existing state. Unlike commands, macro plugins have access to the entire translator object used by the engine to go from strokes to translations and are meant for manipulating the stenography translation process.
+
+**TODO: Probably improve the description of the use cases here, especially meta vs. macro.**
+
+Examples:
+
+* [plover_last_translation](https://github.com/nsmarkop/plover_last_translation)
+* [plover_agnostic_toggle](https://github.com/stenoshrink/plover_agnostic_toggle)
+
+#### API
+
+The following would be for a new macro called "example_macro".
+
+setup.cfg:
+
+```ini
+...
+[options.entry_points]
+plover.macro =
+    example_macro = plover_example_macro.macro:example
+...
+```
+
+plover_example_macro/macro.py:
+
+```python
+def example(translator: plover.translation.Translator, stroke: plover.translation.Stroke, argument: str) -> None:
+    ...
+```
+
+The string argument is optional, and if not provided by the stroke definition after a `:` will always be sent as `''`.
+
+Through the use of `translator.get_state().translations` you can access the previously translated entries. You can undo translations using `translator.untranslate_translation(...)` and you can apply new translations onto the translator using `translator.translate_translation(...)`.
+
+Dictionary format:
+
+```json
+{
+    "S-": "{=example_macro:argument}",
+    "T-": "{=example_macro}"
+}
+```
+
 ### plover.meta
 
-Meta plugins are used for defining custom formatting actions that get added to the translator. Unlike commands, meta plugins have access to the previously translated text so they can be used for manipulating the stenography translation process.
+Meta plugins are used for defining strokes that create custom formatting actions that get added to the translator. Unlike commands, meta plugins have access to the previously translated text via the formatter that maps translations to actions so they can be used for manipulating the stenography translation process.
+
+**TODO: Probably improve the description of the use cases here, especially meta vs. macro.**
 
 Examples:
 
 * [plover_merge_words](https://github.com/morinted/plover_merge_words)
 * [plover_retro_quotes](https://github.com/arxanas/plover_retro_quotes)
 * [plover_last_translation](https://github.com/nsmarkop/plover_last_translation)
+* [plover_retro_text_transform](https://github.com/nimble0/plover_retro_text_transform)
 
 #### API
 
