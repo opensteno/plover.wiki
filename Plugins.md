@@ -247,6 +247,131 @@ Dictionary format:
 
 ### plover.system
 
+System plugins are used to define stenography key layouts. If you want to modify steno order, add new keys, remove keys, rename keys, change how orthography rules work, and more then you can define a new system to do so. Once installed, users can change their system in the Plover -> Configure -> System menu.
+
+Examples:
+
+* [plover_midi4text](https://github.com/nsmarkop/plover_midi4text)
+* [plover_palantype](https://github.com/morinted/plover_palantype)
+* [plover_michela](https://github.com/benoit-pierre/plover_michela)
+* [plover_korean](https://github.com/nsmarkop/plover_korean)
+
+#### API
+
+The following would be for a new system called "Example System".
+
+setup.cfg:
+
+```ini
+...
+[options]
+include_package_data = True
+...
+[options.entry_points]
+plover.system =
+    Example System = plover_example_system.system
+...
+```
+
+MANIFEST.in:
+
+```txt
+include plover_example_system/dictionaries/*
+```
+
+Without the MANIFEST file and `include_package_data` in your setup files, your dictionaries may not be properly copied into your build when you go to distribute the plugin.
+
+plover_example_system/system.py:
+
+```python
+...
+# The keys in your system, defined in steno order
+KEYS: Tuple[str, ...] = ('S-', 'T-' '*', '-D', '-Z')
+
+# Keys that serve as an implicit hypen between the two sides of a stroke
+IMPLICIT_HYPHEN_KEYS: Tuple[str, ...] = ('T-', '*', '-D')
+
+# Singular keys that are defined with suffix strokes in the dictionary to allow for folding
+# them into a stroke without an explicit definition, like -G as {^ing} for English
+SUFFIX_KEYS: Tuple[str, ...] = ('-Z')
+
+# The key in KEYS that serves as the "number key" like # in English
+NUMBER_KEY: Optional[str] = None
+
+# A mapping of keys in KEYS to "number" aliases. For example, 'S-': '1-' in English
+# means a stroke containing the NUMBER_KEY, '#', and 'S-' can be written as '1-'
+NUMBERS: Dict[str, str] = {}
+
+# The stroke to undo the last stroke. It can be multiple keys. As of Plover 4.0,
+# this is not strictly required and can just be '' since the undo macro has been
+# implemented which allows dictionary entries to be defined as the undo stroke:
+# https://github.com/openstenoproject/plover/wiki/Dictionary-Format#undo--delete-last-stroke
+UNDO_STROKE_STENO: str = "*"
+
+# A list of regex input -> regex output rules for orthography. For example, in English
+# +ly, artistic + ly = artistically is defined as: (r'^(.*[aeiou]c) \^ ly$', r'\1ally')
+ORTHOGRAPHY_RULES: List[Tuple[str, str]] = []
+
+# When a suffix is being added to a word, these aliases are added to the candidate list
+# of options for the resulting word. Can be used for similar / interchangable suffixes
+# to have an orthography rule found in the word list without being exactly the same.
+# For example, in English 'able' is mapped to 'ible'
+ORTHOGRAPHY_RULES_ALIASES: Dict[str, str] = {}
+
+# Name of a file containing words that can be used to resolve the orthography ambiguity
+# when applying suffixes. Suffixes for words will be looked up against the word list
+# along with their aliases to find a match before just applying a suffix directly.
+# The format of a line in the file is:
+# word number
+# Where number is an integer that sorts possible matches for priority.
+# This file must be found in plover.oslayer.config's CONFIG_DIR or ASSETS_DIR to work
+ORTHOGRAPHY_WORDLIST: Optional[str] = 'american_english_words.txt'
+
+# The default key mappings for machine plugins to your system's keys.
+# You can define mappings for 0 to many machines, and it is not required that
+# the user actually have a plugin installed for the corresponding machine
+KEYMAPS: Dict[str, Dict[str, Union[str, Tuple[str, ...]]]] = {
+    'Keyboard': {
+        'S-'        : ('a', 'q'),
+        'T-'        : 'w',
+        '*'         : ('t', 'g', 'y', 'h'),
+        '-D'        : '[',
+        '-Z'        : '\'',
+        'arpeggiate': 'space',
+
+        # Suppress adjacent keys to prevent miss-strokes
+        'no-op'     : ('z', 'x', 'b', ',', '.', '/', ']', '\\'),
+    },
+}
+
+# The path to your default dictionaries. Note it's not an actual folder path, but
+# is sort of a relative one similar to paths defined in setup files (but different)
+DICTIONARIES_ROOT: str = "asset:plover_example_system:dictionaries"
+
+# The filenames of files in DICTIONARIES_ROOT that are the default dictionaries.
+# Note that they will appear to the user in the order / priority they appear here.
+# They do not have to be .json format, but if they are other formats you should
+# make sure your plugin has an install dependency on the other plugin providing
+# support for the dictionary format you are using
+
+# ONE OF THE MOST IMPORTANT THINGS! is that you prefix your default dictionaries
+# with something specific to your system. If you just call one 'main.json' Plover
+# will mess up and load the English system's 'main.json' dictionary for example
+
+# Another thing to note is that updating these dictionary files and pushing out
+# an update will not necessarily update a user's dictionary if they have made
+# copies or otherwise added dictionaries to the system themselves. There is
+# currently no good way to handle this sort of dictionary versioning in Plover
+DEFAULT_DICTIONARIES: Tuple[str, ...] = (
+    "plover_example_system_other_stuff.json",
+    "plover_example_system_main.json",
+)
+```
+
+Note that there are a lot of possible fields in a system plugin. You must set them all to something but you don't necessarily have to set them to something meaningful, as shown above, so they can be pretty straightforward.
+
+Since it is a Python file rather than purely declarative you can run code for logic as needed but Plover will try to directly access all of these fields which does not leave much room for that. However, it does mean that if for example you wanted to make a slight modification on the standard English system to add a key, you could import it and set your system's fields to its fields as desired with changes to KEYS only; or, you could make a base system class that you import and expand with slightly different values in the various fields for multiple system plugins like Michela does for Italian.
+
 ## Development Workflow
 
 ### Starting Development
