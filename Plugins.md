@@ -157,6 +157,8 @@ Plugins of this type are only available when the Qt GUI is being used.
 Examples:
 * [plover_wpm_meter](https://github.com/arxanas/plover_wpm_meter)
 * [plover_layout_display](https://github.com/morinted/plover_layout_display)
+* [plover_plugins_manager](https://github.com/benoit-pierre/plover_plugins_manager)
+* [plover_dictionary_builder](https://github.com/morinted/plover_dictionary_builder)
 * [spectra_analyzer](https://github.com/fourshade/spectra_lexer)
 
 #### API
