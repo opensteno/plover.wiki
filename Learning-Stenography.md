@@ -20,7 +20,7 @@ in order to use that workflow to get the table of contents updated. I think in t
 
 ## Overview
 
-* Start learning stenography theory for free. See the [Stenography theory](#stenograph-theory) section.
+* Start learning stenography theory for free. See the [Stenography theory](#stenography-theory) section.
 * Practice writing using stenography through drills and exercises. See the [Practice writing using stenography](#practice-writing-using-stenography) section.
 * Learn extra tools to assist you along the journey. See the [tools](#tools) section.
 * Learn common terminology that comes up in steno materials. See this Wiki's [[Glossary]].
