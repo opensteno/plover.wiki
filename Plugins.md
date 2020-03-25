@@ -251,6 +251,101 @@ All of the above assumes that plover_example_tool/resources/ will be where your 
 
 ### plover.machine
 
+Machine plugins are used to support new input protocols, such the serial input from various professional stenography machines or even MIDI keyboards.
+
+Examples:
+
+* [plover_treal](https://github.com/morinted/plover-treal)
+* [plover_midi](https://github.com/benoit-pierre/plover_midi)
+* [plover_procat](https://github.com/openstenoproject/plover/blob/master/plover/machine/procat.py)
+* [plover_geminipr](https://github.com/openstenoproject/plover/blob/master/plover/machine/geminipr.py)
+
+#### API
+
+The following would be for a new machine called "Example Machine"
+
+setup.cfg:
+
+```
+...
+[options.entry_points]
+plover.machine =
+    Example Machine = plover_example_machine.main:ExampleMachine
+...
+```
+
+plover_example_machine/main.py:
+
+```python
+from typing import Any, Callable, Dict, Tuple
+
+from plover.machine.base import ThreadedStenotypeBase
+
+
+class ExampleMachine(ThreadedStenotypeBase):
+    """This is an example machine."""
+
+    # The keys on the machine, separated by whitespace
+    KEYS_LAYOUT: str = '0 1 2 3 4 5 6 7 8 9 10'
+ 
+    def __init__(self, params: Dict[str, Any]) -> None:
+        super().__init__()
+        
+        # Store the parameters for whatever is needed during runtime
+        # if you have any provided by a machine_option plugin's config
+        self._params = params
+
+    def run(self) -> None:
+        self._ready()
+
+        # You can loop over self.finished.isSet() instead of waiting for a 1 second timeout
+        # or have any other condition here, but this will be the main place to listen to
+        # your machine input and construct / notify about stroke input
+        while not self.finished.wait(1):
+            self._notify(self.keymap.keys_to_actions(['1']))
+
+    def start_capture(self) -> None:
+        """Begin listening for output from the machine."""
+        # The super class implementation by default starts the `run` method in a new thread.
+        # You likely don't need to write this function if using ThreadedStenotypeBase
+ 
+        super().start_capture()
+
+    def stop_capture(self) -> None:
+        """Stop listening for output from the machine."""
+        # The super class implementation by default sets the self.finished threading.Event object
+        # then waits for the thread to finish. The `run` method must stop when the event is set.
+        # You likely don't need to write this function if using ThreadedStenotypeBase
+    
+        super().stop_capture()
+
+    @classmethod
+    def get_option_info(cls) -> Dict[str, Tuple[Any, Callable[[Any], Any]]]:
+        """Get the default options for this machine."""
+        # Value format: [0]: default value, [1]: conversion function to convert your value into a single usable value.
+        # The values can be configured by an end user with a machine_option plugin
+
+        return {
+            'option 1': ('default for option 1', str),
+            'option 2': ('default for option 2', str),
+        }
+...
+```
+
+
+There are 4 methods that can be called to inform Plover about the machine status: `_stopped`, `_initializing`, `_ready`, `_error`.
+
+The `_notify` method should be called whenever a stroke is received. It takes a set of key names in the current system (it's possible to convert from machine key names to system key names (actions) with `self.keymap.keys_to_actions` function) and then tells the steno engine the key input that just occurred.
+
+There are 3 ways to configure the keymap:
+
+* Add an entry for the machine in a system plugin's default bindings definition (`KEYMAPS` variable)
+* The user can manually set the configuration in the Plover -> Configure -> Machine tab, if a machine_option plugin is available for the machine type
+* Define a class variable `KEYMAP_MACHINE_TYPE`, which means that the default configuration is the same as the default configuration of the specified machine. [Example](https://github.com/openstenoproject/plover/blob/f4e45364fc5f58745c459f878d13ec6442497f46/plover/machine/procat.py#L33)
+
+The example shown uses the `ThreadedStenotypeBase` class as it is the most common use case, but you can build machine plugins off of the `StenotypeBase`, `SerialStenotypeBase`, or other classes depending on your needs.
+
+
 ### plover.macro
 
 Macro plugins are used for defining strokes that add translations to or modify translations in the translator based on existing state. Unlike commands, macro plugins have access to the entire translator object used by the engine to go from strokes to translations and are meant for manipulating the stenography translation process.
