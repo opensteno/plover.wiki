@@ -342,7 +342,7 @@ The `_notify` method should be called whenever a stroke is received. It takes a 
 There are 3 ways to configure the keymap:
 
 * Add an entry for the machine in a system plugin's default bindings definition (`KEYMAPS` variable)
-* The user can manually set the configuration in the Plover -> Configure -> Machine tab, if a machine_option plugin is available for the machine type
+* The user can manually set the keymap in the Plover -> Configure -> Machine tab, along with any other additional configuration if a machine_option plugin is available for the machine type
 * Define a class variable `KEYMAP_MACHINE_TYPE`, which means that the default configuration is the same as the default configuration of the specified machine. [Example](https://github.com/openstenoproject/plover/blob/f4e45364fc5f58745c459f878d13ec6442497f46/plover/machine/procat.py#L33)
 
 The example shown uses the `ThreadedStenotypeBase` class as it is the most common use case, but you can build machine plugins off of the `StenotypeBase`, `SerialStenotypeBase`, or other classes depending on your needs.
