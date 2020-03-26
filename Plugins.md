@@ -16,6 +16,8 @@ The following is each type of plugin available to develop in the packaged versio
 
 Some examples are given for each type of plugin, but also check out the setup files in the [main Plover repository](https://github.com/openstenoproject/plover) to find a bunch of plugins built into the release.
 
+**TODO: Document the base engine's hooks, or at least point to the code for them, for extension and GUI plugins**
+
 ### plover.command
 
 Command plugins are used for executing arbitrary logic in response to a stroke. The logic can interact with the stenography engine itself but can also do completely separate tasks. It is not recommended to use command plugins to manipulate the stenography translation process as other plugin types are generally more suited for that.
@@ -89,14 +91,14 @@ from plover.steno_dictionary import StenoDictionary
 
 class ExampleDictionary(StenoDictionary):
     # See the base class for details on what is available here. The basics are that
-    # __load is called during initialization and __save is called after an edit.
+    # _load is called during initialization and _save is called after an edit.
 
-    def __load(self, filename: str) -> None:
+    def _load(self, filename: str) -> None:
         # If you are not maintaing your own state format, self.update is usually
         # called here to add strokes / definitions to the dictionary state.
         pass
 
-    def __save(self, filename: str) -> None:
+    def _save(self, filename: str) -> None:
         pass
     ...
 ```
@@ -266,7 +268,7 @@ The following would be for a new machine called "Example Machine"
 
 setup.cfg:
 
-```
+```ini
 ...
 [options.entry_points]
 plover.machine =
@@ -292,13 +294,13 @@ class ExampleMachine(ThreadedStenotypeBase):
         super().__init__()
         
         # Store the parameters for whatever is needed during runtime
-        # if you have any provided by a machine_option plugin's config
+        # if you have any provided by or stored in the config
         self._params = params
 
     def run(self) -> None:
         self._ready()
 
-        # You can loop over self.finished.isSet() instead of waiting for a 1 second timeout
+        # You can loop over self.finished.is_set() instead of waiting for a 1 second timeout
         # or have any other condition here, but this will be the main place to listen to
         # your machine input and construct / notify about stroke input
         while not self.finished.wait(1):
