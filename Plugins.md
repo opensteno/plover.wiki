@@ -90,8 +90,13 @@ plover_example_dictionary/dictionary.py:
 from plover.steno_dictionary import StenoDictionary
 
 class ExampleDictionary(StenoDictionary):
-    # See the base class for details on what is available here. The basics are that
-    # _load is called during initialization and _save is called after an edit.
+    # The basics are that _load is called during initialization to pull your dictionary
+    # file format into memory and _save is called after an edit for you to implement
+    # saving to your dictionary file format. If you are not relying on the typical way
+    # StenoDictionary stores entries in memory as part of your _load implementation,
+    # such as what plover_python_dictionary does, you may need to re-implement more parts
+    # of the base class like get, while making sure LONGEST_KEY and similar essential state
+    # is set appropriately and maintained. See the base class for details on what is available.
 
     def _load(self, filename: str) -> None:
         # If you are not maintaining your own state format, self.update is usually
@@ -102,6 +107,8 @@ class ExampleDictionary(StenoDictionary):
         pass
     ...
 ```
+
+Note that setting `readonly` to True on your dictionary class will make it so the user is not able to modify a dictionary of that type in the UI.
 
 ### plover.extension
 
