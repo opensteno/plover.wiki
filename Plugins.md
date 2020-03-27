@@ -94,7 +94,7 @@ class ExampleDictionary(StenoDictionary):
     # _load is called during initialization and _save is called after an edit.
 
     def _load(self, filename: str) -> None:
-        # If you are not maintaing your own state format, self.update is usually
+        # If you are not maintaining your own state format, self.update is usually
         # called here to add strokes / definitions to the dictionary state.
         pass
 
