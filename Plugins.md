@@ -115,6 +115,7 @@ Note that setting `readonly` to True on your dictionary class will make it so th
 Extension plugins are used to execute arbitrary code. They are started when Plover starts and can be enabled or disabled in the Plover Configure -> Plugins menu. They are ideal for background processes that should run concurrently to the main stenography engine but can be used to perform one-time actions as well.
 
 Examples:
+* [plover_dictionary_lookup](https://github.com/nsmarkop/plover_dictionary_lookup)
 * [plover_websocket_server](https://github.com/nsmarkop/plover_websocket_server)
 * [plover_auto_reconnect_machine](https://github.com/tschulte/plover_auto_reconnect_machine)
 * [plover_focus_track](https://github.com/benoit-pierre/plover/blob/extension_focus_track/plover/extension/focus_track.py)
