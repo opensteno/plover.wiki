@@ -199,7 +199,7 @@ CMDCLASS = {
 setup(cmdclass=CMDCLASS)
 ```
 
-Setting up your setup.py in this way gives you simple commands to generate Python files from your Qt Designer UI and resource files: `python build_py build_ui`.
+Setting up your setup.py in this way gives you simple commands to generate Python files from your Qt Designer UI and resource files: `python setup.py build_py build_ui`.
 
 pyuic.json:
 
