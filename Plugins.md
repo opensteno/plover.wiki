@@ -606,7 +606,7 @@ Once you've finished testing your plugin works as expected, you're ready to publ
 Those guidelines up front:
 * Your plugin's name as defined in your setup files should start with `plover-` to avoid clashing with general Python package namespaces
 * Your plugin's setup files must define one of its keywords to be `plover_plugin` as this is how the plugin manager finds it on PyPI
-* Your plugin's setup files must define a long_description. The plugin manager can display .rst or .md files specified here.
+* Your plugin's setup files must define a long_description. The plugin manager can display plain text, .rst, or .md files specified here.
 * Your plugin should only use features that the distributed version of Plover supports in order to prevent errors for end users; that version can be verified by looking at Plover's setup files
 
 The first thing you need to do to actually publish is make an account on PyPI which should be relatively straightforward.
