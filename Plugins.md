@@ -201,29 +201,6 @@ setup(cmdclass=CMDCLASS)
 
 Setting up your setup.py in this way gives you simple commands to generate Python files from your Qt Designer UI and resource files: `python setup.py build_py build_ui`.
 
-pyuic.json:
-
-```json
-{
-    "files": [
-        [
-            "plover_example_tool/*.qrc",
-            "plover_example_tool"
-        ],
-        [
-            "plover_example_tool/*.ui",
-            "plover_example_tool"
-        ]
-    ],
-    "pyrcc": "pyrcc5",
-    "pyrcc_options": "",
-    "pyuic": "pyuic5",
-    "pyuic_options": "--from-import"
-}
-```
-
-pyuic.json is used by the pyrcc and pyuic tools that PyQt5 comes with as the configuration file for generating Python files from your Qt Designer UI and resource files.
-
 MANIFEST.in:
 
 ```txt
