@@ -123,6 +123,7 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
 - An Anki deck with the complete Plover dictionary as flash cards is available [here](https://github.com/percidae/Anki_Plover/releases/)
 
+- An Anki deck with the Top 10,000 Project Gutenberg words is available [here](https://github.com/jladdjr/anki-decks). This repo also contains a deck for studying the basic sounds that appear on the steno board.
 
 ## Other Typing Sites
 
