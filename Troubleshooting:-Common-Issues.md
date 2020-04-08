@@ -4,10 +4,12 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
 
 --------------------
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
+<!-- TOC -->
 
+- [Running in Debug Mode](#running-in-debug-mode)
+  - [Windows](#windows)
+  - [Mac](#mac)
+  - [Linux (AppImage)](#linux-appimage)
 - [Issues](#issues)
   - [General](#general)
     - [Plover does not recognize my USB keyboard or steno machine](#plover-does-not-recognize-my-usb-keyboard-or-steno-machine)
@@ -19,7 +21,7 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
     - [main.json](#mainjson)
     - [commands.json](#commandsjson)
     - [user.json](#userjson)
-  - [Windows](#windows)
+  - [Windows](#windows-1)
     - [Unrecognized keystrokes and other strange behavior](#unrecognized-keystrokes-and-other-strange-behavior)
   - [macOS](#macos)
     - [Plover does not run (macOS)](#plover-does-not-run-macos)
@@ -27,8 +29,26 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
   - [Linux](#linux)
     - [Unrecognized keystrokes](#unrecognized-keystrokes-1)
     - [Linux dynamic keyboard layout switching is not working](#linux-dynamic-keyboard-layout-switching-is-not-working)
+    - [Delayed/slow output when using gnome-shell and the keyboard machine](#delayedslow-output-when-using-gnome-shell-and-the-keyboard-machine)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- /TOC -->
+
+# Running in Debug Mode
+
+## Windows
+
+1. Open Command Prompt or Powershell
+2. Navigate the Plover's installation folder where you can find `plover.exe` and `plover_console.exe`
+3. Type `start plover_console.exe --log-level debug`
+
+## Mac
+
+1. Open Terminal
+2. Assuming Plover in installed in your applications folder, enter this into Terminal and hit enter: `/Applications/Plover.app/Contents/MacOS/Plover --log-level debug`
+
+## Linux (AppImage)
+
+1. `plover.AppImage --log-level debug`
 
 # Issues
 
