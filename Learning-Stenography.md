@@ -125,6 +125,8 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
 - An Anki deck with the Top 10,000 Project Gutenberg words is available [here](https://github.com/jladdjr/anki-decks). This repo also contains a deck for studying the basic sounds that appear on the steno board.
 
+- Small (63 notes), beginner's Anki deck: [Steno order & phonetic strokes](https://ankiweb.net/shared/info/14548087)
+
 ## Other Typing Sites
 
 Sites not made for steno are not ideal for use with Plover, but they offer good quality practice material for the intermediate stenographer, or to judge your skills with a metric.
