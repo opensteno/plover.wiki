@@ -33,7 +33,7 @@ If you find other useful resources along the way, edit this wiki page to add the
 
 These sites aim to teach you steno theory, from the layout to the terminology to the strokes.
 
-- [Learn Plover!](https://sites.google.com/site/learnplover/)
+- [Learn Plover!](https://sites.google.com/site/learnplover/) ([EPUB](https://isidore.co/calibre/get/EPUB/7784))
 
     Learn Plover! is a free online textbook by Zack Brown, based on his steno tutoring sessions with Mirabai Knight. It offers a step-by-step introduction to Plover for beginners, with practice material at the end of every chapter. The accompanying exercises are available online in several places, notably Steno Jig and Typey Type. See the [Practice writing using stenography](#practice-writing-using-stenography) section.
 
