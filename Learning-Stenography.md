@@ -33,13 +33,13 @@ If you find other useful resources along the way, edit this wiki page to add the
 
 These sites aim to teach you steno theory, from the layout to the terminology to the strokes.
 
-- [Learn Plover!](https://sites.google.com/site/learnplover/) ([EPUB](https://isidore.co/calibre/get/EPUB/7784))
+- [_Learn Plover!_](https://sites.google.com/site/learnplover/) ([EPUB](https://isidore.co/calibre/get/EPUB/7784), [PDF](https://isidore.co/calibre/get/PDF/7784))
 
-    Learn Plover! is a free online textbook by Zack Brown, based on his steno tutoring sessions with Mirabai Knight. It offers a step-by-step introduction to Plover for beginners, with practice material at the end of every chapter. The accompanying exercises are available online in several places, notably Steno Jig and Typey Type. See the [Practice writing using stenography](#practice-writing-using-stenography) section.
+    _Learn Plover!_ is a free online textbook by Zack Brown, based on his steno tutoring sessions with Mirabai Knight. It offers a step-by-step introduction to Plover for beginners, with practice material at the end of every chapter. The accompanying exercises are available online in several places, notably Steno Jig and Typey Type. See the [Practice writing using stenography](#practice-writing-using-stenography) section.
 
-- [The Art of Chording](https://www.artofchording.com/)
+- [_The Art of Chording_](https://www.artofchording.com/)
 
-    The Art of Chording is a textbook that aims to guide the student through their stenography learning by providing a broad amount of knowledge from the first lesson on. The goal is to get students writing real words and sentences as quickly as possible and then delve into the minutiae of how to write with Plover's default dictionary quickly and without conflict. It includes additional sections on approaches borrowed from other steno theories that can be found in Plover's default dictionary.
+    _The Art of Chording_ is a textbook that aims to guide the student through their stenography learning by providing a broad amount of knowledge from the first lesson on. The goal is to get students writing real words and sentences as quickly as possible and then delve into the minutiae of how to write with Plover's default dictionary quickly and without conflict. It includes additional sections on approaches borrowed from other steno theories that can be found in Plover's default dictionary.
 
 ### Practice writing using stenography
 
