@@ -2,6 +2,7 @@ This glossary will help you with terms that you may come across in the steno com
 
 **Table of Contents**
 
+- [Arpeggiate](#arpeggiate)
 - [Brief](#brief)
 - [Chord](#chord)
 - [Conflict](#conflict)
@@ -20,6 +21,13 @@ This glossary will help you with terms that you may come across in the steno com
 - [Word Boundary](#word-boundary)
 - [Write Out](#write-out)
 - [Writing](#writing)
+
+### Arpeggiate
+A Plover feature enabling a standard keyboard to [stroke](#stroke) a [chord](#chord) by pressing one key at a time.  This feature is reminiscent of Caps Lock or Sticky Keys.  When enabled, the default arpeggiate begin/end toggle is `<space>`. Press `<space>` to begin arpeggiating, then press the keys which make up the chord, and, finally, press `<space>` to end arpeggiating and send the chord.  The "Arpeggiate" checkbox must be toggled via `Configure > Machine` (with "Keyboard" selected from the drop-down) in order for this feature to work, as pictured below.
+
+<img alt="toggle arpeggiating checkbox to enable" src="https://media.discordapp.net/attachments/144999734254370816/712119290442023042/unknown.png" width="40%">
+
+The term "arpeggiate" is analogous to individually playing each note of a musical chord.  See [Materials to Print](#https://github.com/openstenoproject/plover/wiki/Learning-Stenography#materials-to-print) for pictures of how keyboard keys correspond to steno keys.
 
 ### Brief
     
