@@ -13,6 +13,7 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
 - [Issues](#issues)
   - [General](#general)
     - [Plover does not recognize my USB keyboard or steno machine](#plover-does-not-recognize-my-usb-keyboard-or-steno-machine)
+    - [Strokes no longer appear when using keyboard](#strokes-no-longer-appear-when-using-keyboard)
     - [When using TX Bolt, any chord with `SW-` in it doesn't come out right](#when-using-tx-bolt-any-chord-with-sw--in-it-doesnt-come-out-right)
   - [Dictionary issues](#dictionary-issues)
     - [Dictionary priority](#dictionary-priority)
@@ -64,6 +65,9 @@ If you know your machine has been configured correctly, and Plover doesn't recog
 1. On the Plover control panel, check if it states the machine is connected or disconnected.
   * If it states the machine is disconnected, press the Reconnect button (this is to the right of "connected" or "disconnected" message).
 1. If Plover still doesn't recognize your machine, try closing and relaunching Plover.
+
+### Strokes no longer appear when using keyboard
+If Plover is enabled with [arpeggiating](https://github.com/openstenoproject/plover/wiki/Glossary#arpeggiate) and strokes were previously registered, check that arpeggiating has not begun.  Press `<space>` (by default) to toggle arpeggiate.
 
 ### When using TX Bolt, any chord with `SW-` in it doesn't come out right
 
