@@ -80,6 +80,7 @@ after actually trying it:
 | Stentura 8000LX                   | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
 | Tréal                              | Word technologies  | Treal (USB)         |                         |
 | Wave                               | Stenograph         | Stentura (serial) OR Stenograph USB | Requires stenograph drivers to do serial on windows. All platforms can use the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin. Make sure "serial protocol" on the Wave is set to "Stentura". |
+| Luminex II                         | Stenograph         | Stenograph USB | Works with the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin. |
 
 # Keyboards
 
