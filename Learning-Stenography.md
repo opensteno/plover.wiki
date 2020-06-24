@@ -131,10 +131,10 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
 Sites not made for steno are not ideal for use with Plover, but they offer good quality practice material for the intermediate stenographer, or to judge your skills with a metric.
 
-- [TypeRacer](http://typeracer.com)
+- [TypeRacer](http://typeracer.com) *Now bans steno users who show up in leaderboards, a sudden flip after years of steno users being allowed on the site*
 
     Online realtime typing competition.
-- [10 Fast Fingers](https://10fastfingers.com/typing-test/english)
+- [10 Fast Fingers](https://10fastfingers.com/typing-test/english) *Bans steno users who break 100WPM*
 
     Short test of most common words.
 - [Typeonline](http://www.typeonline.co.uk/copypractice.php)
