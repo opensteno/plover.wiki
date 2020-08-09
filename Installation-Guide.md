@@ -101,7 +101,7 @@ _2019-02-25 Note_: The PPA method doesn't currently appear to work with Ubuntu 1
 An [AppImage](http://appimage.org/) is provided: it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
 
 - download it
-- add the user to the group "dialout"
+- add the user to the group "dialout" (`sudo adduser <user> dialout`)
 - after adding the group, logout and login again for the change to take effect
 - [make it executable](http://discourse.appimage.org/t/how-to-make-an-appimage-executable/80)
 - launch it like a standard executable
