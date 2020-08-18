@@ -72,9 +72,10 @@ Plover is set up! You can run Plover like you would any other application.
 Two AUR packages are provided:
 
 1. [plover](https://aur.archlinux.org/packages/plover/) for the latest stable release
-1. and [plover-git](https://aur.archlinux.org/packages/plover-git/) for the current `master`
+2. and [plover-git](https://aur.archlinux.org/packages/plover-git/) for the current `master`
 
-You may need to add yourself to the group "uucp" (owner of /dev/ttyACM*).
+ - You may need to add yourself to the group "uucp" (owner of `/dev/ttyACM*`, which is usually where your keyboard will show up).
+ - These AUR packages do not come with the Plover plugins manager. This needs to be installed separately via [`pip install plover-plugins-manager`](https://pypi.org/project/plover-plugins-manager/).
 
 --------------------
 
