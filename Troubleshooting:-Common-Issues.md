@@ -15,6 +15,7 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
     - [Plover does not recognize my USB keyboard or steno machine](#plover-does-not-recognize-my-usb-keyboard-or-steno-machine)
     - [Strokes no longer appear when using keyboard](#strokes-no-longer-appear-when-using-keyboard)
     - [When using TX Bolt, any chord with `SW-` in it doesn't come out right](#when-using-tx-bolt-any-chord-with-sw--in-it-doesnt-come-out-right)
+  - [Plugins Manager](#plugins-manager)
   - [Dictionary issues](#dictionary-issues)
     - [Dictionary priority](#dictionary-priority)
     - [If you have your own dictionary already](#if-you-have-your-own-dictionary-already)
@@ -24,6 +25,7 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
     - [user.json](#userjson)
   - [Windows](#windows-1)
     - [Unrecognized keystrokes and other strange behavior](#unrecognized-keystrokes-and-other-strange-behavior)
+    - [No output](#no-output)
   - [macOS](#macos)
     - [Plover does not run (macOS)](#plover-does-not-run-macos)
     - [Unrecognized keystrokes](#unrecognized-keystrokes)
@@ -73,6 +75,10 @@ If Plover is enabled with [arpeggiating](https://github.com/openstenoproject/plo
 
 Solution: in the serial settings, uncheck "Xon/Xoff" under "Flow control". This will solve the issue where using S and W in a chord causes Plover to ignore those keys.
 
+## Plugins Manager
+
+If you're running Plover 4.x and are missing the plugins manager or it's not working as expected, you can try [manually installing plugins](https://github.com/openstenoproject/plover/wiki/Manually-Installing-Plugins)
+
 ## Dictionary issues
 
 By default, Plover ships with three dictionaries: `main.json`, `commands.json` and `user.json`. This can be a source of confusion to new users.
@@ -114,6 +120,21 @@ Have a look inside to see some sample keyboard commands that Plover can do.
 ### Unrecognized keystrokes and other strange behavior
 
 * Disable AutoKey if you're getting strange behavior with Plover.
+
+### No Output
+
+Double check the following:
+
+- Your machine is connected
+- Plover's output is set to "Enabled"
+- You can see strokes in the paper tape
+
+If nothing is "typed" when you're focused in a program like "Notepad", something may be interfering with Plover's ability to send keystrokes.
+
+You can try:
+
+- Running Plover as an Administrator
+- If you are a Citrix user, reinstall while disabling [app protection](https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/secure/app-protection.html)
 
 ## macOS
 
