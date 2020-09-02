@@ -24,3 +24,11 @@ Ensure you are running Plover 4.x -- version 3 and below do not include plugin s
     ![Successful install screenshot with message highlighted](https://i.imgur.com/GfawoX3.png)
 5. Restart Plover for changes to take effect.
 
+## Mac
+
+1. Open the Terminal app
+2. Assuming Plover in installed in your Applications folder, enter this into Terminal and hit enter: `/Applications/Plover.app/Contents/MacOS/Plover -s plover_plugins install plover-stenograph-usb` where "plover-stenograph-usb" is replaced with the name of the plugin package you'd like to install. You can verify this name on [PyPi](https://pypi.org/search/?q=plover).
+
+## Linux (AppImage)
+
+1. `plover.AppImage -s plover_plugins install plover-stenograph-usb` where "plover-stenograph-usb" is replaced with the name of the plugin package you'd like to install. You can verify this name on [PyPi](https://pypi.org/search/?q=plover).
