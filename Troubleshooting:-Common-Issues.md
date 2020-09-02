@@ -134,7 +134,7 @@ If nothing is "typed" when you're focused in a program like "Notepad", something
 You can try:
 
 - Running Plover as an Administrator
-- If you are a Citrix user, reinstall while disabling [app protection](https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/secure/app-protection.html)
+- If you are a Citrix user, reinstall Citrix and make sure to opt-out of [app protection](https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/secure/app-protection.html)
 
 ## macOS
 
