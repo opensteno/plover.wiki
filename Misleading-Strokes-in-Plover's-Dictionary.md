@@ -54,3 +54,11 @@ The best practice for "your":
 
 This is because `KWRUR` is a word ending. For example: `KHROES/KWRUR → closure` versus `KHROES/KWROUR → close your`.
 
+
+### Period (.)
+The best practice for ".":
+
+* `TP-PL` ✓ or
+* `-FPLT` ✓
+
+The other strokes `-P` and `-PL` can be used, but there will be conflicts. For example, `WEUPL/-P` is "wimp" rather than "women." Similarly, `HEL` is "hell" but `HEL/PL` is "helm".
