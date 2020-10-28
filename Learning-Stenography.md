@@ -82,7 +82,7 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
 - YouTube
 
-   YouTube videos will offer a good start for dictation. You can find [dictations on YouTube](http://www.stenotube.com/category/5/Practice+Dictation), as well as material designed for ESL students, and speeches by your favorite speaker.
+   YouTube videos will offer a good start for dictation. You can find [dictations on YouTube](http://stenotube.com/category/practice-dictation/), as well as material designed for ESL students, and speeches by your favorite speaker.
 - Television
 
    Try captioning your favorite TV show once you are able to. Nature documentaries are especially good for beginners because they tend to have long pauses between dialogue.
