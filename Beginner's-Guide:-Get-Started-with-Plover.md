@@ -128,9 +128,7 @@ See [Supported protocols](https://github.com/openstenoproject/plover/wiki/Suppor
 
 ## Practice and learn
 
-It's time to start learning stenography theory for free, practicing writing using stenography, and learning how to make the most of Plover's built-in tools.
-
-* See the [Learning Resources](https://github.com/openstenoproject/plover/wiki/Learning-Stenography) and [the old steno practice page](http://stenoknight.com/wiki/Practice).
+It's time to start learning stenography theory for free, practicing writing using stenography, and learning how to make the most of Plover's built-in tools. See the [Learning Resources](https://github.com/openstenoproject/plover/wiki/Learning-Stenography).
 
 ### Which steno theory should you learn?
 
