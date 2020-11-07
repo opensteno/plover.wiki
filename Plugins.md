@@ -373,8 +373,8 @@ Dictionary format:
 
 ```json
 {
-    "S-": "{=example_macro:argument}",
-    "T-": "{=example_macro}"
+    "S-": "=example_macro:argument",
+    "T-": "=example_macro"
 }
 ```
 
