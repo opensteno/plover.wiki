@@ -406,8 +406,8 @@ Most symbols (e.g. `+, =, ~, r`) can just be included directly in the definition
 |----------|----------| 
 | `"` | `\"`   |
 | `\` | `\\`   |
-| `{` | `\\{`  |
-| `}` | `\\}`  |
+| `{` | `\{`  |
+| `}` | `\}`  |
 
 ### Example Shortcuts
 
