@@ -70,7 +70,7 @@ A misstroke is like a "chord typo". It's when you mean to write one chord, but s
 ### RTF/CRE
 
 Plover can read steno dictionaries in JSON and RTF/CRE format. RTF/CRE stands for
-`rich text format with court reporting extensions`. It is a standard format that most
+"rich text format with court reporting extensions". It is a standard format that most
 proprietary steno software can import from and export to. Plover can read RTF/CRE
 natively.
 
