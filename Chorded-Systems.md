@@ -65,3 +65,12 @@ A realtime theory for Russian writing based on the Tréal machine.
 [Учебник по машинной стенографии (американская клавиатура) Russian Theory - ARA.doc.zip](https://github.com/openstenoproject/plover/files/1533593/Russian.Theory.-.ARA.doc.zip)
 
 Available as a plugin in Plover 4+ through the Plugins Manager: [plover-russian-trillo](https://pypi.python.org/pypi/plover-russian-trillo)
+
+
+## Spanish
+
+### 🚧Spanish System (eo variant)
+
+Developed for the default Plover layout, proposes a syllabic system trading-off a little of abbreviations for consistent rules.
+
+This system is currently under development as a plugin in [plover-spanish-system-eo-variant](https://github.com/roskoff/plover_spanish_system_eo_variant).
