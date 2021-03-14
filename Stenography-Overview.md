@@ -156,7 +156,7 @@ Plover can write properly capitalized and punctuated text into any window as if 
 
 ### What Plover cannot do right now
 
-####Sticky Metakeys
+#### Sticky Metakeys
 
 Plover lacks arbitrarily stackable metakeys. You can explicitly define a metakey+key combination in the dictionary (and there is a dictionary for general shortcuts such as `Control-C`), but you can't map a stroke to, say, `Control` and then be able to simulate holding it down while choosing another key in realtime to be activated along with it.
 
