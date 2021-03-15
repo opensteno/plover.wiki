@@ -404,10 +404,49 @@ Most symbols (e.g. `+, =, ~, r`) can just be included directly in the definition
 
 | Symbol | Escaped Form | 
 |----------|----------| 
-| `"` | `\"`   |
 | `\` | `\\`   |
 | `{` | `\{`  |
 | `}` | `\}`  |
+
+`\` is a special case. It must be escaped only if there's any possible ambiguity.
+
+If you edit the JSON file directly rather than with Plover's built-in editor/"Add translation" feature,
+you need to escape those characters in addition, according to JSON syntax:
+
+| Symbol | Escaped Form | 
+|----------|----------| 
+| `\` | `\\`   |
+| `"` | `\"`  |
+
+Example:
+
+| JSON | Plover show | Plover input | Plover output | 
+|-|-|-|-|
+| `"ab"` | `ab` | `ab` | `<a> <b>` |
+| `"\""` | `"` | `"` | `<">` |
+| `"\\"` | `\` | `\` | `<\>` |
+| `"\\\\"` | `\\` | `\\` | `<\> <\>` |
+| `"\\\\\\"` | `\\\` | `\\\` | `<\> <\> <\>` |
+| `"\n"` | `\n` | `\n` | `<\n>` |
+| `"\\n"` | `\\n` | `\\n` | `<\> <n>` |
+| `"\\x"` | `\x` | `\x` | `<\> <x>` |
+| `"\\\n"` | `\\n` | (none) | `<\> <\n>` |
+| `"\\\\n"` | `\\\n` | `\\\n` | `<\> <\> <n>` |
+
+Column explanation:
+
+* JSON: how the entry is stored in the JSON file.
+* Plover show: how the entry is displayed in Plover "Add translation" dialog. (version 4)
+* Plover input: how the entry can be added to the dictionary using Plover "Add translation"
+dialog. `(none)` means it's only possible to obtain the entry by editing the JSON in an
+external editor.
+* Plover output: what Plover will send to the emulated keyboard when the that stroke is
+pressed.
+
+
+
+
+
 
 ### Example Shortcuts
 
