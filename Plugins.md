@@ -477,7 +477,7 @@ plover_example_system/system.py:
 # The keys in your system, defined in steno order
 KEYS: Tuple[str, ...] = ('S-', 'T-' '*', '-D', '-Z')
 
-# Keys that serve as an implicit hypen between the two sides of a stroke
+# Keys that serve as an implicit hyphen between the two sides of a stroke
 IMPLICIT_HYPHEN_KEYS: Tuple[str, ...] = ('T-', '*', '-D')
 
 # Singular keys that are defined with suffix strokes in the dictionary to allow for folding
