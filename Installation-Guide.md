@@ -67,6 +67,12 @@ Plover is set up! You can run Plover like you would any other application.
 
 ### Install Plover on Linux
 
+For devices such as the Georgi and Tiny Mod which have serial modes (Gemini PR, or TX Bolt), you will have to add yourself to the `uucp` or `dialout` groups depending on your distro. These are the owners of `/dev/ttyACM*`, which is usually where your keyboard will show up. You can run `ls -l /dev/ttyACM*` when your keyboard is plugged in to find out which group owns the port.
+
+To add a user to a group, you can use the command `sudo usermod -aG <group> <user>`.
+
+For example: `sudo usermod -aG dialout bob` or `sudo usermod -aG uucp sue`.
+
 --------------------
 
 #### Install Plover on Arch Linux distribution
@@ -76,7 +82,6 @@ Two AUR packages are provided:
 1. [plover](https://aur.archlinux.org/packages/plover/) for the latest stable release
 2. and [plover-git](https://aur.archlinux.org/packages/plover-git/) for the current `master`
 
- - You may need to add yourself to the group "uucp" (owner of `/dev/ttyACM*`, which is usually where your keyboard will show up).
  - These AUR packages do not come with the Plover plugins manager. This needs to be installed separately via [`pip install plover-plugins-manager`](https://pypi.org/project/plover-plugins-manager/).
 
 --------------------
@@ -103,11 +108,10 @@ _2019-02-25 Note_: The PPA method doesn't currently appear to work with Ubuntu 1
 
 An [AppImage](http://appimage.org/) is provided: it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
 
-- download it
-- add the user to the group "dialout" (`sudo adduser <user> dialout`)
-- after adding the group, logout and login again for the change to take effect
-- [make it executable](http://discourse.appimage.org/t/how-to-make-an-appimage-executable/80)
-- launch it like a standard executable
+- Download it
+- Add the user to the appropriate group
+- [Make it executable](http://discourse.appimage.org/t/how-to-make-an-appimage-executable/80)
+- Launch it like a standard executable
 
 Note: you can install the AppImage for your current user (and register Plover in your standard applications menu) by executing it with the `--install` flag. If you had previously installed another AppImage version of Plover, it will be automatically uninstalled and replaced.
 
