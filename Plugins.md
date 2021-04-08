@@ -5,7 +5,7 @@ Plugins can be made for Plover to extend its functionality in various ways, from
 - Right click the plover icon
 - Go to Tools → Plugins Manager
 - The plugins manager window should appear. Here you can browse through the available plugins. You can click on the plugin to view more information and select `Install/Update` to install the plugin.
-- You may need to restart plover for the plugin to work correctly
+- You need to restart plover after install/updating/removing plugins
 
 
 Note: If you don't see the menu option for the plugins manager, it may not be installed. To install, run `pip install plover-plugins-manager` in the command line.
@@ -40,7 +40,7 @@ Examples:
 
 The following would be for a new command called "example_command".
 
-setup.cfg:
+`setup.cfg`:
 
 ```ini
 ...
@@ -50,7 +50,7 @@ plover.command =
 ...
 ```
 
-plover_example_command/command.py:
+`plover_example_command/command.py`:
 
 ```python
 ...
@@ -71,7 +71,7 @@ Dictionary format:
 
 ### plover.dictionary
 
-Dictionary plugins are used to support other types of dictionary formats for strokes other than Plover's default .json format. They can range from other text formats to completely code-driven dictionaries.
+Dictionary plugins are used to support other types of dictionary formats other than Plover's default JSON format. They can range from other text formats to completely code-driven dictionaries.
 
 Examples:
 
@@ -83,7 +83,7 @@ Examples:
 
 The following would be for a new dictionary file format with a file extension of ".abc".
 
-setup.cfg:
+`setup.cfg`:
 
 ```ini
 ...
@@ -93,7 +93,7 @@ plover.dictionary =
 ...
 ```
 
-plover_example_dictionary/dictionary.py:
+`plover_example_dictionary/dictionary.py`:
 
 ```python
 from plover.steno_dictionary import StenoDictionary
@@ -114,14 +114,13 @@ class ExampleDictionary(StenoDictionary):
 
     def _save(self, filename: str) -> None:
         pass
-    ...
 ```
 
-Note that setting `readonly` to True on your dictionary class will make it so the user is not able to modify a dictionary of that type in the UI.
+Note that setting `readonly` to `True` on your dictionary class will make it so the user is not able to modify a dictionary of that type in the UI.
 
 ### plover.extension
 
-Extension plugins are used to execute arbitrary code. They are started when Plover starts and can be enabled or disabled in the Plover Configure -> Plugins menu. They are ideal for background processes that should run concurrently to the main stenography engine but can be used to perform one-time actions as well.
+Extension plugins are used to execute arbitrary code. They are started when Plover starts and can be enabled or disabled in the *Plugins* section of the configuration dialog. They are ideal for background processes that should run concurrently to the main stenography engine but can be used to perform one-time actions as well.
 
 Examples:
 * [plover_dictionary_lookup](https://github.com/nsmarkop/plover_dictionary_lookup)
@@ -131,7 +130,7 @@ Examples:
 
 #### API
 
-setup.cfg:
+`setup.cfg`:
 
 ```ini
 ...
@@ -141,11 +140,11 @@ plover.extension =
 ...
 ```
 
-plover_example_extension/main.py:
+`plover_example_extension/main.py`:
 
 ```python
-...
 class Main:
+
     def __init__(self, engine: plover.engine.StenoEngine) -> None:
         # Called once to initialize an instance which lives until Plover exits.
         pass
@@ -158,16 +157,18 @@ class Main:
     def stop(self) -> None:
         # Called when Plover exits or the user disables the extension.
         pass
-    ...
 ```
 
 ### plover.gui
 
-### plover.gui.qt.machine_option
-
 Plugins of this type are only available when the Qt GUI is being used.
 
-### plover.gui.qt.tool
+#### plover.gui.qt.machine_option
+
+Examples:
+* [plover_midi](https://github.com/benoit-pierre/plover_midi/blob/master/plover_midi/gui_qt/midi_option.py#L15)
+
+#### plover.gui.qt.tool
 
 Tool plugins are used to create new user-facing GUI tools like the Suggestions and Lookup windows.
 
@@ -180,9 +181,9 @@ Examples:
 * [plover_dictionary_builder](https://github.com/morinted/plover_dictionary_builder)
 * [spectra_analyzer](https://github.com/fourshade/spectra_lexer)
 
-#### API
+##### API
 
-setup.cfg:
+`setup.cfg`:
 
 ```ini
 ...
@@ -192,7 +193,7 @@ plover.gui.qt.tool =
 ...
 ```
 
-setup.py:
+`setup.py`:
 
 ```python
 from setuptools import setup
@@ -208,28 +209,32 @@ CMDCLASS = {
 setup(cmdclass=CMDCLASS)
 ```
 
-Setting up your setup.py in this way gives you simple commands to generate Python files from your Qt Designer UI and resource files: `python setup.py build_py build_ui`.
+Setting up your setup.py in this way gives you simple commands to generate Python files from your Qt Designer UI and resource files: `python setup.py build_ui`, or automatically when other build commands are used (`build`, `install`, `develop`, ...).
 
-MANIFEST.in:
+`MANIFEST.in`:
 
 ```txt
+# Exclude generated UI files.
 exclude plover_example_tool/*_rc.py
 exclude plover_example_tool/*_ui.py
+# Ensure base UI files are included.
 include plover_example_tool/*.ui
 recursive-include plover_example_tool/resources *
 ```
 
-This MANIFEST.in configuration makes sure **TODO***.
+Check the [relevant section of the Python Packaging User Guide](https://packaging.python.org/guides/using-manifest-in/) for more information on using `MANIFEST.in`.
 
-plover_example_tool/main.py:
+`plover_example_tool/main.py`:
 
 ```python
 from plover.gui_qt.tool import Tool
 from plover.engine import StenoEngine
 
-# You will also want to import / inherit for your Python class generated by your .ui
-# file if you are using Qt Designer for creating your UI rather than only from code
+
+# You will also want to import / inherit from the Python class generated by your .ui
+# file if you are using Qt Designer.
 class Main(Tool):
+
     # This is what the tool will show up as in the UI
     TITLE = 'Example Tool'
     # This is the Qt path to your icon in your resource files to use
@@ -239,11 +244,10 @@ class Main(Tool):
 
     def __init__(self, engine: plover.engine.StenoEngine) -> None:
         super().__init__(engine)
-        # If you are inheriting from your .ui generated class, also call self.setupUi(self)
-    ...
+        # If you are inheriting from your .ui generated class, also call `self.setupUi(self)`.
 ```
 
-All of the above assumes that plover_example_tool/resources/ will be where your resource file and resources get stored.
+All of the above assumes that `plover_example_tool/resources/` will be where your resources are stored.
 
 ### plover.machine
 
@@ -258,9 +262,9 @@ Examples:
 
 #### API
 
-The following would be for a new machine called "Example Machine"
+Example implementation of a new machine called "Example Machine":
 
-setup.cfg:
+`setup.cfg`:
 
 ```ini
 ...
@@ -270,7 +274,7 @@ plover.machine =
 ...
 ```
 
-plover_example_machine/main.py:
+`plover_example_machine/main.py`:
 
 ```python
 from typing import Any, Callable, Dict, Tuple
@@ -281,19 +285,17 @@ from plover.machine.base import ThreadedStenotypeBase
 class ExampleMachine(ThreadedStenotypeBase):
     """This is an example machine."""
 
-    # The keys on the machine, separated by whitespace
+    # The keys on the machine, separated by whitespace.
     KEYS_LAYOUT: str = '0 1 2 3 4 5 6 7 8 9 10'
  
     def __init__(self, params: Dict[str, Any]) -> None:
         super().__init__()
-        
         # Store the parameters for whatever is needed during runtime
         # if you have any provided by or stored in the config
         self._params = params
 
     def run(self) -> None:
         self._ready()
-
         # You can loop over self.finished.is_set() instead of waiting for a 1 second timeout
         # or have any other condition here, but this will be the main place to listen to
         # your machine input and construct / notify about stroke input
@@ -303,24 +305,22 @@ class ExampleMachine(ThreadedStenotypeBase):
     def start_capture(self) -> None:
         """Begin listening for output from the machine."""
         # The super class implementation by default starts the `run` method in a new thread.
-        # You likely don't need to write this function if using ThreadedStenotypeBase
- 
+        # You likely don't need to write this function when sub-classing `ThreadedStenotypeBase`
         super().start_capture()
 
     def stop_capture(self) -> None:
         """Stop listening for output from the machine."""
-        # The super class implementation by default sets the self.finished threading.Event object
+        # The super class implementation by default sets the `self.finished` `threading.Event` object
         # then waits for the thread to finish. The `run` method must stop when the event is set.
-        # You likely don't need to write this function if using ThreadedStenotypeBase
-    
+        # You likely don't need to write this function when sub-classing `ThreadedStenotypeBase`
         super().stop_capture()
 
     @classmethod
     def get_option_info(cls) -> Dict[str, Tuple[Any, Callable[[Any], Any]]]:
         """Get the default options for this machine."""
         # Value format: [0]: default value, [1]: conversion function to convert your value into a single usable value.
-        # The values can be configured by an end user with a machine_option plugin
-
+        # The opions can be configured through the UI if a dedicated `machine_option` plugin is available, of by
+        # manually editing the relevant section in `plover.cfg`.
         return {
             'option 1': ('default for option 1', str),
             'option 2': ('default for option 2', str),
@@ -328,15 +328,14 @@ class ExampleMachine(ThreadedStenotypeBase):
 ...
 ```
 
-
 There are 4 methods that can be called to inform Plover about the machine status: `_stopped`, `_initializing`, `_ready`, `_error`.
 
 The `_notify` method should be called whenever a stroke is received. It takes a set of key names in the current system (it's possible to convert from machine key names to system key names (actions) with `self.keymap.keys_to_actions` function) and then tells the steno engine the key input that just occurred.
 
 There are 3 ways to configure the keymap:
 
-* Add an entry for the machine in a system plugin's default bindings definition (`KEYMAPS` variable)
-* The user can manually set the keymap in the Plover -> Configure -> Machine tab, along with any other additional configuration if a machine_option plugin is available for the machine type
+* Add an entry for the machine in a system plugin's default bindings definition (`KEYMAPS` variable).
+* The user can manually set the keymap in the *Plover -> Configure -> Machine* tab, along with any other additional configuration if a `machine_option` plugin is available for the machine type
 * Define a class variable `KEYMAP_MACHINE_TYPE`, which means that the default configuration is the same as the default configuration of the specified machine. [Example](https://github.com/openstenoproject/plover/blob/f4e45364fc5f58745c459f878d13ec6442497f46/plover/machine/procat.py#L33)
 
 The example shown uses the `ThreadedStenotypeBase` class as it is the most common use case, but you can build machine plugins off of the `StenotypeBase`, `SerialStenotypeBase`, or other classes depending on your needs.
