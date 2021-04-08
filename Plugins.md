@@ -172,8 +172,6 @@ Examples:
 
 Tool plugins are used to create new user-facing GUI tools like the Suggestions and Lookup windows.
 
-Plugins of this type are only available when the Qt GUI is being used.
-
 Examples:
 * [plover_wpm_meter](https://github.com/arxanas/plover_wpm_meter)
 * [plover_layout_display](https://github.com/morinted/plover_layout_display)
