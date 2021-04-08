@@ -191,7 +191,7 @@ plover.gui.qt.tool =
 ...
 ```
 
-`setup.py`:
+And if you're using Qt Designer to create your UI, you can use the helpers provided `plover_build_utils.setup` helpers to automate the generation of Python code from your UI definitions; in `setup.py`:
 
 ```python
 from setuptools import setup
@@ -206,10 +206,9 @@ CMDCLASS = {
 
 setup(cmdclass=CMDCLASS)
 ```
+Note: this will also hook into the `build_py` command so other relevant setup commands (`build`, `install`, `develop`, ...) will automatically generate the UI files.
 
-Setting up your setup.py in this way gives you simple commands to generate Python files from your Qt Designer UI and resource files: `python setup.py build_ui`, or automatically when other build commands are used (`build`, `install`, `develop`, ...).
-
-`MANIFEST.in`:
+Additionally, you'll want to make sure the correct file are included/excluded, in `MANIFEST.in`:
 
 ```txt
 # Exclude generated UI files.
