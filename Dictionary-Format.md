@@ -28,8 +28,8 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
   - [Undo / Delete Last Stroke](#undo--delete-last-stroke)
   - [Repeat Last Stroke](#repeat-last-stroke)
   - [Toggle asterisk](#toggle-asterisk)
-  - [Retrospectively Add Space](#retrospectively-add-space)
-  - [Retrospectively Delete Space](#retrospectively-delete-space)
+  - [Retroactively Add Space](#retroactively-add-space)
+  - [Retroactively Delete Space](#retroactively-delete-space)
 - [Keyboard Shortcuts](#keyboard-shortcuts)
   - [Modifier Names](#modifier-names)
   - [Shortcut Key Names](#shortcut-key-names)
@@ -335,7 +335,7 @@ The built-in "undo" macro is assigned to the asterisk key `*`. You can map other
 
 **Suggested stroke:** `#*`
 
-### Retrospectively Add Space
+### Retroactively Add Space
 
 - `{*?}`
 
@@ -343,7 +343,7 @@ The built-in "undo" macro is assigned to the asterisk key `*`. You can map other
 
 **Suggested stroke:** `AFPS` (add space)
 
-### Retrospectively Delete Space
+### Retroactively Delete Space
 
 - `{*!}`
 
