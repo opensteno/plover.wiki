@@ -508,8 +508,11 @@ ORTHOGRAPHY_RULES_ALIASES: Dict[str, str] = {}
 # along with their aliases to find a match before just applying a suffix directly.
 # The format of a line in the file is:
 # word number
-# Where number is an integer that sorts possible matches for priority.
-# This file must be found in plover.oslayer.config's CONFIG_DIR or ASSETS_DIR to work
+# Where number is an integer that sorts possible matches for priority: the lower the
+# number, the higher the priority.
+# Plover will look for this file in the following directories:
+# - the configuration directory (so a user can override the word list)
+# - the system's dictionaries root (`DICTIONARIES_ROOT`) 
 ORTHOGRAPHY_WORDLIST: Optional[str] = 'american_english_words.txt'
 
 # The default key mappings for machine plugins to your system's keys.
