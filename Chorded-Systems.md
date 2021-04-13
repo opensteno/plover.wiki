@@ -8,6 +8,8 @@ The [American Ward-Ireland Stone Stenotype](https://en.wikipedia.org/wiki/Stenot
 - 🚧 In Development
 - ❌ Not in Development
 
+For systems proposed for implementation, check out the [issues list](https://github.com/openstenoproject/plover/issues?q=is%3Aopen+label%3Aplugin-candidate+label%3Asystems).
+
 ## English
 
 ### ✅English Stenotype
