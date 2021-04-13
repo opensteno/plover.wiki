@@ -1,9 +1,7 @@
-Converting a normal keyboard (staggered NKRO-QWERTY) to a dedicated Plover-keyboard
-
 Performed on a LionCast Gaming Keyboard LK10
 
 ## Equipment
-#### (Most is optional)
+(Most is optional)
 
 * Plover
 * Keyboard
