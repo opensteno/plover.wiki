@@ -5,6 +5,9 @@ This page lists the machine known to work with Plover.
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Dedicated machines designed for use with Plover](#dedicated-machines-designed-for-use-with-plover)
+  - [Commercially Available Hobbyist Machines](#commercially-available-hobbyist-machines)
+  - [DIY Machines](#diy-machines)
+  - [Out-of-production Machines](#out-of-production-machines)
 - [Stenotype Machines](#stenotype-machines)
   - [Supported protocols](#supported-protocols)
   - [Known supported stenotypes](#known-supported-stenotypes)
@@ -29,15 +32,37 @@ This page lists the machine known to work with Plover.
 
 Various steno enthusiasts are making and selling machines designed for use with Plover.
 
+## Commercially Available Hobbyist Machines
+
+Machines that are or will be available for purchase.
+
+<!-- The following table is listed alphabetically by product name -->
+
 | Product Name                       | Manufacturer       | About                   | Price |
 | ---------------------------------- | ------------------ | ----------------------- | ----- |
-| [Georgi](https://www.gboards.ca/product/georgi) | [g Heavy Industries](https://www.gboards.ca) | Portable, affordable, and light-touch option. Low-profile Kailh Choc switches with 12g-actuation springs swapped in makes this the lightest-touch and lowest-height machine made for Plover so far. The removal of a number bar reduces costs and weight for portability. A third thumb key is to be used as a number bar replacement like the TinyMod. See [Martin's Georgi Stand with Trackball review](https://stenoblog.com/georgi-stand-with-trackball/), [Mirabai's review](http://plover.stenoknight.com/2019/12/georgi-review.html), [Erik's Georgi Mount](https://www.erikto.com/tech/georgi-stand/), and [Josh's photos](https://gist.github.com/JoshuaGrams/f688ae7a14a995c78ed06d49402dea04). <br /> ![Georgi](https://assets.bigcartel.com/product_images/232702451/52661703_571704223305936_5341086750800347136_n.jpg?auto=format&fit=max&w=350) | $110 |
-| [Uni](https://www.stenokeyboards.com/product/the-uni-fully-assembled) | [StenoKeyboards](https://www.stenokeyboards.com) | A split, unibody steno keyboard that can come pre-assembled with Gateron Clears, but is also compatible with 12g Kailh Choc switches if you're comfortable with soldering. <br /> ![Uni](https://i.imgur.com/ER0PubK.jpg) | $80 |
-| [SOFT/HRUF Splitography](https://softhruf.love) | Scott Urueta | Open source hardware. This has the shape of a stenography machine, but is built using computer keys rather than levers. The name is the steno representation for, and is pronounced as, "soft love". The SOFT/HRUF uses Matias Red switches (~40g actuation). <br /> ![SOFT/HRUF](https://i.imgur.com/pvmzoQy.png) | $138 |
-| Stenoboard | Utopen (Emanuele Caruso) | Open source hardware. The first open source steno machine on the market, released in 2014. The Stenoboard's keys actuate like mouse-clicks instead of a keyboard or lever-machine. | Out of production |
-| [Stenokey](https://github.com/mike-ady/Stenokey) | [mike-ady](https://github.com/mike-ady) | Stenokey is an open source do it yourself stenographic keyboard project. It is aimed at makers with some electronics experience (soldering) and who own a 3D printer or who have a friend with a 3D printer. <br /> ![Stenokey](https://raw.githubusercontent.com/mike-ady/Stenokey/master/Documentation/Stenokey.png) | DIY |
-| [Stenomod](https://stenomod.blogspot.com) | Charley Shattuck | Open source hardware. This has light (35g actuation) keys and a split design. See [Ted Morin's review of the Stenomod](http://www.tedmor.in/blog/posts/stenomod-affordable-steno-machine) as well as [Martin Körner's review](https://stenoblog.com/the-stenomod/). The name is supposed to hint at how the machine is "modular" and adaptable. <br /> ![Stenomod](https://2.bp.blogspot.com/-n7j50BDdjAg/WJECk94jwCI/AAAAAAAAAI4/2E-G1dgflccCltPFN9FEPI4QtMW62ttCQCK4B/s400/20170131_131923.jpgre) | Out of production |
-| [TinyMod](https://stenomod.blogspot.com) | Charley Shattuck | Open source hardware. A smaller, nonsplit version of the Stenomod that omits the number bar in order to reduce costs and size. The center vowel key is used as a number bar replacement. See [Mirabai's review](http://plover.stenoknight.com/2019/12/tinymod-review.html). <br /> ![TinyMod](https://2.bp.blogspot.com/-EtmothiLtUo/XL4RrK7jw5I/AAAAAAAACTU/8TibacoLPuYBu6-nmPhaEQnVZsweVEp5gCLcBGAs/s400/20190422_120223.png) | $160 |
+| [Georgi](https://www.gboards.ca/product/georgi) | [g Heavy Industries](https://www.gboards.ca) | <img alt="Georgi" src="https://assets.bigcartel.com/product_images/235027235/imadd+ge0.jpg?auto=format&fit=max&w=600" width="300px" align="right" /> Portable, affordable, and light-touch option. Low-profile Kailh Choc switches with 12g-actuation springs swapped in makes this the lightest-touch and lowest-height machine made for Plover so far. The removal of a number bar reduces costs and weight for portability. A third thumb key is to be used as a number bar replacement like the TinyMod. See [Martin's Georgi Stand with Trackball review](https://stenoblog.com/georgi-stand-with-trackball/), [Mirabai's review](http://plover.stenoknight.com/2019/12/georgi-review.html), [Erik's Georgi Mount](https://www.erikto.com/tech/georgi-stand/), and [Josh's photos](https://gist.github.com/JoshuaGrams/f688ae7a14a995c78ed06d49402dea04). | $110 |
+| [SOFT/HRUF Splitography](https://softhruf.love) | Scott Urueta | <img alt="SOFT/HRUF Splitography" src="https://i.imgur.com/pvmzoQy.png" width="300px" align="right" /> Open source hardware. This has the shape of a stenography machine, but is built using computer keys rather than levers. The name is the steno representation for, and is pronounced as, "soft love". The SOFT/HRUF uses Matias Red switches (~40g actuation). | $138 |
+| [TinyMod](https://stenomod.blogspot.com) | Charley Shattuck | <img alt="TinyMod" src="https://2.bp.blogspot.com/-EtmothiLtUo/XL4RrK7jw5I/AAAAAAAACTU/8TibacoLPuYBu6-nmPhaEQnVZsweVEp5gCLcBGAs/s400/20190422_120223.png" width="300px" align="right" /> Open source hardware. A smaller, nonsplit version of the Stenomod that omits the number bar in order to reduce costs and size. The center vowel key is used as a number bar replacement. See [Mirabai's review](http://plover.stenoknight.com/2019/12/tinymod-review.html). | $160 |
+| [The Uni](https://www.stenokeyboards.com/product/the-uni-fully-assembled) | [StenoKeyboards](https://www.stenokeyboards.com) | <img alt="The Uni" src="https://github.com/petercpark/The_Uni/blob/main/Pics/close-up-uni.jpg?raw=true" width="300px" align="right" /> A split, unibody steno keyboard that can come pre-assembled with Gateron Clears, but is also compatible with 12g Kailh Choc switches if you're comfortable with soldering. | $80 |
+
+## DIY Machines
+
+Projects to build your own machine.
+
+| Product Name                       | About                   |
+| ---------------------------------- | ----------------------- |
+| [Stenokey](https://github.com/mike-ady/Stenokey) | <img alt="Stenokey" src="https://raw.githubusercontent.com/mike-ady/Stenokey/master/Documentation/Stenokey.png" width="300px" align="right" /> Stenokey is an open-source do-it-yourself stenographic keyboard project. It is aimed at makers with some electronics experience (soldering) and who own a 3D printer or who have a friend with a 3D printer. |
+
+## Out-of-production Machines
+
+Models that are no longer made or available for sale.
+
+| Product Name                       | Manufacturer       | About                   | Years |
+| ---------------------------------- | ------------------ | ----------------------- | ----- |
+| Stenoboard | Utopen (Emanuele Caruso) | <img alt="Stenoboard" src="https://cdn.thingiverse.com/renders/a9/15/3f/8c/6a/stenoboard_1.1_preview_preview_featured.jpg" width="300px" align="right" /> The Stenoboard was the first open source steno machine on the market, released in 2014 for around $180USD. The Stenoboard's keys actuate like mouse-clicks instead of a keyboard or lever-machine, which made it very uncomfortable to use. | 2014-2017 |
+| [SOFT/HRUF](https://softhruf.love) | Scott Urueta | <img alt="Original SOFT/HRUF" src="https://groups.google.com/group/ploversteno/attach/1d0225cb7826d/Screen%20Shot%202016-10-14%20at%203.46.28%20PM.png?part=0.1&view=1" width="300px" align="right" /> The nonsplit version of SOFT/HRUF. | 2017-2018, superseded by the Splitography |
+| [Stenomod](https://stenomod.blogspot.com) | Charley Shattuck | <img alt="Stenomod" src="https://2.bp.blogspot.com/-n7j50BDdjAg/WJECk94jwCI/AAAAAAAAAI4/2E-G1dgflccCltPFN9FEPI4QtMW62ttCQCK4B/s400/20170131_131923.jpgre" width="300px" align="right" /> Open source hardware. This has light (35g actuation) keys and a split design. See [Ted Morin's review of the Stenomod](http://www.tedmor.in/blog/posts/stenomod-affordable-steno-machine) as well as [Martin Körner's review](https://stenoblog.com/the-stenomod/). The name is supposed to hint at how the machine is "modular" and adaptable. | 2017-2018, superseded by the TinyMod |
+
 
 # Stenotype Machines
 
