@@ -8,7 +8,7 @@ The best practice for "and":
 
 This was chosen arbitrarily, because it is comfortable and there is little chance of a word boundary issue. "and" is a common word ending, so stenographers find it easy to remember to stroke `SKP`.
 
-`SKP` is also allows the use of phrases like `SKPU → and you` and `SKPEU → and he`.
+`SKP` is also allows the use of phrases like `SKPU → and you` and `SKPEU → and I`.
 
 There are some other strokes in the dictionary for "and". However, they are only to serve as a phonetic alternative when you are writing under pressure, and you can't remember `SKP`.  
 
