@@ -7,10 +7,6 @@
   - [Linux](#install-plover-on-linux)
     - [Arch](#install-plover-on-arch-linux-distribution)
     - [Gentoo](#install-plover-on-gentoo-linux-distribution)
-    - [Ubuntu](#install-plover-on-ubuntu-linux-distribution)
-    - [Other](#install-plover-on-other-linux-distributions)
-         - [AppImage Method](#appimage-method)
-         - [Other Approaches](#other-approaches)
 - [Setting up my machine](#setting-up-my-machine)
 
 ## Troubleshooting
@@ -67,6 +63,18 @@ Plover is set up! You can run Plover like you would any other application.
 
 ### Install Plover on Linux
 
+An [AppImage](http://appimage.org/) is provided: it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
+
+- Download it
+- [Make it executable](http://discourse.appimage.org/t/how-to-make-an-appimage-executable/80)
+- Launch it like a standard executable
+
+> **Note**: you can install the AppImage for your current user (and register Plover in your standard applications menu) by executing it with the `--install` flag. If you had previously installed another AppImage version of Plover, it will be automatically uninstalled and replaced.
+
+As of April 2021 AppImage files are not in the [latest stable version](https://github.com/openstenoproject/plover/releases/latest) but can be found in [weeklies](https://github.com/openstenoproject/plover/tags) or [weekly](https://github.com/openstenoproject/plover/releases). AppImage files will also be provided with the next stable release of Plover (4.0.0).
+
+#### Allowing Access to Serial Ports
+
 For devices such as the Georgi and Tiny Mod which have serial modes (Gemini PR, or TX Bolt), you will have to add yourself to the `uucp` or `dialout` groups depending on your distro. These are the owners of `/dev/ttyACM*`, which is usually where your keyboard will show up. You can run `ls -l /dev/ttyACM*` when your keyboard is plugged in to find out which group owns the port.
 
 To add a user to a group, you can use the command `sudo usermod -aG <group> <user>`.
@@ -91,38 +99,6 @@ Two AUR packages are provided:
 Currently, only a git ebuild for the `master` branch is provided.
 
 [Personal overlay.](https://framagit.org/3/ebuilds)
-
---------------------
-
-#### Install Plover on Ubuntu Linux distribution
-
-Stable releases can be installed from a dedicated PPA, see [ppa:benoit.pierre/plover](https://launchpad.net/~benoit.pierre/+archive/ubuntu/plover) for instructions.
-
-_2019-02-25 Note_: The PPA method doesn't currently appear to work with Ubuntu 18.04 Bionic Beaver ([there is a listing for Xenial however](https://launchpad.net/~benoit.pierre/+archive/ubuntu/plover/+packages)). One can use the [AppImage method](#appimage-method) instead. Similarly for weeklies one can use the AppImage method or [other approaches](#other-approaches) for installing on other Linux distributions.
-
---------------------
-
-#### Install Plover on other Linux distributions
-
-##### AppImage Method 
-
-An [AppImage](http://appimage.org/) is provided: it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
-
-- Download it
-- Add the user to the appropriate group
-- [Make it executable](http://discourse.appimage.org/t/how-to-make-an-appimage-executable/80)
-- Launch it like a standard executable
-
-Note: you can install the AppImage for your current user (and register Plover in your standard applications menu) by executing it with the `--install` flag. If you had previously installed another AppImage version of Plover, it will be automatically uninstalled and replaced.
-
-As of January 2019 AppImage files are not in the [latest stable version](https://github.com/openstenoproject/plover/releases/latest) but can be found in [weeklies](https://github.com/openstenoproject/plover/tags) or [weekly](https://github.com/openstenoproject/plover/releases).  
-
-##### Other Approaches 
-
-Other approaches could include:
-
- - Seeking to install from the `deb` file if you are using Debian or a Debian derived distribution (e.g. with `sudo apt install <path/deb file>` or using `dpkg` ), but you may need to do some work to deal with handling the dependencies.
- - Seeking to [install from source for Linux](https://github.com/openstenoproject/plover/tree/master/linux).
 
 --------------------
 
