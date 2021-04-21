@@ -90,7 +90,7 @@ Two AUR packages are provided:
 1. [plover](https://aur.archlinux.org/packages/plover/) for the latest stable release
 2. and [plover-git](https://aur.archlinux.org/packages/plover-git/) for the current `master`
 
- - These AUR packages do not come with the Plover plugins manager. This needs to be installed separately via [`pip install plover-plugins-manager`](https://pypi.org/project/plover-plugins-manager/).
+Note: the plugins manager is not part of `plover-git`, and is available as a [separate package](https://aur.archlinux.org/packages/plover_plugins_manager/).
 
 --------------------
 
