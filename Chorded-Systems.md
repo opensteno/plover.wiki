@@ -32,9 +32,11 @@ Free theory books are available [here](https://sillabix.gitbooks.io/dizionario-t
 
 Available as a plugin in Plover 4+ through the Plugins Manager: [plover-michela](https://pypi.python.org/pypi/plover-michela)
 
-### 🚧Melani
+### ✅Melani
 
-An orthographic theory for Italian writing based on the Tréal machine. Development currently in progress.
+An orthographic theory for Italian writing based on the Tréal machine.
+
+Available as a plugin in Plover 4+ through the Plugins Manager: [plover-melani](https://pypi.python.org/pypi/plover-melani)
 
 ## Korean
 
