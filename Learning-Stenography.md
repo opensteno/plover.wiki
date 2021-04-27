@@ -47,6 +47,10 @@ These sites aim to teach you steno theory, from the layout to the terminology to
 
     Qwerty Steno is a fantastic resource which has a tutorial on steno theory written by Mike Neale of the Open Steno community.
 
+- [The Steno Grind](https://noahrayroberts.com/apps/the-steno-grind/)
+
+    The Steno Grind provides interactive drills for any combination of exercises from _The Art of Chording_.
+
 - [Steno Jig](https://joshuagrams.github.io/steno-jig/)
 
     Steno Jig has a wide variety of words, sentences, etc that you can practice with optional stroke suggestions. There are several beginner drills, and a large set of vocabulary words, and sentence practice drills that you can work through to gradually learn the top 8,000 most used words. It has [Learn Plover! drills](https://joshuagrams.github.io/steno-jig/learn-plover.html) with stroke hints and lookahead display.
