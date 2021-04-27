@@ -35,6 +35,7 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
   - [Shortcut Key Names](#shortcut-key-names)
   - [Example Shortcuts](#Example-shortcuts)
   - ["Do Nothing" Translation](#do-nothing-translation)
+- [Escaping Special Characters](#Escaping Special Characters)
 - [Output Modes](#output-modes)
   - [Reset Command](#reset-command)
   - [Modes](#modes)
@@ -398,7 +399,26 @@ Here are the key names you'll want to use:
 
 Consult the code for the [full list of supported keyboard shortcut keys](https://github.com/openstenoproject/plover/blob/master/plover/key_combo.py#L21); however note that in the [latest version at the present](https://github.com/openstenoproject/plover/commit/d20167f4da549376af7d978dec5c17b1c4f94d89) these keys are not actually used; instead, an OS-specific function to convert from key name to key code (and return `None` if the key name is unrecognized) is passed as the second argument of `parse_key_combo`.
 
-Note that a particular key name will send an unmodified key. For example, for many typical keyboard layouts <code>{#braceleft}</code> will cause <code>[</code> to be outputted while <code>{#shift(braceleft)}</code> will cause <code>{</code> to be outputted.
+Note that a particular key name will send an unmodified key, according to the current keyboard layout. For example, for many typical keyboard layouts <code>{#braceleft}</code> will cause <code>[</code> to be outputted while <code>{#shift(braceleft)}</code> will cause <code>{</code> to be outputted.
+
+
+### Example Shortcuts
+
+Here are some shortcuts. They are in JSON format:
+
+- `"STPH-G": "{#right}"` — right arrow on the keyboard, for moving the cursor to the right once
+- `"SKWR-G": "{#shift(right)}"` — shift and right arrow on the keyboard, for selecting one character
+- `"SKWR-BG": "{#control(shift(right))}"` — shift, control, and right arrow on the keyboard, for selecting one word to the right on Windows/Linux
+- `"SKWR-BG": "{#option(shift(right))}"` — option (alt), control, and right arrow on the keyboard, for selecting one word to the right on Mac
+
+These next strokes are not particularly useful, but they show you what you can do with the command syntax:
+
+- `"TKAO*UP": "{#control(c v v v)}"` — copy, then paste 3 times
+- `"SKPH-Z": "{#control(z shift(z))"` — program-dependent, but possibly "undo/redo". Notice how the first z has only the control operator, and the second has both the control and the shift operator.
+
+Commands are case insensitive - adding capitals will not affect the output. `{#control(z shift(z))` is the same as `"{#CONTROL_L(Z SHIFT(Z))}"`
+
+### Escaping Special Characters
 
 Most symbols (e.g. `+, =, ~, r`) can just be included directly in the definition. But some symbols are part of the dictionary syntax and so need to be escaped: 
 
@@ -409,6 +429,9 @@ Most symbols (e.g. `+, =, ~, r`) can just be included directly in the definition
 | `}` | `\}`  |
 
 `\` is a special case. It must be escaped only if there's any possible ambiguity.
+
+Special case: `=content` might be interpreted as the invocation of a macro named `content`.
+Use `{#}=content` instead.
 
 If you edit the JSON file directly rather than with Plover's built-in editor/"Add translation" feature,
 you need to escape those characters in addition, according to JSON syntax:
@@ -442,29 +465,9 @@ Column explanation:
 * Plover input: how the entry can be added to the dictionary using Plover "Add translation"
 dialog. `(none)` means it's only possible to obtain the entry by editing the JSON in an
 external editor.
-* Plover output: what Plover will send to the emulated keyboard when the that stroke is
+* Plover output: what Plover will send to the emulated keyboard when that stroke is
 pressed.
 
-
-
-
-
-
-### Example Shortcuts
-
-Here are some shortcuts. They are in JSON format:
-
-- `"STPH-G": "{#right}"` — right arrow on the keyboard, for moving the cursor to the right once
-- `"SKWR-G": "{#shift(right)}"` — shift and right arrow on the keyboard, for selecting one character
-- `"SKWR-BG": "{#control(shift(right))}"` — shift, control, and right arrow on the keyboard, for selecting one word to the right on Windows/Linux
-- `"SKWR-BG": "{#option(shift(right))}"` — option (alt), control, and right arrow on the keyboard, for selecting one word to the right on Mac
-
-These next strokes are not particularly useful, but they show you what you can do with the command syntax:
-
-- `"TKAO*UP": "{#control(c v v v)}"` — copy, then paste 3 times
-- `"SKPH-Z": "{#control(z shift(z))"` — program-dependent, but possibly "undo/redo". Notice how the first z has only the control operator, and the second has both the control and the shift operator.
-
-Commands are case insensitive - adding capitals will not affect the output. `{#control(z shift(z))` is the same as `"{#CONTROL_L(Z SHIFT(Z))}"`
 
 ### "Do Nothing" Translation
 
