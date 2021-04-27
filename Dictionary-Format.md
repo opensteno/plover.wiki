@@ -35,7 +35,7 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
   - [Shortcut Key Names](#shortcut-key-names)
   - [Example Shortcuts](#Example-shortcuts)
   - ["Do Nothing" Translation](#do-nothing-translation)
-- [Escaping Special Characters](#Escaping Special Characters)
+- [Escaping Special Characters](#escaping-special-characters)
 - [Output Modes](#output-modes)
   - [Reset Command](#reset-command)
   - [Modes](#modes)
