@@ -291,7 +291,6 @@ If you want to always have steno on the go, you might consider finding a noteboo
 | [Zephyrus GX501](https://www.asus.com/ca-en/Laptops/ROG-ZEPHYRUS-GX501/) | 15"   | Asus        | 30-key   | $2500     | 4.85lbs |
 | Aorus [X5 v8](https://www.aorus.com/product-detail.php?p=744) and [X7 v8](https://www.aorus.com/product-detail.php?p=745) | 15", 17" | Aorus | 80-key* | $2600, $3000 | 5.51 lbs, 7.05 lbs |
 | [Predator Triton 700](https://us-store.acer.com/predator-triton-700-gaming-laptop-pt715-51-732q) | 15" | Acer | n-key (clicky keys) | $3000 | 5.3 lbs |
-| [Macbook Air 2020](https://support.apple.com/kb/SP813?locale=en_CA) | 13.3" | Apple | n-key | $1700 | 1.3 lbs |
 \* Untested for use with Plover
 
 ## Laptops that don't actually work with Plover
