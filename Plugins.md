@@ -478,7 +478,7 @@ IMPLICIT_HYPHEN_KEYS: Tuple[str, ...] = ('T-', '*', '-D')
 
 # Singular keys that are defined with suffix strokes in the dictionary to allow for folding
 # them into a stroke without an explicit definition, like -G as {^ing} for English
-SUFFIX_KEYS: Tuple[str, ...] = ('-Z')
+SUFFIX_KEYS: Tuple[str, ...] = ('-Z',)
 
 # The key in KEYS that serves as the "number key" like # in English
 NUMBER_KEY: Optional[str] = None
