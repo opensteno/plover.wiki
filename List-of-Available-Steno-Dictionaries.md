@@ -41,6 +41,11 @@ Stanley Sakai's repository on GitHub - [Stanley's Steno Dictionaries](https://gi
 
 [Diana MacDonald's dictionaries](https://github.com/dimonster/plover-dictionaries). These include symbols, currency, smart punctuation, design, and coding dictionaries.
 
+## Other dictionaries
+
+* [Emily's Symbol Dictionary](https://github.com/EPLHREU/emily-symbols) and [Emily's Modifier Dictionary](https://github.com/EPLHREU/emily-modifiers). The first allows you to type over 100 symbols with adjustable spacing and capitalization, the second allows you to input arbitrary keyboard shortcuts.
+* [Jade's Phrasing Dictionary](https://github.com/Jade-GG/plover_phrasing/), a python dictionary phrasing system that lets you write entire phrases such as "we don't really want to" in one stroke.
+
 ## Dictionaries for non-English languages
 
 | Language                      | Author       | 
