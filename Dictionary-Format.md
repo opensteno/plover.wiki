@@ -100,6 +100,8 @@ You can control some aspects of Plover with [strokes](#strokes-and-dictionaries)
 | Enable Output | `{PLOVER:RESUME}` | `PHRO*PB` (think PLON for "PLover ON") | Re-enable Plover's output. You can write this stroke to switch back from your keyboard into steno mode. |
 | Toggle Output | `{PLOVER:TOGGLE}` | `PHROLG` (think PLOLG, for PLOver toGGLe) | Toggle between output being enabled and disabled. |
 
+These commands are not in `commands.json` by default, but can be added to a dictionary:
+
 
 | Command name| Command | _Suggested_ Stroke | Description |
 |----------|----------| ----------| ----------| 
