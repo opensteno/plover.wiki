@@ -107,6 +107,12 @@ You can control some aspects of Plover with [strokes](#strokes-and-dictionaries)
 | Configure | `{PLOVER:CONFIGURE}` | `PHROFG` (think PLOFG, for PLOver conFiG) | Open and focus the Plover configuration window. |
 | Focus | `{PLOVER:FOCUS}` | `PHROFBGS` (think PLOFKS, for PLOver focus) | Open and focus the main Plover window. |
 | Quit | `{PLOVER:QUIT}` | `PHROBGT` (think PLOKT, for PLOver **qu**i**t**) | Quit Plover entirely. |
+| Set configuration | `{PLOVER:SET_CONFIG:option:value}`, `{PLOVER:SET_CONFIG:option1:value1,option2:value2,...}` | | Set Plover config option. |
+
+Example for `SET_CONFIG` Plover command:
+
+* `{PLOVER:SET_CONFIG:'translation_frame_opacity':100}`
+* `{PLOVER:SET_CONFIG:'start_attached':True,'start_capitalized':True}`
 
 ## Sending Symbols
 
