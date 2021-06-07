@@ -103,7 +103,12 @@ extensions that add features to anki. To install them, go to Tools -> Add-ons
     alternative strokes, or other formatting
 
 ## Useful Plover Extensions
-- [Plover cards](https://github.com/antistic/plover_cards)
+- [Plover Cards](https://github.com/antistic/plover_cards)
   - See previously typed words/phrases, sorted by various properties (e.g. last
     used, most used), choose your preferred stroke and add them into Anki.
+  - Command to quickly bring up the last X words you typed and their
+    suggestions in an Anki "Add Card" window
   - Requires [Anki Connect](https://ankiweb.net/shared/info/2055492159)
+- [Spectra Lexer](https://github.com/fourshade/spectra_lexer)
+  - Analyzes strokes and generates stroke diagrams (click save). Useful for
+    having stroke diagrams which explain the stroke.
