@@ -143,8 +143,9 @@ extensions that add features to anki. To install them, go to Tools -> Add-ons
     cards for
 - [Anki Simulator](https://ankiweb.net/shared/info/817108664)
   - Simulates your reviews over time. Useful for choosing settings (e.g. number
-    of new cards a day) that won't overwhelm you. (around 200-300 review cards
-    will take around half an hour, depending on your speed)
+    of new cards a day) that won't overwhelm you. (You can see how long you take
+    per card that day in the Stats window or below the list of decks, and use this
+    to see how many repetitions you want)
 - [Persistent Editor](https://ankiweb.net/shared/info/1686259334)
   - Keeps the editing window open while reviewing (but hides the current card
     until you've answered it). Useful if you are using a pre-made deck and
