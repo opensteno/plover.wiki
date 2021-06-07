@@ -73,6 +73,10 @@ lessons
 
 ## Useful Anki Add-ons
 
+[Anki Add-ons](https://docs.ankiweb.net/addons.html) are third party
+extensions that add features to anki. To install them, go to Tools -> Add-ons
+-> Get Add-ons.
+
 - [Automatic Scoring](https://ankiweb.net/shared/info/1765221856)
   - Automatically selects the difficulty of the card based on how long it took
     to answer it
