@@ -52,12 +52,61 @@ See the [anki docs here](https://docs.ankiweb.net/templates/intro.html),
 including the next few pages, for how to do this.
 
 Particular things that are useful for steno are:
+- [Text to speech](https://docs.ankiweb.net/templates/fields.html#text-to-speech)
 
-| link to docs | example code | description |
-| ------------ | ------------ | ----------- |
-| [Text to speech](https://docs.ankiweb.net/templates/fields.html#text-to-speech) | `{{tts en_US:Front}}` | Read out the text of the card, which is useful if you want to practice from dictation. |
-| [Typing input](https://docs.ankiweb.net/templates/fields.html#checking-your-answer) | `{{type:Back}}` | Type out the field and when you turn the card over it will color code any differences. Some people like to check the translation field, some people like to turn off their dictionaries and check for the strokes. You might want a separate field for checking, since you may want prefix/suffix cards like "{^ing}" but what you type out is actually "ing". Anki does not use this to pick the rating of the card. |
-| [Field Styling](https://docs.ankiweb.net/templates/styling.html#field-styling) | in the card: <br>`<span class="diagram">{{Strokes}}</span>` <br><br>in the styling:<br> `.diagram {font-family: "Stenodisplay Font"}` | There are lots of ways you can style your fields, like making the notes smaller or colour coding your fields. The example here uses [Kaoffie's Steno Font](https://github.com/Kaoffie/steno_font), which uses a font for the steno strokes to make it into a stroke diagram. You may want to [install the font](https://docs.ankiweb.net/templates/styling.html#installing-fonts) into Anki |
+```
+{{tts en_US:Front}}
+```
+Read out the text of the card, which is useful if you want to practice from
+dictation.
+
+- [Field Styling](https://docs.ankiweb.net/templates/styling.html#field-styling)
+
+in the card:
+
+```
+<span class="diagram">{{Strokes}}</span>
+```
+in the styling:
+```css
+.diagram {
+  font-family: "Stenodisplay Font"
+}
+```
+There are lots of ways you can style your fields, like making the notes smaller
+or colour coding your fields.
+
+The example here uses [Kaoffie's Steno
+Font](https://github.com/Kaoffie/steno_font), which uses a font for the steno
+strokes to make it into a stroke diagram. You may want to [install the
+font](https://docs.ankiweb.net/templates/styling.html#installing-fonts) into
+Anki if you can't install fonts on your computer or if you want a portable Anki
+deck.
+
+- [Typing input](https://docs.ankiweb.net/templates/fields.html#checking-your-answer)
+
+```
+{{type:Back}}
+````
+
+Type out the field and when you turn the card over it will color code any
+differences. Some people like to check the translation field, some people like
+to turn off their dictionaries and check for the strokes.
+
+You might want a
+separate field for checking, since you may want prefix/suffix cards like
+"{^ing}" but what you type out is actually "ing". Anki does not use this to pick
+the rating of the card.
+
+It is also possible to hide the text you are typing by adding the following to
+your styling. This might be useful if you want to focus on trusting your muscle
+memory.
+
+```css
+input[type=text] {
+  -webkit-text-security: disc;
+}
+```
 
 ## Pre-made Decks
 
