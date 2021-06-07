@@ -116,20 +116,7 @@ If you want to eventually caption speakers, you will need to be able to take dic
  
 ## Flashcard decks
 
-
-- [Steno3000](http://stenoknight.com/w/images/Steno3000.anki)
-
-    An [Anki](http://ankisrs.net/) flash card deck has been created to help review the the 3000 most common English words as a flash card deck. Going through these basic flash cards is one way to become familiar with which strokes correspond to which sounds or letters, and to briefs in general. Eventually, this can help learners memorize the most basic and common English words.
-
-    The deck is entirely based off the Dictionary included in Plover 2.1.1. It is divided up into levels from 1 to 15, starting at the most common words. On each card, on the front is the common word. Anki gives you a field where you can use Plover to type in the word that you see. Press Enter (or in steno, R-R) and Anki will show you all the briefs that produce the word, starting from the most abbreviated. From there, you can report back to Anki how difficult it was to recall the brief. Anki will schedule the next time that word is shown to you, accordingly.
-
-    The deck also includes briefs for phrases (where each word in the phrase is one of the most common 3000 words).
-
-- An Anki deck with the complete Plover dictionary as flash cards is available [here](https://github.com/percidae/Anki_Plover/releases/)
-
-- An Anki deck with the Top 10,000 Project Gutenberg words is available [here](https://github.com/jladdjr/anki-decks). This repo also contains a deck for studying the basic sounds that appear on the steno board.
-
-- Small (63 notes), beginner's Anki deck: [Steno order & phonetic strokes](https://ankiweb.net/shared/info/14548087)
+See [Using Anki for Learning Stenography](https://github.com/openstenoproject/plover/wiki/Using-Anki-for-Learning-Stenography)
 
 ## Other Typing Sites
 
