@@ -70,6 +70,8 @@ lessons
   - Basic sounds
 - [Steno order and Phonetic strokes](https://ankiweb.net/shared/info/14548087)
   - A small deck with cards on steno order and phonetic strokes
+- [percidae/Anki_Plover](https://github.com/percidae/Anki_Plover/releases/)
+  - Complete plover dictionary
 
 ## Useful Anki Add-ons
 
