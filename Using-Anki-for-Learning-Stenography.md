@@ -58,7 +58,8 @@ Particular things that are useful for steno are:
 {{tts en_US:Front}}
 ```
 Read out the text of the card, which is useful if you want to practice from
-dictation.
+dictation. You can also use the [AwesomeTTS](https://ankiweb.net/shared/info/1436550454)
+add-on for more voices.
 
 - [Field Styling](https://docs.ankiweb.net/templates/styling.html#field-styling)
 
