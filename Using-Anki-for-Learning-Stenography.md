@@ -155,6 +155,9 @@ extensions that add features to anki. To install them, go to Tools -> Add-ons
 - [Mini Format Pack](https://ankiweb.net/shared/info/295889520)
   - Gives you more formatting options in the menu. Useful for making lists of
     alternative strokes, or other formatting
+- [AwesomeTTS](https://ankiweb.net/shared/info/1436550454)
+  - Gives you access to a range of TTS voices and human recorded voices (Forvo).
+    
 
 ## Useful Plover Extensions
 - [Plover Cards](https://github.com/antistic/plover_cards)
