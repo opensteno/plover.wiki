@@ -134,8 +134,8 @@ extensions that add features to anki. To install them, go to Tools -> Add-ons
   - You still have to press "enter" to confirm, so you still have full control
   - You may want to adjust the default time to something different. You can
     [show the answer timer](https://docs.ankiweb.net/deck-options.html#general)
-    and look at your [answer button graph] to get an idea of what a reasonable
-    time might be.
+    and look at your [answer button graph](https://docs.ankiweb.net/stats.html#the-graphs)
+    to get an idea of what a reasonable time might be.
   - Pairs well with [Advanced Review Bottom Bar](https://ankiweb.net/shared/info/1136455830)
     which makes it easier to see which button has been pre-selected.
 - [Anki Connect](https://ankiweb.net/shared/info/2055492159)
