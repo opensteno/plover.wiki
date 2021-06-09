@@ -81,6 +81,18 @@ To add a user to a group, you can use the command `sudo usermod -aG <group> <use
 
 For example: `sudo usermod -aG dialout bob` or `sudo usermod -aG uucp sue`.
 
+#### Error relating to xcb.
+If the following error occurs when running the AppImage:
+> Could not load the Qt platform plugin "xcb" in "" even though it was found. This application failed to start because noQt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Ensure that `libxcb-util1` is installed, or whatever the equivalent package is on your distro (e.g., libxcb-util0 on Debian).
+
+If the error still persists, run the following:
+
+`./plover.AppImage -s plover_plugins install -v 'PyQt5==5.14.2' 'PyQt5-sip==12.7.2'`
+
+Note that the exact name of the AppImage will change depending on which version you install.
+
 --------------------
 
 #### Install Plover on Arch Linux distribution
