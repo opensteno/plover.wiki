@@ -45,6 +45,7 @@ Stanley Sakai's repository on GitHub - [Stanley's Steno Dictionaries](https://gi
 
 * [Emily's Symbol Dictionary](https://github.com/EPLHREU/emily-symbols) and [Emily's Modifier Dictionary](https://github.com/EPLHREU/emily-modifiers). The first allows you to type over 100 symbols with adjustable spacing and capitalization, the second allows you to input arbitrary keyboard shortcuts.
 * [Jade's Phrasing Dictionary](https://github.com/Jade-GG/plover_phrasing/), a python dictionary phrasing system that lets you write entire phrases such as "we don't really want to" in one stroke.
+* [JorWat's British Words](https://github.com/JorWat25/dictionaries/blob/main/british%20words.json), a dictionary of words and phrases found on the Wikipedia page, "Glossary of British terms not widely used in the United States".
 
 ## Dictionaries for non-English languages
 
