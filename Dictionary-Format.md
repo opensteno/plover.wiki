@@ -20,6 +20,9 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
   - [Lowercasing](#lowercasing)
     - [Lowercase Next Word](#lowercase-next-word)
     - [Lowercase Last Word](#lowercase-last-word)
+  - [Spacing](#spacing)
+    - [Suppress Next Space](#suppress-next-space)
+    - [Manually Add a Space](#manually-add-a-space)
   - [Canceling Formatting of Next Word](#canceling-formatting-of-next-word)
   - [Format Currency](#format-currency)
 - [Friendly Command Names](#friendly-command-names)
@@ -241,6 +244,25 @@ Forces the next letter to be lowercase, e.g. `{>}Plover` → `plover`
 Rewrite the last word to start with a lowercase letter, e.g. `Plover{*>}` → `plover`
 
 **Suggested stroke:** `HRO*ERD` (lowered)
+
+
+### Spacing
+
+#### Suppress Next Space
+
+- `{^^}`
+
+See also: [Retroactively Delete Space](#retroactively-delete-space)
+
+**Default stroke:** `TK-LS` (**D**e**l**ete **S**pace)
+
+#### Manually Add a Space
+
+- `{^ ^}`
+
+See also: [Retroactively Add Space](#retroactively-add-space)
+
+**Default stroke:** `S-P` (**SP**ace)
 
 ### Canceling Formatting of Next Word
 
