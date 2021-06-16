@@ -319,8 +319,12 @@ In a sufficiently-new Plover version, it's possible to use friendly names for so
 
 For detailed descriptions of the commands, see the other sections.
 
-| Meta | Equivalent |
+| Command/macro/meta | Equivalent |
 |------|------------|
+| `{*}`  | `=retrospective_toggle_asterisk` |
+| `{*!}` | `=retrospective_delete_space` |
+| `{*?}` | `=retrospective_insert_space` |
+| `{*+}` | `=repeat_last_stroke` |
 | `{^}` | `{:attach}` |
 | `{^word}` | `{:attach:^word}` |
 | `{word^}` | `{:attach:word^}` |
