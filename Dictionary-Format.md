@@ -7,6 +7,7 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
 - [JSON and RTF/CRE](#json-and-rtfcre)
 - [Plover Control Commands](#plover-control-commands)
 - [Sending Symbols](#sending-symbols)
+- [Prefix strokes](#prefix-strokes)
 - [Text Formatting](#text-formatting)
   - [Prefixes, Infixes, and Suffixes](#prefixes-infixes-and-suffixes)
   - [Glue Operator (Numbers, Fingerspelling)](#glue-operator-numbers-fingerspelling)
@@ -119,6 +120,8 @@ Example for `SET_CONFIG` Plover command:
 * `{PLOVER:SET_CONFIG:'translation_frame_opacity':100}`
 * `{PLOVER:SET_CONFIG:'start_attached':True,'start_capitalized':True}`
 
+As a side effect, `SET_CONFIG` also reload the (changed) dictionaries.
+
 ## Sending Symbols
 
 Since Plover 3.0.0, users can write full Unicode. You can use symbols in your JSON dictionary, or paste them into the "Add Translation" dialog (or into the dictionary manager). You can get symbols from a character insert panel in your operating system (if you have one), or you can copy and paste symbols from another application, such as a web browser.
@@ -130,6 +133,28 @@ Since Plover 3.0.0, users can write full Unicode. You can use symbols in your JS
   "TPHA*ES": "n̶o̶ yes"
 }
 ```
+
+## Prefix strokes
+
+It's possible to select the translation for a stroke depends on whether the previous word is finished.
+
+Given the dictionary:
+
+```json
+{
+	"S": "word",
+	"/S": "{prefix^}"
+}
+```
+
+with a stroke `S`, the translation `"/S": "{prefix^}"` is chosen; unless the previous word is not finished
+(for example if the previous translation is `{con^}`), then the translation `"S": "word"` is chosen.
+
+It's possible to explicitly mark a translation as "finished" with `{$}` (or equivalently `{:word_end}`).
+
+See this [blackbox test](https://github.com/openstenoproject/plover/blob/df65bf1c6e2e6e7f958f635f0a3922b0b7b80c63/test/test_blackbox.py#L1597-L1604)
+for an example.
+
 
 ## Text Formatting
 
@@ -314,6 +339,7 @@ For detailed descriptions of the commands, see the other sections.
 | `{MODE:CAPS}` | `{:mode:CAPS}` |
 | `{.}` | `{:stop:.}` |
 | `{,}` | `{:comma:,}` |
+| `{$}` | `{:word_end}` |
 
 Note that currently the `{#a}` form will be interpreted literally in the "Strokes" text box of the Plover "Add Translation" dialog box, however entering a stroke mapped to `{:key_combo:a}` will enter the raw stroke into the text box.
 
