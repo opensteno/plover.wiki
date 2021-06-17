@@ -131,7 +131,7 @@ Sites not made for steno are not ideal for use with Plover, but they offer good 
 - [10 Fast Fingers](https://10fastfingers.com/typing-test/english) *Bans steno users who break 100WPM*
 
     Short test of most common words.
-- [monkeytype](https://monkeytype.com/) *Steno above 120 words per minute is generally detected as bot-like and scores will not be saved.*
+- [monkeytype](https://monkeytype.com/) *Some steno users have reported having their scores not saved as they were detected as bot-like*
 
     Typing game with many different modes, including copy practice, timed practice, and quotes.
 
