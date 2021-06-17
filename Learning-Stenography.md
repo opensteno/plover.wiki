@@ -124,10 +124,14 @@ Sites not made for steno are not ideal for use with Plover, but they offer good 
 
 - [TypiNation](https://www.typination.com/)
 
-    Multiplayer typing game with a stenography user options. Has a mode to show steno strokes for each word based on the Plover default dictionary.
+    Multiplayer typing game with a stenography user option. Has a mode to show steno strokes for each word based on the Plover default dictionary.
 - [TypeRacer](http://typeracer.com) *Now bans steno users who show up in leaderboards, a sudden flip after years of steno users being allowed on the site*
 
     Online realtime typing competition.
+
+- [keyma.sh](https://keyma.sh)
+    Multiplayer typing website with a stenography world and public racing rooms.
+
 - [10 Fast Fingers](https://10fastfingers.com/typing-test/english) *Bans steno users who break 100WPM*
 
     Short test of most common words.
