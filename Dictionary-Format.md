@@ -275,11 +275,13 @@ Rewrite the last word to start with a lowercase letter, e.g. `Plover{*>}` → `p
 
 #### Suppress Next Space
 
-- `{^^}`
+- `{^^}` (or `{^}`)
 
 See also: [Retroactively Delete Space](#retroactively-delete-space)
 
 **Default stroke:** `TK-LS` (**D**e**l**ete **S**pace)
+
+This is a special case of an infix. See also [Prefixes, Infixes, and Suffixes](#prefixes-infixes-and-suffixes).
 
 #### Manually Add a Space
 
@@ -288,6 +290,8 @@ See also: [Retroactively Delete Space](#retroactively-delete-space)
 See also: [Retroactively Add Space](#retroactively-add-space)
 
 **Default stroke:** `S-P` (**SP**ace)
+
+This is a special case of an infix. See also [Prefixes, Infixes, and Suffixes](#prefixes-infixes-and-suffixes).
 
 ### Canceling Formatting of Next Word
 
