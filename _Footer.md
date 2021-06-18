@@ -1,1 +1,1 @@
-[Plover Wiki](https://github.com/openstenoproject/plover/wiki) — [Open Steno Project](http://openstenoproject.org) — [Plover Homepage](http://openstenoproject.org/plover)
+[Plover Wiki](https://github.com/openstenoproject/plover/wiki) — [Open Steno Project](https://openstenoproject.org) — [Plover Homepage](https://openstenoproject.org/plover)
