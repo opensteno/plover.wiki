@@ -1,6 +1,6 @@
 ### [Plover](https://github.com/openstenoproject/plover/wiki)
 
-- [Homepage (external)](http://www.openstenoproject.org/plover/)
+- [Homepage (external)](https://www.openstenoproject.org/plover/)
 - [Installation Guide](https://github.com/openstenoproject/plover/wiki/Installation-Guide)
 - [Supported Hardware](https://github.com/openstenoproject/plover/wiki/Supported-Hardware)
 - [Get Started with Plover](https://github.com/openstenoproject/plover/wiki/Beginner's-Guide:-Get-Started-with-Plover)
@@ -20,6 +20,6 @@
 
 ### [The Steno Community](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community)
 
-### [In-Browser Demo](http://stenoknight.com/kws.html)
+### [In-Browser Demo](https://stenoknight.com/kws.html)
 
 #### [Other Pages](https://github.com/openstenoproject/plover/wiki/Other-Pages)
