@@ -17,18 +17,19 @@ If you get stuck, see the [troubleshooting guide](https://github.com/openstenopr
 
 Unsure which version to download? You have a few options, depending on your needs:
 
-- [**Stable**](https://github.com/openstenoproject/plover/releases/latest) (Version 3.1.1)
+- [**The Continuous Release**](https://github.com/openstenoproject/plover/releases/tag/continuous) (version 4)
 
-The latest stable release.
+The latest features and developments. See the guides on this page ([Windows](#install-plover-on-windows), [Linux](#install-plover-on-linux), [Mac](#install-plover-on-mac)) to see which files to download and follow up instructions.
 
-- [**Weekly Releases**](https://github.com/openstenoproject/plover/releases) or [**Weekly Tags**](https://github.com/openstenoproject/plover/tags) (Version 4)
+If you are upgrading from version 3, you may need to delete `main.json` and `commands.json` (make sure to backup any of your changes first!) so that you can upgrade to the new dictionary.
 
-Includes the latest features and developments. As of 26 Jan 2020, most folk on the [Plover Discord Server](https://discord.gg/0lQde43a6dGmAMp2) recommend this version. If you are upgrading from version 3, you may need to delete `main.json` and `commands.json` (make sure to backup any of your changes first!) so that you can upgrade to the new dictionary.
+- [**Other releases**](https://github.com/openstenoproject/plover/releases)
 
+If you are looking for a specific version of Plover. It is usually recommended that you download the continuous version above, but if you are upgrading you may want to look here for the list of things that have changed since your previous version.
 
-- **Source**
+- **Source** ([Windows](https://github.com/openstenoproject/plover/tree/master/windows), [Linux](https://github.com/openstenoproject/plover/tree/master/linux), [Mac](https://github.com/openstenoproject/plover/tree/master/osx))
 
-If you want to build from source (e.g. if you are a developer), there are OS-specific guides for [Windows](https://github.com/openstenoproject/plover/tree/master/windows), [Linux](https://github.com/openstenoproject/plover/tree/master/linux), and [Mac](https://github.com/openstenoproject/plover/tree/master/osx). Follow those guides to get your environments setup and run or build the source.
+If you want to build from source (e.g. if you are a developer), follow the guide for your OS linked above.
 
 ## Installation
 
