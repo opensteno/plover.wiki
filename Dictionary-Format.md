@@ -2,9 +2,11 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
 
 **Table of Contents**
 
-- [About Strokes and Dictionaries](#strokes-and-dictionaries)
+- [About Strokes and Dictionaries](#about-strokes-and-dictionaries)
 - [Plover's Default Dictionaries](#plovers-default-dictionaries)
+  - [Dictionary priority](#dictionary-priority)
 - [JSON and RTF/CRE](#json-and-rtfcre)
+  - [Limitations](#limitations)
 - [Plover Control Commands](#plover-control-commands)
 - [Sending Symbols](#sending-symbols)
 - [Prefix strokes](#prefix-strokes)
@@ -37,16 +39,16 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
 - [Keyboard Shortcuts](#keyboard-shortcuts)
   - [Modifier Names](#modifier-names)
   - [Shortcut Key Names](#shortcut-key-names)
-  - [Example Shortcuts](#Example-shortcuts)
+  - [Example Shortcuts](#example-shortcuts)
+  - [Escaping Special Characters](#escaping-special-characters)
   - ["Do Nothing" Translation](#do-nothing-translation)
-- [Escaping Special Characters](#escaping-special-characters)
 - [Output Modes](#output-modes)
   - [Reset Command](#reset-command)
   - [Modes](#modes)
   - [Custom Modes](#custom-modes)
 - [Summary of suggested commands you can cut and paste into your dictionary](#summary-of-suggested-commands-you-can-cut-and-paste-into-your-dictionary)
 
-## Strokes and Dictionaries 
+## About Strokes and Dictionaries 
 If you are new to stenography:
 
 - A _stroke_ is a group of keyboard keys that are pressed simultaneously to produce output. As soon as all keys on the keyboard are released, the steno machine sends out that entire chord of key presses as a stroke. 
@@ -592,7 +594,7 @@ Here are some other examples:
 | `{MODE:SET_SPACE:-}` | The-quick-brown-fox-jumps-over-the-lazy-dog. | 
 | `{MODE:SET_SPACE:😁}` | The😁quick😁brown😁fox😁jumps😁over😁the😁lazy😁dog. | 
 
-### Summary of suggested commands you can cut and paste into your dictionary
+## Summary of suggested commands you can cut and paste into your dictionary
 
 Here is a summary of the suggested commands you can cut and paste into your personal dictionary:
 
