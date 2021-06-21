@@ -9,12 +9,14 @@ in order to use that workflow to get the table of contents updated. I think in t
 
 - [Overview](#overview)
 - [Tutorial / Textbook / Drills](#tutorial--textbook--drills)
+  - [Stenography theory](#stenography-theory)
+  - [Practice writing using stenography](#practice-writing-using-stenography)
 - [Tools](#tools)
 - [Dictation](#dictation)
-- [Other Typing Sites](#other-typing-sites)
 - [Volunteer Projects Needing Transcription](#volunteer-projects-needing-transcription)
 - [Flashcard decks](#flashcard-decks)
-- [Materials to Print](#materials-to-print)
+- [Other Typing Sites](#other-typing-sites)
+- [Cheat sheets](#cheat-sheets)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -140,9 +142,30 @@ Sites not made for steno are not ideal for use with Plover, but they offer good 
 
     Typing game with many different modes, including copy practice, timed practice, and quotes.
 
-## Materials to Print
+## Cheat sheets
 
-When starting to learn the steno layout, you might be using a QWERTY keyboard and you'll need to map between them. It's helpful to have a chart printed in case you get lost.
+Quick image and text references.
 
-- [A QWERTY to steno chart showing just the QWERTY keys next to their steno counterparts](https://lh3.googleusercontent.com/-w2QPSfUjHo8/V18o1J9cZNI/AAAAAAAAA-s/qPYSz2XkJhoLARsznLA_rMAq26i_G6oPgCLcB/s1600/US.png)
-- [A QWERTY to steno chart which is just a standard keyboard, with another set of letters in a different color to show the steno keys](http://i.imgur.com/qIh1iJ0.png)
+- QWERTY to steno layout
+  - [Steno board next to the QWERTY layout](https://lh3.googleusercontent.com/-w2QPSfUjHo8/V18o1J9cZNI/AAAAAAAAA-s/qPYSz2XkJhoLARsznLA_rMAq26i_G6oPgCLcB/s1600/US.png)
+  - [Steno keys on top of a QWERTY keyboard (one)](http://i.imgur.com/qIh1iJ0.png)
+  - [Steno keys on top of a QWERTY keyboard (two)](https://cdn.discordapp.com/attachments/136953735426473984/856464615469875200/Keyboard_Mapping.png)
+
+- [Learn Plover! Cheat sheet](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet)
+    - [Chart with all the standard sounds in Plover on the steno board](https://docs.google.com/file/d/1Yi93aHaxe3L-_ePtq3bujv7o1CCLmmgim8iuL_Sx2IY/edit)
+    - [Which fingers to use for each key](https://docs.google.com/file/d/1grC3Bv3FCAVeNez4OzjzkGJDwQj4JouclzXNdpWzyF4/edit)
+    - [Steno order](https://docs.google.com/file/d/1jhAEN4NfSmbCcuLRug_h1TKdWSKOcQYAxlkFuBopXs4/edit)
+    - Quick text references for:
+      - [Fingerspelling](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_108)
+      - [Briefs](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_202)
+      - [Prefix/Suffix strokes](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_301)
+      - [Non-letters](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_405)
+      - [Numbers](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_503)
+
+- [Steno Explained](https://steno.sammdot.ca/explainers)
+  - [Steno Terminology](https://steno.sammdot.ca/steno-terminology.png)
+  - [Plover Theory Basics](https://steno.sammdot.ca/plover-basics.png)
+  - [Numbers](https://steno.sammdot.ca/plover-numbers.png)
+  - [Fingerspelling](https://steno.sammdot.ca/plover-fingerspelling.png)
+  - charts for popular dictionary systems (e.g. for symbols and phrasing) and other language theories also available on [Steno Explained](https://steno.sammdot.ca/explainers)
+
