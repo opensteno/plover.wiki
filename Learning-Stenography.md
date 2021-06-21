@@ -151,16 +151,16 @@ Quick image and text references.
   - [Steno keys on top of a QWERTY keyboard (one)](http://i.imgur.com/qIh1iJ0.png)
   - [Steno keys on top of a QWERTY keyboard (two)](https://cdn.discordapp.com/attachments/136953735426473984/856464615469875200/Keyboard_Mapping.png)
 
-- [Learn Plover! Cheat sheet](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet)
+- [Learn Plover! Cheat sheet](https://sites.google.com/site/learnplover/appendix-cheat-sheet)
     - [Chart with all the standard sounds in Plover on the steno board](https://docs.google.com/file/d/1Yi93aHaxe3L-_ePtq3bujv7o1CCLmmgim8iuL_Sx2IY/edit)
     - [Which fingers to use for each key](https://docs.google.com/file/d/1grC3Bv3FCAVeNez4OzjzkGJDwQj4JouclzXNdpWzyF4/edit)
     - [Steno order](https://docs.google.com/file/d/1jhAEN4NfSmbCcuLRug_h1TKdWSKOcQYAxlkFuBopXs4/edit)
     - Quick text references for:
-      - [Fingerspelling](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_108)
-      - [Briefs](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_202)
-      - [Prefix/Suffix strokes](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_301)
-      - [Non-letters](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_405)
-      - [Numbers](https://sites.google.com/site/ploverdoc/appendix-cheat-sheet?authuser=0#h.p_ID_503)
+      - [Fingerspelling](https://sites.google.com/site/learnplover/appendix-cheat-sheet#TOC-Fingerspelling)
+      - [Briefs](https://sites.google.com/site/learnplover/appendix-cheat-sheet#TOC-Briefs)
+      - [Prefix/Suffix strokes](https://sites.google.com/site/learnplover/appendix-cheat-sheet#TOC-Prefix-And-Suffix-Strokes)
+      - [Non-letters](https://sites.google.com/site/learnplover/appendix-cheat-sheet#TOC-Non-Letters)
+      - [Numbers](https://sites.google.com/site/learnplover/appendix-cheat-sheet#TOC-Numbers)
 
 - [Steno Explained](https://steno.sammdot.ca/explainers)
   - [Steno Terminology](https://steno.sammdot.ca/steno-terminology.png)
