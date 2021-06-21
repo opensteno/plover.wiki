@@ -1,12 +1,15 @@
 **Table of Contents**
 
+- [Troubleshooting](#troubleshooting)
 - [Select a version](#select-a-version)
 - [Installation](#installation)
-  - [Windows](#install-plover-on-windows)
-  - [Mac](#install-plover-on-mac)
-  - [Linux](#install-plover-on-linux)
-    - [Arch](#install-plover-on-arch-linux-distribution)
-    - [Gentoo](#install-plover-on-gentoo-linux-distribution)
+  - [Install Plover on Windows](#install-plover-on-windows)
+  - [Install Plover on Mac](#install-plover-on-mac)
+  - [Install Plover on Linux](#install-plover-on-linux)
+    - [Allowing Access to Serial Ports](#allowing-access-to-serial-ports)
+    - [Error relating to xcb.](#error-relating-to-xcb)
+    - [Install Plover on Arch Linux distribution](#install-plover-on-arch-linux-distribution)
+    - [Install Plover on Gentoo Linux distribution](#install-plover-on-gentoo-linux-distribution)
 - [Setting up my machine](#setting-up-my-machine)
 
 ## Troubleshooting
