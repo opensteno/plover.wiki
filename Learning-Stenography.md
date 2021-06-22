@@ -124,9 +124,12 @@ See [Using Anki for Learning Stenography](https://github.com/openstenoproject/pl
 
 Sites not made for steno are not ideal for use with Plover, but they offer good quality practice material for the intermediate stenographer, or to judge your skills with a metric.
 
+Depending on the site, you might want to adjust Plover's spacing setting (before or after).
+
 - [TypiNation](https://www.typination.com/)
 
     Multiplayer typing game with a stenography user option. Has a mode to show steno strokes for each word based on the Plover default dictionary.
+
 - [TypeRacer](http://typeracer.com) *Now bans steno users who show up in leaderboards, a sudden flip after years of steno users being allowed on the site*
 
     Online realtime typing competition.
@@ -141,6 +144,16 @@ Sites not made for steno are not ideal for use with Plover, but they offer good 
 - [monkeytype](https://monkeytype.com/) *Some steno users have reported having their scores not saved as they were detected as bot-like*
 
     Typing game with many different modes, including copy practice, timed practice, and quotes.
+
+    You may want to change some settings for steno input to work well:
+
+    | setting name    | setting |
+    | --------------- | ------- |
+    | freedom mode    | on      |
+    | strict space    | on      |
+    | stop on error   | off     |
+    | confidence mode | off     |
+    | quick end       | off     |
 
 ## Cheat sheets
 
