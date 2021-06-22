@@ -7,7 +7,7 @@
   - [Install Plover on Mac](#install-plover-on-mac)
   - [Install Plover on Linux](#install-plover-on-linux)
     - [Allowing Access to Serial Ports](#allowing-access-to-serial-ports)
-    - [Error relating to xcb.](#error-relating-to-xcb)
+    - [Error relating to xcb](#error-relating-to-xcb)
     - [Install Plover on Arch Linux distribution](#install-plover-on-arch-linux-distribution)
     - [Install Plover on Gentoo Linux distribution](#install-plover-on-gentoo-linux-distribution)
 - [Setting up my machine](#setting-up-my-machine)
@@ -86,7 +86,7 @@ To add a user to a group, you can use the command `sudo usermod -aG <group> <use
 
 For example: `sudo usermod -aG dialout bob` or `sudo usermod -aG uucp sue`.
 
-#### Error relating to xcb.
+#### Error relating to xcb
 If the following error occurs when running the AppImage:
 > Could not load the Qt platform plugin "xcb" in "" even though it was found. This application failed to start because noQt platform plugin could be initialized. Reinstalling the application may fix this problem.
 
