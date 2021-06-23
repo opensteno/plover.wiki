@@ -1,6 +1,7 @@
 **Table of Contents**
 
 - [Plover](#plover)
+  - [What is Plover?](#what-is-plover)
   - [Why does Plover exist?](#why-does-plover-exist)
   - [How does it compare to alternative layouts like Dvorak and Colemak?](#how-does-it-compare-to-alternative-layouts-like-dvorak-and-colemak)
   - [Will stenography be replaced with automatic voice recognition?](#will-stenography-be-replaced-with-automatic-voice-recognition)
