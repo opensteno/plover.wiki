@@ -2,6 +2,8 @@
 
 - [Plover](#plover)
   - [Why does Plover exist?](#why-does-plover-exist)
+  - [How does it compare to alternative layouts like Dvorak and Colemak?](#how-does-it-compare-to-alternative-layouts-like-dvorak-and-colemak)
+  - [Will stenography be replaced with automatic voice recognition?](#will-stenography-be-replaced-with-automatic-voice-recognition)
   - [What theory is Plover's default dictionary based on?](#what-theory-is-plovers-default-dictionary-based-on)
   - [Where can I find other people who use Plover?](#where-can-i-find-other-people-who-use-plover)
 - [Using Plover](#using-plover)
@@ -32,6 +34,18 @@ So Plover has a double-pronged approach:
 
 1. Find people who want to learn steno, whether just as amateurs or as aspiring professionals, and give them a cheap, simple, and fun way to try it out.
 1. Then, for those few who find that they've got both a gift and a passion for steno, provide an opportunity to turn that skill into a career, feeding the talent pools for future professional stenographers and ensuring that steno as a profession will survive into the future.
+
+### How does it compare to alternative layouts like Dvorak and Colemak?
+
+In terms of speed, professional stenographers are expected to get to 225wpm at minimum, and the [world record is 360wpm](https://www.guinnessworldrecords.com/world-records/fastest-realtime-court-reporter-(stenotype-writing)). Audiobooks are narrated at around 150wpm ([source from an Audible/iTunes book provider](https://help.acx.com/s/article/how-long-will-my-narrated-audiobook-be)). The world record typist, Barbara Blackburn, has achieved a peak speed of 212wpm on Dvorak.
+
+In terms of comfort, many people say than stenography is more comfortable. Here is [ Mirabai's article on the ergonomic argument for stenography](http://plover.stenoknight.com/2010/05/ergonomic-argument.html). There are fewer keys and therefore less finger movement. You write chords, not letters, so that reduces vertical movement. And you don't write out every single character — spaces are automatically inserted, and you can write whole words and phrases with a single stroke.
+
+### Will stenography be replaced with automatic voice recognition?
+
+Mirabai Knight has done [a presentation](https://www.youtube.com/watch?v=XKe1O7ppyqQ) on this topic. As a summary, automatic voice recognition is still not accurate enough in certain situations such as if there is bad audio, someone speaking with a non-standard accent, or if the cost of certain mistakes is too high.
+
+Some people are experimenting with voice typing technology, where someone who knows the voice recognition software well speaks into a special mic.
 
 ### What theory is Plover's default dictionary based on?
 
