@@ -23,6 +23,14 @@
   - [Can I use my Luminex/Stentura/Lightspeed/other stenotype machine?](#can-i-use-my-luminexstenturalightspeedother-stenotype-machine)
 
 ## Plover
+
+### What is Plover?
+
+
+[![Plover Dictionary Update Demo](https://img.youtube.com/vi/62l64Acfidc/0.jpg)](https://youtu.be/62l64Acfidc "Plover Dictionary Update Demo")
+
+[(click to view video)](https://youtu.be/62l64Acfidc "Plover Dictionary Update Demo")
+
 ### Why does Plover exist?
 
 Falling numbers of graduates from steno schools and the high attrition of retiring stenographers initially caused [Mirabai Knight](http://StenoKnight.com) to worry about the future of her profession, as inferior non-verbatim systems (e.g., ER,
@@ -138,8 +146,9 @@ delivery of text with no buffer flushing or time delay.
 1. And, of course, its biggest feature: It's 100% free and open source. You can download it, keep it on a USB key, and have it to hand as a backup in case something happens to your CAT software. You can distribute it to interested friends and potential steno students. You can run it on as many computers as you like, with absolutely no restrictions. And, if you
 know how to program in Python, you can modify it and change it to your heart's delight.
 
-Plover Dictionary Update Demo:
-[![Plover Dictionary Update Demo](https://img.youtube.com/vi/eSU5JlVXT1A/0.jpg)](https://www.youtube.com/watch?v=eSU5JlVXT1A)
+Plover Dictionary Update Demo (YouTube link):
+
+[![Plover Dictionary Update Demo](https://img.youtube.com/vi/eSU5JlVXT1A/0.jpg)](https://youtu.be/eSU5JlVXT1A "Plover Dictionary Update Demo")
 
 ### Can I use my Luminex/Stentura/Lightspeed/other stenotype machine?
 
