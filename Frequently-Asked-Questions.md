@@ -89,6 +89,8 @@ You can see the [2021 community survey results](https://docs.google.com/forms/d/
 
 Aerick made a [youtube video showing his progress over 5 months](https://www.youtube.com/watch?v=28v3cm21uAA), where he was able to get to 100-160wpm, depending on the text.
 
+People in professional stenography schools often expect to take about 2 years to get to 225wpm with 98% accuracy. However, stenography school is not a necessarily a one-to-one comparison to your personal use case, since it is designed as a track to being a professional court reporter/live captioner/CART provider etc. This may involve learning specific legal terminology, medical terminology, CAT software training, how courts work etc.
+
 ## Comparisons to professional stenography
 ### Why does steno need amateurs?
 
