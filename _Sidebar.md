@@ -12,7 +12,7 @@
 ### Stenography
 
 - [Stenography Overview](https://github.com/openstenoproject/plover/wiki/Stenography-overview)
-- [Plover and Professional Stenography](https://github.com/openstenoproject/plover/wiki/Plover-and-Professional-Stenography)
+- [FAQ](https://github.com/openstenoproject/plover/wiki/Frequently-Asked-Questions-(FAQ))
 - [Glossary](https://github.com/openstenoproject/plover/wiki/Glossary)
 - [Learning Resources](https://github.com/openstenoproject/plover/wiki/Learning-Stenography)
 - [Brief Ideas](https://github.com/openstenoproject/plover/wiki/Brief-Ideas)
