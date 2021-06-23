@@ -10,7 +10,8 @@
   - [Can I use Plover for normal computer use?](#can-i-use-plover-for-normal-computer-use)
   - [Can I use Plover for programming?](#can-i-use-plover-for-programming)
     - [How can I type in snake/camel/pascal/etc. case?](#how-can-i-type-in-snakecamelpascaletc-case)
-  - [Can I use Plover for another language?](#can-i-use-plover-for-another-language)
+  - [Can I use Plover for languages other than English?](#can-i-use-plover-for-languages-other-than-english)
+  - [How long does it take to learn?](#how-long-does-it-take-to-learn)
 - [Comparisons to professional stenography](#comparisons-to-professional-stenography)
   - [Why does steno need amateurs?](#why-does-steno-need-amateurs)
   - [What is Steno Arcade?](#what-is-steno-arcade)
@@ -78,9 +79,15 @@ Yes, and many people do!
 
 You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#modes), [control capitalisation](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#capitalizing), or type symbols like `_`.
 
-### Can I use Plover for another language?
+### Can I use Plover for languages other than English?
 
 Plover supports custom systems, so you implement a different language system in Plover. Here's a list of current [chorded systems](https://github.com/openstenoproject/plover/wiki/Chorded-Systems) that have been made.
+
+### How long does it take to learn?
+
+You can see the [2021 community survey results](https://docs.google.com/forms/d/1lPX-DkdqNm0L0JfgjjxwQqvYxwSMtB8HmiMCcIhAcS0/viewanalytics)to see how long people have been learning stenography, and what their speed is. It is reasonable to get to around your qwerty speed in about 6 months, though of course it depends on your qwerty speed and how you practice.
+
+Aerick made a [youtube video showing his progress over 5 months](https://www.youtube.com/watch?v=28v3cm21uAA), where he was able to get to 100-160wpm, depending on the text.
 
 ## Comparisons to professional stenography
 ### Why does steno need amateurs?
@@ -121,3 +128,4 @@ Plover Dictionary Update Demo:
 ### Can I use my Luminex/Stentura/Lightspeed/other stenotype machine?
 
 Yes! See the [stenotype machine section in supported hardware](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#stenotype-machines) for machines that have been confirmed to work with Plover, and any specific setup instructions you may need to follow.
+
