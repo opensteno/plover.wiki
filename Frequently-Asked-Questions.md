@@ -1,6 +1,7 @@
 **Table of Contents**
 
 - [Plover](#plover)
+  - [What is stenography?](#what-is-stenography)
   - [What is Plover?](#what-is-plover)
   - [Why does Plover exist?](#why-does-plover-exist)
   - [How does it compare to alternative layouts like Dvorak and Colemak?](#how-does-it-compare-to-alternative-layouts-like-dvorak-and-colemak)
@@ -25,12 +26,15 @@
 
 ## Plover
 
-### What is Plover?
-
+### What is stenography?
 
 [![Plover Dictionary Update Demo](https://img.youtube.com/vi/62l64Acfidc/0.jpg)](https://youtu.be/62l64Acfidc "Plover Dictionary Update Demo")
 
 [(click to view video)](https://youtu.be/62l64Acfidc "Plover Dictionary Update Demo")
+
+### What is Plover?
+
+Plover is a 100% free, open source steno program that lets you use your keyboard as a steno machine.
 
 ### Why does Plover exist?
 
@@ -58,7 +62,7 @@ Some people are experimenting with voice typing technology, where someone who kn
 
 ### What theory is Plover's default dictionary based on?
 
-It's basically Mirabai Knight's personal dictionary, which is a mix of New York Career Institute theory and Sten Ed, with several thousand tweaks, briefs, and additions of her own. Plover works with dictionaries in rtf/cre format, exportable from just about any CAT software.
+It's basically Mirabai Knight's personal dictionary, which is a mix of New York Career Institute theory and Sten Ed, with several thousand tweaks, briefs, and additions of her own.
 
 ### Where can I find other people who use Plover?
 
@@ -155,3 +159,6 @@ Plover Dictionary Update Demo (YouTube link):
 
 Yes! See the [stenotype machine section in supported hardware](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#stenotype-machines) for machines that have been confirmed to work with Plover, and any specific setup instructions you may need to follow.
 
+### Can I use my dictionaries from another program?
+
+Yes, Plover supports the RTF/CRE format, which is exportable from just about any CAT software.
