@@ -27,7 +27,7 @@ A Plover feature enabling a standard keyboard to [stroke](#stroke) a [chord](#ch
 
 <img alt="toggle arpeggiating checkbox to enable" src="https://media.discordapp.net/attachments/144999734254370816/712119290442023042/unknown.png" width="40%">
 
-The term "arpeggiate" is analogous to individually playing each note of a musical chord.  See [Materials to Print](#https://github.com/openstenoproject/plover/wiki/Learning-Stenography#materials-to-print) for pictures of how keyboard keys correspond to steno keys.
+The term "arpeggiate" is analogous to individually playing each note of a musical chord.  See [[Cheat Sheets|Learning-Stenography#cheat-sheets]] for pictures of how keyboard keys correspond to steno keys.
 
 ### Brief
     
