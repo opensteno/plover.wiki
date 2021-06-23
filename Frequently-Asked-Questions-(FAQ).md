@@ -1,0 +1,123 @@
+**Table of Contents**
+
+- [Plover](#plover)
+  - [Why does Plover exist?](#why-does-plover-exist)
+  - [What theory is Plover's default dictionary based on?](#what-theory-is-plovers-default-dictionary-based-on)
+  - [Where can I find other people who use Plover?](#where-can-i-find-other-people-who-use-plover)
+- [Using Plover](#using-plover)
+  - [How can I get started?](#how-can-i-get-started)
+  - [Do I need a fancy machine?](#do-i-need-a-fancy-machine)
+  - [Can I use Plover for normal computer use?](#can-i-use-plover-for-normal-computer-use)
+  - [Can I use Plover for programming?](#can-i-use-plover-for-programming)
+    - [How can I type in snake/camel/pascal/etc. case?](#how-can-i-type-in-snakecamelpascaletc-case)
+  - [Can I use Plover for another language?](#can-i-use-plover-for-another-language)
+- [Comparisons to professional stenography](#comparisons-to-professional-stenography)
+  - [Why does steno need amateurs?](#why-does-steno-need-amateurs)
+  - [What is Steno Arcade?](#what-is-steno-arcade)
+    - [Is Steno Arcade going to put steno schools out of business?](#is-steno-arcade-going-to-put-steno-schools-out-of-business)
+  - [Is Plover going to put CAT software companies out of business?](#is-plover-going-to-put-cat-software-companies-out-of-business)
+  - [What are some features in Plover not commonly found in most CAT software?](#what-are-some-features-in-plover-not-commonly-found-in-most-cat-software)
+  - [Can I use my Luminex/Stentura/Lightspeed/other stenotype machine?](#can-i-use-my-luminexstenturalightspeedother-stenotype-machine)
+
+## Plover
+### Why does Plover exist?
+
+Falling numbers of graduates from steno schools and the high attrition of retiring stenographers initially caused [Mirabai Knight](http://StenoKnight.com) to worry about the future of her profession, as inferior non-verbatim systems (e.g., ER,
+Typewell, C-Print, automated speech recognition) threaten to fill in the supply vacuum caused by a shortage of steno professionals.
+
+At the same time, she saw steno's great potential in helping to improve the lives of the large number of people who work in front of computers all day, whether they're writing prose, creating software, entering data, or communicating in text with friends and coworkers.  As a method of text entry, Qwerty is inefficient and unergonomic, but so far it hasn't been supplanted by any of the competing systems (such as [Dvorak](http://en.wikipedia.org/wiki/Dvorak_Simplified_Keyboard) or [Colemak](http://en.wikipedia.org/wiki/Keyboard_layout#Colemak)), because they're simply not powerful enough to justify the time investment necessary to learn them. Steno, on the other hand, is.
+
+So Plover has a double-pronged approach:
+
+1. Find people who want to learn steno, whether just as amateurs or as aspiring professionals, and give them a cheap, simple, and fun way to try it out.
+1. Then, for those few who find that they've got both a gift and a passion for steno, provide an opportunity to turn that skill into a career, feeding the talent pools for future professional stenographers and ensuring that steno as a profession will survive into the future.
+
+### What theory is Plover's default dictionary based on?
+
+It's basically Mirabai Knight's personal dictionary, which is a mix of New York Career Institute theory and Sten Ed, with several thousand tweaks, briefs, and additions of her own. Plover works with dictionaries in rtf/cre format, exportable from just about any CAT software.
+
+### Where can I find other people who use Plover?
+
+Check out these [links to the community](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community).
+
+## Using Plover
+### How can I get started?
+
+The [Beginner's Guide](https://github.com/openstenoproject/plover/wiki/Beginner's-Guide:-Get-Started-with-Plover) has everything you need to get started, including how to install Plover, what hardware you need, and how to practice and learn.
+
+### Do I need a fancy machine?
+
+No! You can just get started and try Plover out on the keyboard you are using right now.
+
+However, some keyboards will be easier to use for stenography than others. In particular, it's much easier on an [NKRO keyboards](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#whats-nkro) or keyboards without stagger.
+
+[Find more information in this section of the beginner's guide](https://github.com/openstenoproject/plover/wiki/Beginner's-Guide:-Get-Started-with-Plover#connect-a-compatible-keyboard-or-stenography-machine), or in the [keyboards section of the hardware page](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#keyboards).
+
+### Can I use Plover for normal computer use?
+
+Yes! Plover can send nearly every keyboard key or combination you like. See the [dictionary format](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#keyboard-shortcuts) for more information.
+
+The only limitation is that it cannot hold down keys (for example, if you want to shift+drag). There is currently a [pull request](https://github.com/openstenoproject/plover/pull/1278) for this, so hopefully it will be possible soon.
+
+Since there are many symbols and modifiers and not all of these are defined in the default Plover dictionaries, you may be interested in some dictionaries and plugins other people have made:
+
+ - [Emily Symbols](https://github.com/EPLHREU/emily-symbols)
+ - [Emily Modifiers](https://github.com/EPLHREU/emily-modifiers)
+ - [Plover Emoji](https://github.com/morinted/plover_emoji)
+
+### Can I use Plover for programming?
+
+Yes, and many people do!
+
+- There are some dictionaries on [stenodict](https://www.openstenoproject.org/stenodict/) for the command line and vim. [Di's steno dictionaries](https://github.com/didoesdigital/steno-dictionaries) include dictionaries made for specific programming languages as well
+- [Typey type includes community lessons](https://didoesdigital.com/typey-type/lessons) related to various programming languages such as [Ruby](https://didoesdigital.com/typey-type/lessons/collections/tech/ruby/)
+- The author of [Art of Chording](https://www.artofchording.com/) (a Plover theory textbook) is a programmer and [there is a video of him walking through how he uses steno for programming fizzbuzz](https://www.youtube.com/watch?v=RBBiri3CD6w)
+- Mirabai Knight, who started Plover, has a [demo of her transcribing some of Plover's python source code](https://www.youtube.com/watch?v=jRFKZGWrmrM)
+
+#### How can I type in snake/camel/pascal/etc. case?
+
+You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#modes), [control capitalisation](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#capitalizing), or type symbols like `_`.
+
+### Can I use Plover for another language?
+
+Plover supports custom systems, so you implement a different language system in Plover. Here's a list of current [chorded systems](https://github.com/openstenoproject/plover/wiki/Chorded-Systems) that have been made.
+
+## Comparisons to professional stenography
+### Why does steno need amateurs?
+
+In most skill-based fields - music, photography, athletics, and computer programming, to name a few - a healthy pool of amateurs makes it possible for professionals to exist. People cultivate an interest, buy some cheap equipment, take a few classes, discover that they love the work, hone their skills with thousands of hours of practice, and eventually a very dedicated and talented few are able to become good enough to make a living at what they love. The rest do it without compensation, just for their own pleasure and enjoyment. This is the natural ecosystem of any difficult skill: A wide base of dabblers and dilettantes at the bottom, and a small number of world class hotshots at the top.
+
+Without a steady supply of amateurs to hold the ranks, it's difficult for professionals to exist. Many legendary musicians started out with a $50 guitar and a tattered songbook. If every guitar cost $5,000 and the only way to learn how to play it was at a conservatory, how many potentially great guitarists would never even get within strumming range? Plover reduces the $1,500+ initial startup cost of steno to around $70, which means vastly more people can give it a try and see if it might be for them.
+
+### What is Steno Arcade?
+
+[![Steno Arcade](http://cdn.akamai.steamstatic.com/steam/apps/256661129/movie.293x165.jpg?t=1456810705)](http://store.steampowered.com/app/449000/)
+
+[Steno Arcade](http://store.steampowered.com/app/449000/) is a suite of arcade games designed to teach and drill steno fundamentals in an immersive, addictive, responsive, and interactive way.
+
+#### Is Steno Arcade going to put steno schools out of business?
+
+Very unlikely. There will always be a place for high-speed dictation and one-on-one interaction between steno professionals and students. Steno Arcade will be directed at people who want to use steno non-professionally, aren't sure whether steno is for them, or who want to try it out a bit before committing to making it a definite career goal.
+
+There will always be some autodidacts who can get through the Steno Arcade program entirely by themselves and find themselves certification-ready at the end of it, but that will probably be fairly rare.
+
+### Is Plover going to put CAT software companies out of business?
+
+Definitely not. Plover is not court reporting software. It has no transcript preparation utilities of any kind. However, it might prove useful to people who use other CAT systems for their work but would like to use Plover as a replacement for their qwerty keyboard in daily computing tasks. At some point Plover might become a solid option for CART providers, but there are no plans to make it into CAT replacement software for either court reporters or broadcast captioners.
+
+### What are some features in Plover not commonly found in most CAT software?
+
+1. Plover's main purpose is to replace the qwerty keyboard with a steno keyboard. Unlike other CAT systems, it does not have a text entry window; it's a pure conduit straight to the operating system. Anything you can do with a qwerty keyboard can be done with Plover, and you can use it with the word processor or text editor of your choice.
+1. Plover runs on Windows, Mac, and Linux.
+1. Its length-based buffer, as opposed to the time-based buffer used in most CAT software, ensures instant
+delivery of text with no buffer flushing or time delay.
+1. Its dictionary is text-based, so you can search through and edit it using any text editor. Updating the dictionary from the writer is smooth and seamless.
+1. And, of course, its biggest feature: It's 100% free and open source. You can download it, keep it on a USB key, and have it to hand as a backup in case something happens to your CAT software. You can distribute it to interested friends and potential steno students. You can run it on as many computers as you like, with absolutely no restrictions. And, if you
+know how to program in Python, you can modify it and change it to your heart's delight.
+
+Plover Dictionary Update Demo:
+[![Plover Dictionary Update Demo](https://img.youtube.com/vi/eSU5JlVXT1A/0.jpg)](https://www.youtube.com/watch?v=eSU5JlVXT1A)
+
+### Can I use my Luminex/Stentura/Lightspeed/other stenotype machine?
+
+Yes! See the [stenotype machine section in supported hardware](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#stenotype-machines) for machines that have been confirmed to work with Plover, and any specific setup instructions you may need to follow.
