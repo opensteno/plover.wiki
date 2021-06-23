@@ -16,6 +16,7 @@
     - [How can I type in snake/camel/pascal/etc. case?](#how-can-i-type-in-snakecamelpascaletc-case)
   - [Can I use Plover for languages other than English?](#can-i-use-plover-for-languages-other-than-english)
   - [How long does it take to learn?](#how-long-does-it-take-to-learn)
+  - [What's a brief/stroke/arpeggiating/etc.?](#whats-a-briefstrokearpeggiatingetc)
 - [Comparisons to professional stenography](#comparisons-to-professional-stenography)
   - [Why does steno need amateurs?](#why-does-steno-need-amateurs)
   - [What is Steno Arcade?](#what-is-steno-arcade)
@@ -23,6 +24,7 @@
   - [Is Plover going to put CAT software companies out of business?](#is-plover-going-to-put-cat-software-companies-out-of-business)
   - [What are some features in Plover not commonly found in most CAT software?](#what-are-some-features-in-plover-not-commonly-found-in-most-cat-software)
   - [Can I use my Luminex/Stentura/Lightspeed/other stenotype machine?](#can-i-use-my-luminexstenturalightspeedother-stenotype-machine)
+  - [Can I use my dictionaries from another program?](#can-i-use-my-dictionaries-from-another-program)
 
 ## Plover
 
@@ -108,20 +110,24 @@ You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dicti
 
 ### Can I use Plover for languages other than English?
 
-Plover supports custom systems, so you implement a different language system in Plover. Here's a list of current [chorded systems](https://github.com/openstenoproject/plover/wiki/Chorded-Systems) that have been made.
+Plover supports custom systems, so it's possible to use different language systems in Plover. Here's a list of current [chorded systems](https://github.com/openstenoproject/plover/wiki/Chorded-Systems) that have been made.
 
 ### How long does it take to learn?
 
-You can see the [2021 community survey results](https://docs.google.com/forms/d/1lPX-DkdqNm0L0JfgjjxwQqvYxwSMtB8HmiMCcIhAcS0/viewanalytics)to see how long people have been learning stenography, and what their speed is. It is reasonable to get to around your qwerty speed in about 6 months, though of course it depends on your qwerty speed and how you practice.
+You can see the [2021 community survey results](https://docs.google.com/forms/d/1lPX-DkdqNm0L0JfgjjxwQqvYxwSMtB8HmiMCcIhAcS0/viewanalytics) to see how long people have been learning stenography, and what their speed is. It is reasonable to get to around your qwerty speed in about 6 months, though of course it depends on your qwerty speed and how you practice.
 
 Aerick made a [youtube video showing his progress over 5 months](https://www.youtube.com/watch?v=28v3cm21uAA), where he was able to get to 100-160wpm, depending on the text.
 
 People in professional stenography schools often expect to take about 2 years to get to 225wpm with 98% accuracy. However, stenography school is not a necessarily a one-to-one comparison to your personal use case, since it is designed as a track to being a professional court reporter/live captioner/CART provider etc. This may involve learning specific legal terminology, medical terminology, CAT software training, how courts work etc.
 
+### What's a brief/stroke/arpeggiating/etc.?
+
+You can find a list of commonly used terms in the [glossary](https://github.com/openstenoproject/plover/wiki/Glossary).
+
 ## Comparisons to professional stenography
 ### Why does steno need amateurs?
 
-In most skill-based fields - music, photography, athletics, and computer programming, to name a few - a healthy pool of amateurs makes it possible for professionals to exist. People cultivate an interest, buy some cheap equipment, take a few classes, discover that they love the work, hone their skills with thousands of hours of practice, and eventually a very dedicated and talented few are able to become good enough to make a living at what they love. The rest do it without compensation, just for their own pleasure and enjoyment. This is the natural ecosystem of any difficult skill: A wide base of dabblers and dilettantes at the bottom, and a small number of world class hotshots at the top.
+In most skill-based fields — music, photography, athletics, and computer programming, to name a few — a healthy pool of amateurs makes it possible for professionals to exist. People cultivate an interest, buy some cheap equipment, take a few classes, discover that they love the work, hone their skills with thousands of hours of practice, and eventually a very dedicated and talented few are able to become good enough to make a living at what they love. The rest do it without compensation, just for their own pleasure and enjoyment. This is the natural ecosystem of any difficult skill: A wide base of dabblers and dilettantes at the bottom, and a small number of world class hotshots at the top.
 
 Without a steady supply of amateurs to hold the ranks, it's difficult for professionals to exist. Many legendary musicians started out with a $50 guitar and a tattered songbook. If every guitar cost $5,000 and the only way to learn how to play it was at a conservatory, how many potentially great guitarists would never even get within strumming range? Plover reduces the $1,500+ initial startup cost of steno to around $70, which means vastly more people can give it a try and see if it might be for them.
 
@@ -151,7 +157,7 @@ delivery of text with no buffer flushing or time delay.
 1. And, of course, its biggest feature: It's 100% free and open source. You can download it, keep it on a USB key, and have it to hand as a backup in case something happens to your CAT software. You can distribute it to interested friends and potential steno students. You can run it on as many computers as you like, with absolutely no restrictions. And, if you
 know how to program in Python, you can modify it and change it to your heart's delight.
 
-Plover Dictionary Update Demo (YouTube link):
+Plover Dictionary Update Demo ([click to view video](https://youtu.be/eSU5JlVXT1A)):
 
 [![Plover Dictionary Update Demo](https://img.youtube.com/vi/eSU5JlVXT1A/0.jpg)](https://youtu.be/eSU5JlVXT1A "Plover Dictionary Update Demo")
 
@@ -162,3 +168,4 @@ Yes! See the [stenotype machine section in supported hardware](https://github.co
 ### Can I use my dictionaries from another program?
 
 Yes, Plover supports the RTF/CRE format, which is exportable from just about any CAT software.
+
