@@ -1,1 +1,1 @@
-Moved to [the FAQ](https://github.com/openstenoproject/plover/wiki/Frequently-Asked-Questions-(FAQ)#comparisons-to-professional-stenography)
+Moved to [the FAQ](https://github.com/openstenoproject/plover/wiki/Frequently-Asked-Questions#comparisons-to-professional-stenography)
