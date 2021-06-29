@@ -1141,10 +1141,6 @@ The Computer Aided Steno-machine, or CAS, was developed by [Korea Steno](http://
 
 <table>
   <tr>
-    <th>Created by</th>
-    <td>Gregory Chamberlain</td>
-  </tr>
-  <tr>
     <th>Type</th>
     <td>Orthographic (Initial/Medial/Final) with Briefs</td>
   </tr>
