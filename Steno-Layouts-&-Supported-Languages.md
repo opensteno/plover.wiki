@@ -950,7 +950,7 @@ Simple kana input system designed to work alongside the English layout to input 
   </tr>
 </table>
 
-Japanese steno system developed for Kanji conversion in mind. The system is symmetrical and each side is capable of inputting one kanji using on'yomi; it is designed to be capable of entering one kanji using one stroke. The layout is based on the Georgi machine.
+A Japanese steno system created for the Georgi machine; the layout is symmetrical to allow the user to type one kanji on'yomi on each side. This system also addresses the problem of inaccurate kanji conversions in existing systems by introducing a way for users to directly input kanji using a structure-based system where most common kanji can be entered in just one stroke.
 
 This is the updated version of the Japanese layout available on TypeyType.
 
