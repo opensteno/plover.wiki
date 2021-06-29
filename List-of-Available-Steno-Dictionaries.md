@@ -7,7 +7,7 @@ In addition to creating your own personal dictionaries, you can download free, o
 
 You'll find many free, open source steno dictionaries at the [Stenodict](https://www.openstenoproject.org/stenodict/) website. 
 
-| Purpose                            | Author | Description | 
+| Purpose                            | Author             | Description        |
 | ---------------------------------- | ------------------ | ------------------ | 
 |Arrows | Ted Morin | Symbolic arrows → → made easy |
 | Cross Platform Movement |Ted Morin | Movement and selection across Mac, Windows, and Linux |
@@ -49,7 +49,7 @@ Stanley Sakai's repository on GitHub - [Stanley's Steno Dictionaries](https://gi
 
 ## Dictionaries for non-English languages
 
-| Language                      | Author       | 
+| Language                           | Author             | 
 | ---------------------------------- | ------------------ | 
 | [Italian](https://github.com/stanographer/steno-dictionaries/blob/master/stan-italiano.json) | Stanley Sakai |
 | [Spanish](https://github.com/stanographer/steno-dictionaries/blob/master/stanespanol.json) |Stanley Sakai|
