@@ -1646,7 +1646,7 @@ Orthographic Vietnamese system designed to input one syllable per stroke.
   </tr>
   <tr>
     <th>Development</th>
-    <td>Released; in active development</td>
+    <td>Released</td>
   </tr>
   <tr>
     <th>Plugin</th>
