@@ -1,5 +1,7 @@
 Plover is (or will be) able to import dictionaries from other steno programs. Here are some technical notes on each file format.
 
+Some formats (including those not listed here) may require installation of a dedicated plugin.
+
 ## json
 
 The standard Plover format. Described at [[Dictionary format]].
