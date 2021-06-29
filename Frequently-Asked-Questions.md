@@ -110,7 +110,7 @@ You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dicti
 
 ### Can I use Plover for languages other than English?
 
-Plover supports custom systems, so it's possible to use different language systems in Plover. Here's a list of current [chorded systems](https://github.com/openstenoproject/plover/wiki/Chorded-Systems) that have been made.
+Plover supports custom systems, so it's possible to use different language systems in Plover. Here's a list of current [chorded systems](https://github.com/openstenoproject/plover/wiki/Steno-Layouts-&-Supported-Languages) that have been made.
 
 ### How long does it take to learn?
 
