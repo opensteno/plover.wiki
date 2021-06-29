@@ -318,7 +318,7 @@ Shavian is an alternate alphabet for English; the Shavian Stenotype is a steno s
 <table>
   <tr>
     <th>Created by</th>
-    <td>Sammi de Guzman (sammdot)</td>
+    <td>sammdot</td>
   </tr>
   <tr>
     <th>Type</th>
@@ -934,7 +934,7 @@ Simple kana input system designed to work alongside the English layout to input 
 <table>
   <tr>
     <th>Created by</th>
-    <td>Dawson Harvey (Frag)</td>
+    <td>Frag</td>
   </tr>
   <tr>
     <th>Type</th>
