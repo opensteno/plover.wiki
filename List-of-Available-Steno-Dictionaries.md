@@ -5,7 +5,7 @@ In addition to creating your own personal dictionaries, you can download free, o
 
 ## Stenodict
 
-You'll find many free, open source steno dictionaries at the [Stenodict](http://www.openstenoproject.org/stenodict/) website. 
+You'll find many free, open source steno dictionaries at the [Stenodict](https://www.openstenoproject.org/stenodict/) website. 
 
 | Purpose                            | Author | Description | 
 | ---------------------------------- | ------------------ | ------------------ | 
