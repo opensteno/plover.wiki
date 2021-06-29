@@ -11,9 +11,9 @@ For systems proposed for implementation, check out the [issues list](https://git
 ## Contents
 
 - [English](#english)
-- [English - Shavian / 𐑖𐑱𐑝𐑾𐑯](#english-shavian-)
-- [Chinese - Cantonese / 粵語](#chinese-cantonese-)
-- [Chinese - Mandarin / 國語 / 普通话](#chinese-mandarin-)
+- [English - Shavian / 𐑖𐑱𐑝𐑾𐑯](#english-shavian)
+- [Chinese - Cantonese / 粵語](#chinese-cantonese)
+- [Chinese - Mandarin / 國語 / 普通话](#chinese-mandarin)
 - [Czech / Čeština](#czech)
 - [Danish / Dansk](#danish)
 - [Dutch / Nederlands](#dutch)
