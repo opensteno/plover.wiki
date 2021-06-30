@@ -1381,7 +1381,7 @@ Spanish system based on French Grandjean layout.
   </tr>
 </table>
 
-Spanish theory used in the Argentine Senate, along with Spanish Palantype.
+Spanish theory used in the Argentine Senate, along with Spanish Grandjean.
 
 <br>
 
