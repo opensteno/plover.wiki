@@ -112,9 +112,11 @@ input[type=text] {
 ## Pre-made Decks
 
 - [rchern/steno-anki](https://github.com/rchern/steno-anki)
-  - Words from [Learn Plover!](https://sites.google.com/site/learnplover/)
+  - [Learn Plover!](https://sites.google.com/site/learnplover/) 
 lessons
-  - Scripts to generate cards
+  - [Emily's Symbols](https://github.com/EPLHREU/emily-symbols) dictionary
+  - Other community-contributed shared decks
+  - Script to generate cards from text file
 - [jladdjr/anki-decks](https://github.com/jladdjr/anki-decks)
   - Top 10,000 Project Gutenberg words
   - Basic sounds
