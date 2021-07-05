@@ -13,7 +13,6 @@
   - [Do I need a fancy machine?](#do-i-need-a-fancy-machine)
   - [Can I use Plover for normal computer use?](#can-i-use-plover-for-normal-computer-use)
   - [Can I use Plover for programming?](#can-i-use-plover-for-programming)
-    - [How can I type in snake/camel/pascal/etc. case?](#how-can-i-type-in-snakecamelpascaletc-case)
   - [Can I use Plover for languages other than English?](#can-i-use-plover-for-languages-other-than-english)
   - [How long does it take to learn?](#how-long-does-it-take-to-learn)
   - [What's a brief/stroke/arpeggiating/etc.?](#whats-a-briefstrokearpeggiatingetc)
@@ -99,14 +98,19 @@ Since there are many symbols and modifiers and not all of these are defined in t
 
 Yes, and many people do!
 
-- There are some dictionaries on [stenodict](https://www.openstenoproject.org/stenodict/) for the command line and vim. [Di's steno dictionaries](https://github.com/didoesdigital/steno-dictionaries) include dictionaries made for specific programming languages as well
-- [Typey type includes community lessons](https://didoesdigital.com/typey-type/lessons) related to various programming languages such as [Ruby](https://didoesdigital.com/typey-type/lessons/collections/tech/ruby/)
+For example:
 - The author of [Art of Chording](https://www.artofchording.com/) (a Plover theory textbook) is a programmer and [there is a video of him walking through how he uses steno for programming fizzbuzz](https://www.youtube.com/watch?v=RBBiri3CD6w)
 - Mirabai Knight, who started Plover, has a [demo of her transcribing some of Plover's python source code](https://www.youtube.com/watch?v=jRFKZGWrmrM)
 
-#### How can I type in snake/camel/pascal/etc. case?
-
-You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#modes), [control capitalisation](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#capitalizing), or type symbols like `_`.
+To make programming easier with steno:
+- For writing words/symbols used in programming, you can define a dictionary for them. You may want to use a dictionary someone else has already made:
+  - [stenodict](https://www.openstenoproject.org/stenodict/) for the command line and vim.
+  - [Di's steno dictionaries](https://github.com/didoesdigital/steno-dictionaries) has many related programming dictionaries. Including, but not limited to, [code.json](https://github.com/didoesdigital/steno-dictionaries/blob/master/dictionaries/code.json), [git.json](https://github.com/didoesdigital/steno-dictionaries/blob/master/dictionaries/git.json), [ruby.json](https://github.com/didoesdigital/steno-dictionaries/blob/master/dictionaries/ruby.json) etc.
+  - [Emily Symbols](https://github.com/EPLHREU/emily-symbols) for writing symbols.
+  - [Emily's nix.json](https://github.com/EPLHREU/emily-dictionaries/blob/master/nix.json) for command line vocabulary
+- For learning these dictionaries, [Typey Type includes community lessons](https://didoesdigital.com/typey-type/lessons) which cover some of the above dictionaries (mostly Di's, as she wrote Typey Type).
+- For writing in snake/camel/pascal/etc. case: You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#modes), [control capitalisation](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#capitalizing), or type symbols like `_`.
+- For general computer use, check out the question ["Can I use Plover for normal computer use?"](#can-i-use-plover-for-normal-computer-use) above.
 
 ### Can I use Plover for languages other than English?
 
