@@ -1559,7 +1559,7 @@ Swedish steno system based on the English Palantype layout.
   </tr>
   <tr>
     <th>Type</th>
-    <td>Orthographic</td>
+    <td>Phonetic</td>
   </tr>
   <tr>
     <th>Development</th>
