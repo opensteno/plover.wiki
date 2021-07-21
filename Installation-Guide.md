@@ -90,7 +90,7 @@ For example: `sudo usermod -aG dialout bob` or `sudo usermod -aG uucp sue`.
 If the following error occurs when running the AppImage:
 > Could not load the Qt platform plugin "xcb" in "" even though it was found. This application failed to start because noQt platform plugin could be initialized. Reinstalling the application may fix this problem.
 
-Ensure that `libxcb-util1` is installed, or whatever the equivalent package is on your distro (e.g., libxcb-util0 on Debian).
+Ensure that `libxcb`, `xcb-util`, and `qt5-qtstyleplugins` is installed (or whatever the equivalent packages are on your distro).
 
 If the error still persists, run the following:
 
