@@ -12,6 +12,9 @@ Note: If you don't see the menu option for the plugins manager, it may not be in
 
 **TODO: Information on how to install the plugins manager for non-developers, screenshots, point developers towards the development workflow section which has other options.**
 
+## Plugin Development
+
+Checkout the [Plugin Development Guide](https://plover.readthedocs.io/en/latest/plugin_dev.html), which is the updated version of the information below. You might also find the [API reference](https://plover.readthedocs.io/en/latest/api_reference.html) to be useful.
 
 ## How Plugins Work
 
