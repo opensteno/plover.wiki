@@ -114,8 +114,6 @@ after actually trying it:
 
 If you don't have a steno machine, you can use a keyboard that supports N-Key Rollover (NKRO).
 
-<img src="http://www.zalman.com/DataFile/product/B_0001_%EB%A0%88%EC%9D%B4%EC%96%B4%204.jpg" width="300"/>
-
 ## What's NKRO?
 
 This is a feature of some keyboards that means that you can press as many keys as you want simultaniously, and they will all register. Typical keyboards stop working correctly when you press somewhere between 4 and 7 keys at once.
