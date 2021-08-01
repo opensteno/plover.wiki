@@ -17,9 +17,9 @@ In this folder you will find the dictionaries. Simply replace the main.json file
 The exact location of this folder depends on the operating system, and it is as follows.
 
 ### Windows
-    C:\Users\[USERNAME]\AppData\Local\plover\plover
+    C:\Users\<USERNAME>\AppData\Local\plover\plover
 ### Mac
-    TODO: fill in Mac location
+    /Users/<user>/Library/Application Support/plover
 ### Linux (AppImage)
 #### dev8 and before:
     ~/.local/share/plover
