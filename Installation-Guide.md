@@ -24,7 +24,7 @@ Unsure which version to download? You have a few options, depending on your need
 
 The latest features and developments. See the guides on this page ([Windows](#install-plover-on-windows), [Linux](#install-plover-on-linux), [Mac](#install-plover-on-mac)) to see which files to download and follow up instructions.
 
-If you are upgrading from version 3, you may need to delete `main.json` and `commands.json` (make sure to backup any of your changes first!) so that you can upgrade to the new dictionary.
+If you are upgrading from version 3, you may need to [upgrade the dictionaries to the newest version](https://github.com/openstenoproject/plover/wiki/Upgrading-V3-Dictionaries).
 
 - [**Other releases**](https://github.com/openstenoproject/plover/releases)
 
