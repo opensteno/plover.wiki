@@ -16,9 +16,21 @@ Ensure you are running Plover 4.x -- version 3 and below do not include plugin s
 2. You should see `plover.exe` and `plover_console.exe` in this folder. **Holding shift**, right-click and select "Open PowerShell Window Here" or "Open Command Prompt Window Here."
 
     ![Open Powershell option highlighted](https://i.imgur.com/vJAC3tE.png)
-3. Type in the following command: `.\plover_console.exe -s plover_plugins install plover-stenograph-usb` where "plover-stenograph-usb" is replaced with the name of the plugin package you'd like to install. You can verify this name on [PyPi](https://pypi.org/search/?q=plover).
+3. Type in the following command:
+
+        .\plover_console.exe -s plover_plugins install plover-stenograph-usb
+
+    where "plover-stenograph-usb" is replaced with the name of the plugin package you'd like to install. You can verify this name on [PyPi](https://pypi.org/search/?q=plover).
 
     ![Command above in Powershell](https://i.imgur.com/3AG4zfA.png)
+
+    If the plugin is only available in a git repository (for example GitHub), type
+
+        .\plover_console.exe -s plover_plugins install git+https://github.com/user/repo
+
+    instead, where `https://github.com/user/repo` refers to the git URL.
+
+
 4. Press Enter to run the command. Hopefully you'll see a message that says "Successfully installed" followed by a number of packages, ending with your plugin.
 
     ![Successful install screenshot with message highlighted](https://i.imgur.com/GfawoX3.png)
