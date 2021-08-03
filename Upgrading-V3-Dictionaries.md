@@ -12,6 +12,8 @@ On later versions of Plover version 4, you can open Plover's config folder via t
 
 In this folder you will find the dictionaries. Simply replace the main.json file with the one you've downloaded. You will then need to either restart Plover, or reconnect the machine to refresh the dictionaries.
 
+Alternatively, you can also delete main.json and Plover will replace it with its own version of the file on restart.
+
 ## Location of the config folder
 
 The exact location of this folder depends on the operating system, and it is as follows.
