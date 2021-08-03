@@ -167,6 +167,8 @@ Depending on the site, you might want to adjust Plover's spacing setting (before
 
     Online realtime typing competition. Use the [steno universe](https://play.typeracer.com/?universe=steno) to avoid getting banned (but it does mean racing against fewer real people).
 
+    There is an input character limit which can get in the way when writing fast or writing phrases. You can install [this user script](https://greasyfork.org/en/scripts/35832-typeracer-no-input-limit) to get around the limit ([instructions](https://greasyfork.org/en)).
+
 - [10 Fast Fingers](https://10fastfingers.com/typing-test/english) *Bans steno users who break 100WPM*
 
     Short test of most common words.
