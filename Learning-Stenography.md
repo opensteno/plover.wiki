@@ -1,49 +1,79 @@
-Stenography was traditionally taught in schools, and still is today. However, because of Open Steno, there are increasingly self-taught stenographers. Plover has everything you need to teach yourself stenography.
-
-<!-- I took a look at the documentation for doctoc here: https://github.com/thlorenz/doctoc#usage
-and I'm not totally sure, but I think without commit rights to the repository one needs to do a pull request
-in order to use that workflow to get the table of contents updated. I think in this case it's just be easier to do it manually. davidkitfriedman 2019-08-15 -->
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Overview](#overview)
-- [Tutorial / Textbook / Drills](#tutorial--textbook--drills)
-  - [Stenography theory](#stenography-theory)
-  - [Practice writing using stenography](#practice-writing-using-stenography)
+- [Suggested Learning Route](#suggested-learning-route)
+- [Textbooks](#textbooks)
+- [Glossary](#glossary)
 - [Tools](#tools)
-- [Dictation](#dictation)
-- [Volunteer Projects Needing Transcription](#volunteer-projects-needing-transcription)
-- [Flashcard decks](#flashcard-decks)
-- [Other Typing Sites](#other-typing-sites)
+- [Plugins](#plugins)
+- [Practice writing using stenography](#practice-writing-using-stenography)
+  - [Practice material and tools made for stenography](#practice-material-and-tools-made-for-stenography)
+  - [Dictation](#dictation)
+  - [Volunteer Projects Needing Transcription](#volunteer-projects-needing-transcription)
+  - [Other Typing Sites](#other-typing-sites)
+- [Flashcards](#flashcards)
 - [Cheat sheets](#cheat-sheets)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+## Suggested Learning Route
 
-## Overview
+> :warning: This is just a suggestion for people who are unsure of where to start! The best way to learn is the one you enjoy and can stick to.
 
-* Start learning stenography theory for free. See the [Stenography theory](#stenography-theory) section.
-* Practice writing using stenography through drills and exercises. See the [Practice writing using stenography](#practice-writing-using-stenography) section.
-* Learn extra tools to assist you along the journey. See the [tools](#tools) section.
-* Learn common terminology that comes up in steno materials. See this Wiki's [[Glossary]].
+| Learning Level | Suggestion |
+| - | - |
+| Absolute Beginner | **Read a [textbook](#textbooks).** [The Art of Chording](https://www.artofchording.com/) seems to be more popular, but [Learn Plover!](https://sites.google.com/site/learnplover/) is more complete (covering punctuation and numbers as well).<br><br>**Join the [discord](https://discord.com/invite/0lQde43a6dGmAMp2)**. It can be easier to learn with other people. The discord is full of friendly people you can chat to and ask questions about steno.<br><br>**Read the [[Glossary]]**. There may be a bunch of terms that come up in the textbooks and when discussing stenography that you'll want to know. |
+| Learning the Keyboard | [**Learn the Steno Keyboard on Steno Jig**](https://joshuagrams.github.io/steno-jig/learn-keyboard.html). You will need to turn off the dictionaries to use this. This can be a useful set of drills if you are struggling to remember where multiple keys are on the keyboard at the same time. (However, some people dislike that you aren't practicing real words).
+| Learning the keyboard (QWERTY) | **Download one of the keyboard [cheat sheets](#cheat-sheets)**. |
+| Beginner vocabulary | **Practice writing with a [steno-focused tool](#practice-writing-using-stenography)**. Popular tools are [Typey Type](https://didoesdigital.com/typey-type/) and [Steno Jig](https://joshuagrams.github.io/steno-jig/).<br><br>**Start using [flashcards](../Using-Anki-for-Learning-Stenography)**. Some people like using flashcards to practice vocabulary and identify problem words.<br><br>**Learn to use [tools](#tools) and [plugins](#plugins)**. These can help you discover how to write new words and briefs that may not come up in early lessons.<br><br>**Check out the [[Misleading Strokes in Plover's Dictionary]] and [[Top 100 English Words in Plover's Dictionary]]**. It's common to have questions about why a word is stroked that way, or why you should pick one option over the other. |
+| Intermediate vocabulary | **Practice on [other typing sites](#other-typing-sites)**. Many of these will have you practicing quotes with unseen text. It can be useful to learn fingerspelling and punctuation before you try these so you don't get stuck.<br><br>**Start adding your own entries to the dictionary**. Learn how Plover's [[Dictionary Format]] works, and try using the Add Translation dialog to add your own vocabulary and briefs. Every stenographer's dictionary is going to be personal for them (and may be specific to certain contexts). For example, Plover's main dictionary contains many legal and medical briefs which you may want to override with vocabulary you use more often. |
+| ~30wpm | **Start using stenography in your day-to-day writing.** Check out [this FAQ answer](https://github.com/openstenoproject/plover/wiki/Frequently-Asked-Questions#can-i-use-plover-for-normal-computer-use) for tips. (30wpm is roughly where people aren't frustrated with their speed, but this may vary). |
+| ~50wpm | **Practice with [Steno Arcade](https://store.steampowered.com/app/449000/Steno_Arcade/), or other slow [dictation](#dictation)**. (About 50wpm is what you need for the slowest song included with Steno Arcade, but it's possible to add your [own songs](https://timothyaveni.com/wavelyric/) which you may find easier). |
+| ~100wpm | **Consider investing in steno [hardware](../Supported-Hardware)**. Steno hardware is nice to have at any speed, but at about 100wpm it starts to have a bigger impact on your speed and endurance. |
 
-If you find other useful resources along the way, edit this wiki page to add them.
 
-## Tutorial / Textbook / Drills
-
-### Stenography theory
+## Textbooks
 
 These sites aim to teach you steno theory, from the layout to the terminology to the strokes.
 
-- [_Learn Plover!_](https://sites.google.com/site/learnplover/) ([EPUB](https://isidore.co/calibre/get/EPUB/7784), [PDF](https://isidore.co/calibre/get/PDF/7784))
-
-    _Learn Plover!_ is a free online textbook by Zack Brown, based on his steno tutoring sessions with Mirabai Knight. It offers a step-by-step introduction to Plover for beginners, with practice material at the end of every chapter. The accompanying exercises are available online in several places, notably Steno Jig and Typey Type. See the [Practice writing using stenography](#practice-writing-using-stenography) section.
-
-- [_The Art of Chording_](https://www.artofchording.com/)
+- [The Art of Chording](https://www.artofchording.com/)
 
     _The Art of Chording_ is a textbook that aims to guide the student through their stenography learning by providing a broad amount of knowledge from the first lesson on. The goal is to get students writing real words and sentences as quickly as possible and then delve into the minutiae of how to write with Plover's default dictionary quickly and without conflict. It includes additional sections on approaches borrowed from other steno theories that can be found in Plover's default dictionary.
 
-### Practice writing using stenography
+- [Learn Plover!](https://sites.google.com/site/learnplover/) ([EPUB](https://isidore.co/calibre/get/EPUB/7784), [PDF](https://isidore.co/calibre/get/PDF/7784))
+
+    _Learn Plover!_ is a free online textbook by Zack Brown, based on his steno tutoring sessions with Mirabai Knight. It offers a step-by-step introduction to Plover for beginners, with practice material at the end of every chapter. The accompanying exercises are available online in several places, notably [Steno Jig](https://joshuagrams.github.io/steno-jig/learn-plover.html) and [Typey Type](https://didoesdigital.com/typey-type/lessons).
+
+## Glossary
+
+For a glossary of terms used in stenography and plover, see the [[Glossary]] page.
+
+## Tools
+
+Plover comes with a lot of [[built-in tools]] which are useful for learning, such as:
+
+  - Lookup. Write words here to see how you can write them.
+  - Stroke Suggestions. Suggests alternative ways of writing the words you write.
+  - Paper Tape. Shows which keys Plover thinks you're pressing.
+
+## Plugins
+
+Check out [[Plugins]] for how to install plugins.
+
+ - [Spectra Lexer](https://github.com/fourshade/spectra_lexer)
+
+    This is like the lookup or suggestions window, but with a lot of extra features such as explanations for why a word is briefed that way and diagrams.
+
+ - [Plover-clippy](https://github.com/tckmn/plover_clippy)
+
+    Logs suggestions that are more efficient than what you used to type to a file in your plover configuration directory. Useful for finding new briefs, especially for phrases.
+
+## Practice writing using stenography
+
+### Practice material and tools made for stenography
+
+- [Typey Type for Stenographers](https://didoesdigital.com/typey-type/)
+
+    Type Type for Stenographers is a drilling and learning resource with a fair amount of practice material and detailed quantitative feedback. It includes lessons that follow the [Learn Plover!](https://sites.google.com/site/learnplover/) book and lets you [upload your own practice material](https://didoesdigital.com/typey-type/lessons/custom/setup). It also has [dictionaries](https://didoesdigital.com/typey-type/dictionaries), [flashcards](https://didoesdigital.com/typey-type/flashcards), [recommendations](https://didoesdigital.com/typey-type/progress) on how much of which lesson to do next, a [break timer](https://didoesdigital.com/typey-type/break), a [lookup tool](https://didoesdigital.com/typey-type/lookup), and a [diagram generator](https://didoesdigital.com/typey-type/writer).
+
+- [Steno Jig](https://joshuagrams.github.io/steno-jig/)
+
+    Steno Jig has a wide variety of words, sentences, etc that you can practice with optional stroke suggestions. There are several beginner drills, and a large set of vocabulary words, and sentence practice drills that you can work through to gradually learn the top 8,000 most used words. It has [Learn Plover! drills](https://joshuagrams.github.io/steno-jig/learn-plover.html) with stroke hints and lookahead display.
 
 - [Qwerty Steno](http://qwertysteno.com/Home/)
 
@@ -53,39 +83,34 @@ These sites aim to teach you steno theory, from the layout to the terminology to
 
     The Steno Grind provides interactive drills for any combination of exercises from _The Art of Chording_.
 
-- [Steno Jig](https://joshuagrams.github.io/steno-jig/)
-
-    Steno Jig has a wide variety of words, sentences, etc that you can practice with optional stroke suggestions. There are several beginner drills, and a large set of vocabulary words, and sentence practice drills that you can work through to gradually learn the top 8,000 most used words. It has [Learn Plover! drills](https://joshuagrams.github.io/steno-jig/learn-plover.html) with stroke hints and lookahead display.
-
-- [Typey Type for Stenographers](https://didoesdigital.com/typey-type/)
-
-    Type Type for Stenographers is a drilling and learning resource with a fair amount of practice material and detailed quantitative feedback. It includes lessons that follow the [Learn Plover!](https://sites.google.com/site/learnplover/) book and lets you [upload your own practice material](https://didoesdigital.com/typey-type/lessons/custom/setup). It also has [dictionaries](https://didoesdigital.com/typey-type/dictionaries), [flashcards](https://didoesdigital.com/typey-type/flashcards), [recommendations](https://didoesdigital.com/typey-type/progress) on how much of which lesson to do next, a [break timer](https://didoesdigital.com/typey-type/break), a [lookup tool](https://didoesdigital.com/typey-type/lookup), and a [diagram generator](https://didoesdigital.com/typey-type/writer).
-
 - [Plover Dojo](http://ploverdojo.appspot.com/)
 
     A lovely visual approach to learning the keyboard and basic chords, using a standard QWERTY keyboard, by JR, Jay Liu, and Myrntillae Nash.
 
 - [Top 100 Words in Plover's Dictionary](https://github.com/openstenoproject/plover/wiki/Top-100-English-Words-in-Plover's-Dictionary)
 
-    Just a small tutorial covering the top 100 English words according to Wikipedia. Many of them are briefs and this text gives some insight as to why these strokes are the way they are.
+    A small tutorial covering the top 100 English words according to Wikipedia. Many of them are briefs and this text gives some insight as to why these strokes are the way they are.
 
-## Tools
-
-You might consider enabling some of the [[built-in tools]], especially the paper tape so you can see which keys Plover thinks you're pressing. Once you're familiar with the layout and can write things the way they're pronounced and fingerspell those you can't, you might also want to enable the strokes suggestions tool.
-
-## Dictation
+### Dictation
 
 If you want to eventually caption speakers, you will need to be able to take dictation.
 
 - [Steno Arcade](http://store.steampowered.com/app/449000/)
+
    Steno Arcade is a project funded by the Open Steno Project, developed by [For All To Play](http://www.foralltoplay.com/). It contains Steno Hero, a game where you write lyrics in time with a singer and get graded on accuracy. You can create custom song files for use in the game by using [wavelyric](http://timothyaveni.com/wavelyric/).
 
 - YouTube
 
    YouTube videos will offer a good start for dictation. You can find [dictations on YouTube](http://stenotube.com/category/practice-dictation/), as well as material designed for ESL students, and speeches by your favorite speaker.
+
 - Television
 
    Try captioning your favorite TV show once you are able to. Nature documentaries are especially good for beginners because they tend to have long pauses between dialogue.
+
+- Twitch and other streaming sites
+
+  Game streams can provide a variety of casual vocabulary and, depending on the streamer, have enough pauses to be easier.
+
 - [Pitman London](http://www.pitmanlondon.co.uk/shorthandspeed/)
 
    Pitman London has a page of dictation for people learning pen shorthand. The dictation ranges in speed from 40WPM to 130WPM.
@@ -104,17 +129,13 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
    A repository with longer pieces and guided practice sessions. Making an account is required.
 
-## Volunteer Projects Needing Transcription
+### Volunteer Projects Needing Transcription
 
 - [Library of Congress By the People Project](https://crowd.loc.gov/)
 
    Volunteer project transcribing historical texts.
- 
-## Flashcard decks
 
-See [Using Anki for Learning Stenography](https://github.com/openstenoproject/plover/wiki/Using-Anki-for-Learning-Stenography)
-
-## Other Typing Sites
+### Other Typing Sites
 
 Sites not made for steno are not ideal for use with Plover, but they offer good quality practice material for the intermediate stenographer, or to judge your skills with a metric.
 
@@ -124,20 +145,13 @@ Depending on the site, you might want to adjust Plover's spacing setting (before
 
     Multiplayer typing game with a stenography user option. Has a mode to show steno strokes for each word based on the Plover default dictionary.
 
-- [TypeRacer](http://typeracer.com) *Now bans steno users who show up in leaderboards, a sudden flip after years of steno users being allowed on the site*
-
-    Online realtime typing competition.
-
 - [keyma.sh](https://keyma.sh)
 
     Multiplayer typing website with a stenography world and public racing rooms.
 
-- [10 Fast Fingers](https://10fastfingers.com/typing-test/english) *Bans steno users who break 100WPM*
-
-    Short test of most common words.
 - [monkeytype](https://monkeytype.com/) *Some steno users have reported having their scores not saved as they were detected as bot-like*
 
-    Typing game with many different modes, including copy practice, timed practice, and quotes.
+    Typing game with many different modes, including copy practice, timed practice, and quotes. (The quotes are now available on [Steno Jig](https://joshuagrams.github.io/steno-jig/form.html) as well).
 
     You may want to change some settings for steno input to work well:
 
@@ -148,6 +162,18 @@ Depending on the site, you might want to adjust Plover's spacing setting (before
     | stop on error   | off     |
     | confidence mode | off     |
     | quick end       | off     |
+
+- [TypeRacer](http://typeracer.com) *Now bans steno users who show up in leaderboards, a sudden flip after years of steno users being allowed on the site*
+
+    Online realtime typing competition. Use the [steno universe](https://play.typeracer.com/?universe=steno) to avoid getting banned (but it does mean racing against fewer real people).
+
+- [10 Fast Fingers](https://10fastfingers.com/typing-test/english) *Bans steno users who break 100WPM*
+
+    Short test of most common words.
+
+## Flashcards
+
+You can use flashcards to help you memorise briefs, theory rules, phrases and more. See [Using Anki for Learning Stenography](https://github.com/openstenoproject/plover/wiki/Using-Anki-for-Learning-Stenography) for more details on how to get set up and community materials.
 
 ## Cheat sheets
 
