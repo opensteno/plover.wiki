@@ -30,6 +30,6 @@ The exact location of this folder depends on the operating system, and it is as 
 ### Linux (AppImage)
 #### dev8 and before:
     ~/.local/share/plover
-> NOTE: this location will still work for later versions of Plover due to backwards compatibility.
+> NOTE: this location will still work for later versions of Plover due to backwards compatibility, as long as there's no `plover.cfg` file in the latter location.
 #### dev9 and after:
     ~/.config/plover
