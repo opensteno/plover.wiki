@@ -14,7 +14,7 @@
 - [Stenography Overview](https://github.com/openstenoproject/plover/wiki/Stenography-overview)
 - [FAQ](https://github.com/openstenoproject/plover/wiki/Frequently-Asked-Questions)
 - [Glossary](https://github.com/openstenoproject/plover/wiki/Glossary)
-- [Learning Resources](https://github.com/openstenoproject/plover/wiki/Learning-Stenography)
+- [Learning Stenography](https://github.com/openstenoproject/plover/wiki/Learning-Stenography)
 - [Brief Ideas](https://github.com/openstenoproject/plover/wiki/Brief-Ideas)
 - [Steno Layouts & Supported Languages](https://github.com/openstenoproject/plover/wiki/Steno-Layouts-&-Supported-Languages)
 - [List of Available Steno Dictionaries](https://github.com/openstenoproject/plover/wiki/List-of-Available-Steno-Dictionaries)
