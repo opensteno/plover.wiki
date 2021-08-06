@@ -111,6 +111,10 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
   Game streams can provide a variety of casual vocabulary and, depending on the streamer, have enough pauses to be easier.
 
+- [Stenonymous's Resource Page](https://stenonymous.com/2017/08/12/resource-page/)
+
+  This resource page has lots of great resources, including links to many dictation services. It also has information on whether or not they are paid services and what speed they go up to.
+
 - [Pitman London](http://www.pitmanlondon.co.uk/shorthandspeed/)
 
    Pitman London has a page of dictation for people learning pen shorthand. The dictation ranges in speed from 40WPM to 130WPM.
