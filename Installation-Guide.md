@@ -50,7 +50,9 @@ Each release has files for all the operating systems we support. You only need t
 
 ### Install Plover on Mac
 
-If you have [Homebrew Cask](https://caskroom.github.io/) installed on your system, you can run `brew install --cask plover` at the command-line. Otherwise:
+If you have [Homebrew Cask](https://caskroom.github.io/) installed on your system, you can run `brew install --cask plover` at the command-line.
+
+Note that the above will install the latest stable version. It is recommended to install the continuous version manually using the steps below: 
 
 1. Download the `.dmg` file from the release page.
 1. Open the `.dmg` file.
