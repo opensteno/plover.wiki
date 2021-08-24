@@ -365,6 +365,38 @@ Exun is a Mandarin steno system used in Mainland China. Not much is known about 
 
 <br>
 
+### Plover TCIM (千鳥詞註)
+
+<img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/zh-tcim.png?raw=true" width="500">
+
+<table>
+  <tr>
+    <th>Created by</th>
+    <td>Quisette</td>
+  </tr>
+  <tr>
+    <th>Type</th>
+    <td>Symmetric Toneless Zhuyin</td>
+  </tr>
+  <tr>
+    <th>Character Set</th>
+    <td>Traditional</td>
+  </tr>
+  <tr>
+    <th>Development</th>
+    <td>Work in Progress</td>
+  </tr>
+  <tr>
+    <th>Plugin</th>
+    <td>
+        <a href="https://github.com/Quisette/plover-TCIM">Plugin Repository</a><br>
+        (Not registered in Plugin Manager)
+    </td>
+  </tr>
+</table>
+
+<br>
+
 ### Suoheng (索恒速录)
 
 <img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/zh-suoh.png?raw=true" width="500">
