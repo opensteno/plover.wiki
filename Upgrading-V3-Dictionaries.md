@@ -24,7 +24,7 @@ Alternatively, you can also download an up-to-date version of the Plover diction
 The exact location of this folder depends on the operating system, and it is as follows.
 
 ### Windows
-    C:\Users\<USERNAME>\AppData\Local\plover\plover
+    %LOCALAPPDATA%\plover\plover
 ### Mac
     /Users/<user>/Library/Application Support/plover
 ### Linux (AppImage)
