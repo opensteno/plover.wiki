@@ -90,9 +90,9 @@ The only limitation is that it cannot hold down keys (for example, if you want t
 
 Since there are many symbols and modifiers and not all of these are defined in the default Plover dictionaries, you may be interested in some dictionaries and plugins other people have made:
 
- - [Emily Symbols](https://github.com/EPLHREU/emily-symbols)
- - [Emily Modifiers](https://github.com/EPLHREU/emily-modifiers)
- - [Plover Emoji](https://github.com/morinted/plover_emoji)
+ - [Emily Symbols](https://github.com/EPLHREU/emily-symbols), for typing symbols (including those not in the main Plover dictionary)
+ - [Emily Modifiers](https://github.com/EPLHREU/emily-modifiers), for typing with modifiers (e.g. ALT+D, CTRL+-, SUPER, SHIFT+F5)
+ - [Plover Emoji](https://github.com/morinted/plover_emoji), for typing emoji
 
 ### Can I use Plover for programming?
 
@@ -107,10 +107,12 @@ To make programming easier with steno:
   - [stenodict](https://www.openstenoproject.org/stenodict/) for the command line and vim.
   - [Di's steno dictionaries](https://github.com/didoesdigital/steno-dictionaries) has many related programming dictionaries. Including, but not limited to, [code.json](https://github.com/didoesdigital/steno-dictionaries/blob/master/dictionaries/code.json), [git.json](https://github.com/didoesdigital/steno-dictionaries/blob/master/dictionaries/git.json), [ruby.json](https://github.com/didoesdigital/steno-dictionaries/blob/master/dictionaries/ruby.json) etc.
   - [Emily Symbols](https://github.com/EPLHREU/emily-symbols) for writing symbols.
-  - [Emily's nix.json](https://github.com/EPLHREU/emily-dictionaries/blob/master/nix.json) for command line vocabulary
+  - [Emily's dictionaries](https://github.com/EPLHREU/emily-dictionaries) which includes dictionaries for nix and c++
+  - [Antistic's dictionaries](https://github.com/antistic/steno-dictionaries) which includes programming related terms, javascript and python.
+
 - For learning these dictionaries, [Typey Type includes community lessons](https://didoesdigital.com/typey-type/lessons) which cover some of the above dictionaries (mostly Di's, as she wrote Typey Type).
 - For writing in snake/camel/pascal/etc. case: You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#modes), [control capitalisation](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#capitalizing), or type symbols like `_`.
-- For general computer use, check out the question ["Can I use Plover for normal computer use?"](#can-i-use-plover-for-normal-computer-use) above.
+- Since it's harder to use both the mouse and steno at the same time, you may also want to learn how to use more keyboard shortcuts. Check out the question ["Can I use Plover for normal computer use?"](#can-i-use-plover-for-normal-computer-use) above.
 
 ### Can I use Plover for languages other than English?
 
