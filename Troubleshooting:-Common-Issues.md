@@ -151,7 +151,7 @@ macOS has a feature where holding down a key brings up an accent menu. This can 
 
 ### Missing or jumbled output
 
-* Older versions of IBus (prior to 1.5.11) don't handle the very fast simulated key presses of Plover. This can result in dropped or transposed letters (`HAT` becomes `AHT` or `AT`). If this issue affects you, make sure you disable IBus or upgrade it.
+* IBus does not handle the very fast simulated key presses of Plover. This can result in dropped or transposed letters (`HAT` becomes `AHT` or `AT`).
 
 ### Linux dynamic keyboard layout switching is not working
 
