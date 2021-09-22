@@ -114,7 +114,8 @@ input[type=text] {
 - [rchern/steno-anki](https://github.com/rchern/steno-anki)
   - [Learn Plover!](https://sites.google.com/site/learnplover/) 
 lessons
-  - [Emily's Symbols](https://github.com/EPLHREU/emily-symbols) dictionary
+  - Top 10K Words
+  - Emily's [Symbols](https://github.com/EPLHREU/emily-symbols) and [Modifiers](https://github.com/EPLHREU/emily-modifiers) dictionaries
   - Other community-contributed shared decks
   - Script to generate cards from text file
 - [jladdjr/anki-decks](https://github.com/jladdjr/anki-decks)
