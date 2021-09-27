@@ -141,6 +141,19 @@ You can try:
 ### Plover does not run (macOS)
 
 * If you use a keyboard instead of a steno machine, Plover needs [Assistive Device Permissions](https://support.apple.com/en-ca/guide/mac-help/mh43185/mac). From the Catalina version of macOS, you may need to enable both the `Plover` app and the `env` app under Security & Privacy > Privacy > Accessibility.
+* If Plover has Accessibility permissions, Plover output is enabled and you can see strokes in the paper tape but it still won't output anything, there may be something wrong with the permissions. There are several ways you can try to fix them, from less destructive to most destructive:
+        1. Removing Plover from the list of Accessibility permissions using the little `-` button below the list. After removing Plover from the list, restart Plover, enable output and start writing, it should ask again for permission and reappear in the list for you to enable.
+        2. Resetting the Accessibility permissions should clear the list and you will have to re-enable Accessibility permissions for every app that was enabled before. To reset the permissions, open a terminal (Applications > Utilities > Terminal.app), copy/paste the following command and press Enter:
+        ```
+        sudo tccutil reset Accessibility
+        ```
+        Enter your password and press Enter again. Restart Plover, enable output, and it should ask again for permission when it tries to output text as you write.
+
+        3. Same as solution #2 but resetting all of the permissions, not just the Accessibility ones. The instructions are the same, but copy/pasting this command instead.
+        ```
+        sudo tccutil reset All
+        ```
+        
 * Plover will not work if you are using [Karabiner Elements](https://github.com/tekezo/Karabiner-Elements)
 
 ### Unrecognized keystrokes
