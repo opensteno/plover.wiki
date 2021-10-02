@@ -111,6 +111,10 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
   Game streams can provide a variety of casual vocabulary and, depending on the streamer, have enough pauses to be easier.
 
+- Platinum steno
+
+  Platinum steno is a court reporter course that is now free for all on YouTube. It provides theory lessons (although it uses a different theory to Plover's), and and large number of dictation material from 60 WPM to 225 WPM. Paul Fioravanti has written two excellent blog posts on following their course: [one on doing the theory courses after learning Plover theory](https://www.paulfioravanti.com/blog/going-platinum/), and [one more general post on using Plover with Q&A style dictation](https://www.paulfioravanti.com/blog/plover-for-the-record/)
+
 - [Stenonymous's Resource Page](https://stenonymous.com/2017/08/12/resource-page/)
 
   This resource page has lots of great resources, including links to many dictation services. It also has information on whether or not they are paid services and what speed they go up to.
