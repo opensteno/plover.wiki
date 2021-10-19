@@ -10,6 +10,8 @@ plover -s plover_plugins install plover-stenograph-usb
 
 To run other commands, modify the arguments (`-s plover_plugins install plover-stenograph-usb`) accordingly.
 
+See also [Command Line Reference - Plover 4.0.0-dev10<sup>[external link]</sup>](https://plover.readthedocs.io/en/latest/cli_reference.html) for other commands that can be executed.
+
 ## Compatible Versions
 
 Ensure you are running Plover 4.x.
