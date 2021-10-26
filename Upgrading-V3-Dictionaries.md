@@ -1,6 +1,10 @@
 # Upgrading V3 Dictionaries
-
 If you've installed Plover version 3 but have later switched to version 4, it is recommended you update the dictionaries to stay up to date with the current learning resources. Since Plover does not remove the dictionaries on uninstallation, it is necessary to do this manually.
+
+## Check your Plover version before continuing
+![Plover running with the main Plover and Plover Configuration window open on the "Machine" tab.](https://i.imgur.com/BR78od8.png)
+
+To check if you've installed Plover version 3, the main Plover window and the Plover Configuration window will look like the image above—with the main Plover window having a Configure and About button. Clicking the About button will reveal detailed information on the version of Plover you're running. If it looks like this, you'll have to [download and install the latest version of Plover](https://github.com/openstenoproject/plover/releases/tag/continuous) before continuing.
 
 ## Steps (recommended)
 
@@ -12,10 +16,8 @@ On later versions of Plover version 4, you can open Plover's config folder via t
 
 In this folder you will find the dictionaries. Simply delete `main.json` and `commands.json`. You will then need to either restart Plover, or reconnect the machine so that Plover will replace it with its own version.
 
-Alternatively, you can also download an up-to-date version of the Plover dictionaries (
-[main.json](https://raw.githubusercontent.com/openstenoproject/plover/master/plover/assets/main.json),
-[commands.json](https://raw.githubusercontent.com/openstenoproject/plover/master/plover/assets/commands.json)
-) (either open the link and save the file, or right click the link and press "save link as"), then replace the old dictionaries in the config folder.  You will then need to either restart Plover, or reconnect the machine to refresh the dictionaries.
+Alternatively, you can also download an up-to-date version of the Plover dictionaries ([main.json](https://raw.githubusercontent.com/openstenoproject/plover/master/plover/assets/main.json),
+[commands.json](https://raw.githubusercontent.com/openstenoproject/plover/master/plover/assets/commands.json)) (either open the link and save the file, or right click the link and press "save link as"), then replace the old dictionaries in the config folder.  You will then need to either restart Plover, or reconnect the machine to refresh the dictionaries.
 
 
 
