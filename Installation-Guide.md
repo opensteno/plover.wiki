@@ -60,7 +60,7 @@ Note that the above will install the latest stable version. It is recommended to
 1. Open `System Preferences > Security & Privacy > Privacy > Accessibility`.
 1. Click the "+" Button, and go to your applications and select `Plover.app`.
 
-If you use a keyboard instead of a steno machine, Plover needs [Assistive Device Permissions](https://support.apple.com/en-ca/guide/mac-help/mh43185/mac). From the Catalina version of macOS, you may need enable the `Plover` app under Security & Privacy > Privacy > Accessibility.
+If you use a keyboard instead of a steno machine, Plover needs [Assistive Device Permissions](https://support.apple.com/en-ca/guide/mac-help/mh43185/mac). From the Catalina version of macOS, you may need to enable the `Plover` app under Security & Privacy > Privacy > Accessibility.
 
 Plover is set up! You can run Plover like you would any other application.
 
