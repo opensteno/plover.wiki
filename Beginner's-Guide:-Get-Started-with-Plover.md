@@ -4,16 +4,16 @@ This guide explains how to **get started with Plover**. Plover is free stenograp
 
 The main steps are:
 
-1. [Install Plover software.](#install-plover)
+1. [Download and install the Plover application.](#download-and-install-plover)
 1. [Connect a compatible keyboard or stenography (steno) machine.](#connect-a-compatible-keyboard-or-stenography-machine)
 1. [Confirm it's working.](#confirm-its-working)
 1. [Practice and learn stenography using Plover.](#practice-and-learn)
 
-## Install Plover
+## Download and Install Plover
 
 Plover works on **Windows, Mac, and Linux**. 
 
-* See the [installation guide](https://github.com/openstenoproject/plover/wiki/Installation-Guide) to install Plover.
+* [**Download and install Plover with the Installation Guide**](https://github.com/openstenoproject/plover/wiki/Installation-Guide)
 * If you get stuck, see the [troubleshooting guide](https://github.com/openstenoproject/plover/wiki/Troubleshooting:-Common-Issues).
 
 ## Connect a compatible keyboard or stenography machine
