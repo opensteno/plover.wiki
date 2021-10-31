@@ -13,7 +13,7 @@ The main steps are:
 
 Plover works on **Windows, Mac, and Linux**. 
 
-* [**Download and install Plover with the Installation Guide**](https://github.com/openstenoproject/plover/wiki/Installation-Guide)
+* [**Download and install Plover with the Installation Guide 🚀**](https://github.com/openstenoproject/plover/wiki/Installation-Guide)
 * If you get stuck, see the [troubleshooting guide](https://github.com/openstenoproject/plover/wiki/Troubleshooting:-Common-Issues).
 
 ## Connect a compatible keyboard or stenography machine
