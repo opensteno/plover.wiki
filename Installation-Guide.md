@@ -30,7 +30,7 @@ See which file to download and how to install depending on your operating system
 - [Linux](#install-plover-on-linux)
 - [Mac](#install-plover-on-mac)
 
-_You can also get in-development versions of Plover by downloading the [continuous release.](https://github.com/openstenoproject/plover/releases/tag/continuous)_ or from the list of [all releases.](https://github.com/openstenoproject/plover/releases)
+_You can also get in-development versions of Plover by downloading the [continuous release](https://github.com/openstenoproject/plover/releases/tag/continuous) or by visiting [releases.](https://github.com/openstenoproject/plover/releases)_
 
 ## Migrating from v3 to v4
 
