@@ -111,7 +111,7 @@ To make programming easier with steno:
   - [Antistic's dictionaries](https://github.com/antistic/steno-dictionaries) which includes programming related terms, javascript and python.
 
 - For learning these dictionaries, [Typey Type includes community lessons](https://didoesdigital.com/typey-type/lessons) which cover some of the above dictionaries (mostly Di's, as she wrote Typey Type).
-- For writing in snake/camel/pascal/etc. case: You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#modes), [control capitalisation](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#capitalizing), or type symbols like `_`. There's also [plover_retro_everything](https://github.com/elkowar/plover_retro_everything) which lets you do this retroactively.
+- For writing in snake/camel/pascal/etc. case: You can set [typing modes](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#modes), [control capitalisation](https://github.com/openstenoproject/plover/wiki/Dictionary-Format#capitalizing), or type symbols like `_`. There are also various plugins (see a list [here](https://github.com/openstenoproject/plover/discussions/1355)) which lets you do this retroactively.
 - Since it's harder to use both the mouse and steno at the same time, you may also want to learn how to use more keyboard shortcuts. Check out the question ["Can I use Plover for normal computer use?"](#can-i-use-plover-for-normal-computer-use) above.
 
 ### Can I use Plover for languages other than English?
