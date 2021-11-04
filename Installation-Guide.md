@@ -16,7 +16,13 @@
 
 ## Troubleshooting
 
-If you get stuck, see the [troubleshooting guide](https://github.com/openstenoproject/plover/wiki/Troubleshooting:-Common-Issues) or ask for help on the [Plover Discord Server](https://discord.gg/0lQde43a6dGmAMp2) or in the [steno community](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community).
+If you get stuck, you can:
+
+- Check the [troubleshooting guide.](https://github.com/openstenoproject/plover/wiki/Troubleshooting:-Common-Issues)
+- Search for your problem in our [issue tracker.](https://github.com/openstenoproject/plover/issues)
+- If you can't find your particular problem, [open a support request.](https://github.com/openstenoproject/plover/issues/new/choose)
+
+We also have a [Plover Discord Server](https://discord.gg/0lQde43a6dGmAMp2), the [steno community](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community), and a [GitHub Discussions forum](https://github.com/openstenoproject/plover/discussions) if you have a general idea or discussion topic.
 
 ## Download Plover
 
