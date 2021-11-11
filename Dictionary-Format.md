@@ -455,12 +455,12 @@ Here are the key names you'll want to use:
 
 | Keys | Command Key Names (case-insensitive) | 
 |----------|----------| 
-| Letters | `a`, `b`, …, `z` |
+| Letters | `a`, `b`, `c`, `d`, `e`, `f`, `g`, `h`, `i`, `j`, `k`, `l`, `m`, `n`, `o`, `p`, `q`, `r`, `s`, `t`, `u`, `v`, `w`, `x`, `y`, `z` |
 | Accented Letters (international layouts) | `udiaeresis`, `eacute`, etc.  |
-| Numbers | `0`, `1`, …, `9` | 
+| Numbers | `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9` | 
 | Control Keys |  `Escape`, `Tab`, `Caps_Lock`, `space`, `BackSpace`, `Delete`, `Return`, etc. | 
-| F-Keys | `F1`, `F2`, …, `F12` | 
-| Common Named Keys | `asciitilde` (~), `asciicircum` (^), `equal`, `minus`, `slash`, `backslash`, `comma`, `colon`, etc. |
+| F-Keys | `F1`, `F2`, `F3`, `F4`, `F5`, `F6`, `F7`, `F8`, `F9`, `F10`, `F11`, `F12` | 
+| Common Named Keys | `= equal`<br />`- minus`<br />`[ bracketleft`<br />`] bracketright`<br />`/ slash`<br />`\ backslash`<br />`' quoteright`<br />`, comma`<br />`. period`<br />`; semicolon`<br />`~ asciitilde`<br />`^ asciicircum`<br />`` ` quoteleft``<br />[…and more.](https://github.com/openstenoproject/plover/blob/master/plover/key_combo.py#L21) |
 | Media Keys | **Common**: `AudioRaiseVolume`, `AudioLowerVolume`, `AudioMute`, `AudioNext`, `AudioPrev`, `AudioStop`, `AudioPlay`, `AudioPause`, `Eject`, **Mac**: `MonBrightnessUp`, `MonBrightnessDown`, `KbdBrightnessUp`, `KbdBrightnessDown`, **Windows**: `Back`, `Forward`, `Refresh`. **Linux**: XF86 key names are supported, for example `XF86_MonBrightnessUp` - refer to [the definition file in `python-xlib`](https://github.com/python-xlib/python-xlib/blob/master/Xlib/keysymdef/xf86.py) for the key names. |
 
 Consult the code for the [full list of supported keyboard shortcut keys](https://github.com/openstenoproject/plover/blob/master/plover/key_combo.py#L21); however note that in the latest version these keys are not actually used; instead, an OS-specific function to convert from key name to key code (and return `None` if the key name is unrecognized) is passed as the second argument of `parse_key_combo`.
