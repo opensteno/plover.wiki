@@ -193,8 +193,10 @@ Quick image and text references.
 
 - QWERTY to steno layout
   - [Steno board next to the QWERTY layout](https://lh3.googleusercontent.com/-w2QPSfUjHo8/V18o1J9cZNI/AAAAAAAAA-s/qPYSz2XkJhoLARsznLA_rMAq26i_G6oPgCLcB/s1600/US.png)
-  - [Steno keys on top of a QWERTY keyboard (one)](http://i.imgur.com/qIh1iJ0.png)
-  - [Steno keys on top of a QWERTY keyboard (two)](https://cdn.discordapp.com/attachments/136953735426473984/856464615469875200/Keyboard_Mapping.png)
+  - Steno keys on top of a QWERTY keyboard
+    - [Full keyboard](http://i.imgur.com/qIh1iJ0.png)
+    - [Faded QWERTY](https://cdn.discordapp.com/attachments/136953735426473984/856464615469875200/Keyboard_Mapping.png)
+    - [Faded QWERTY, with finger positions](https://media.discordapp.net/attachments/136953809409802240/908852177873817620/Keyboard_Mapping_2.png)
 
 - [Learn Plover! Cheat sheet](https://sites.google.com/site/learnplover/appendix-cheat-sheet)
     - [Chart with all the standard sounds in Plover on the steno board](https://docs.google.com/file/d/1Yi93aHaxe3L-_ePtq3bujv7o1CCLmmgim8iuL_Sx2IY/edit)
