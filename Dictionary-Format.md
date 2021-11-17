@@ -319,6 +319,12 @@ There is a built-in meta in Plover that allows you to format the last-written nu
 
 Here are some other currency symbols, in case you need to copy-paste them into your entries: £, ¥, €, $, ₩, ¢
 
+### Conditional
+
+- `{=regex/text_if_match/text_if_no_match}`
+
+Conditional translation depending on the following text. Outputs `text_if_match` if the following text matches the regex, otherwise outputs `text_if_no_match`. Regex is case-sensitive. For example, `{=[AEIOUaeiou]/an/a}` outputs "a" unless the next word starts with a vowel, in which case it outputs "an".
+
 ## Friendly Command Names
 
 In a sufficiently-new Plover version, it's possible to use friendly names for some commands/metas.
