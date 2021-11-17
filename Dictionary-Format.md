@@ -28,6 +28,7 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
     - [Manually Add a Space](#manually-add-a-space)
   - [Canceling Formatting of Next Word](#canceling-formatting-of-next-word)
   - [Format Currency](#format-currency)
+  - [Conditional](#conditional)
 - [Friendly Command Names](#friendly-command-names)
 - [Undoable Line Breaks and Tabs](#undoable-line-breaks-and-tabs)
 - [Macros](#macros)
