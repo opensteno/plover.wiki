@@ -21,8 +21,8 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
     - [Uppercase Next Word](#uppercase-next-word)
     - [Uppercase Last Word](#uppercase-last-word)
   - [Lowercasing](#lowercasing)
-    - [Lowercase Next Word](#lowercase-next-word)
-    - [Lowercase Last Word](#lowercase-last-word)
+    - [Lowercase Next Char](#lowercase-next-char)
+    - [Lowercase Last Char](#lowercase-last-char)
   - [Spacing](#spacing)
     - [Suppress Next Space](#suppress-next-space)
     - [Manually Add a Space](#manually-add-a-space)
@@ -257,7 +257,7 @@ Rewrite last word in capital letters, e.g. `cat{*<}` → `CAT`
 
 ### Lowercasing
 
-#### Lowercase Next Word
+#### Lowercase Next Char
 
 - `{>}`
 
@@ -265,7 +265,7 @@ Forces the next letter to be lowercase, e.g. `{>}Plover` → `plover`
 
 **Suggested stroke:** `HRO*ER` (lower)
 
-#### Lowercase Last Word
+#### Lowercase Last Char
 
 - `{*>}`
 
