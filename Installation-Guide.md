@@ -93,7 +93,7 @@ An [AppImage](http://appimage.org/) is provided: it includes all the necessary d
 
 For devices such as the Georgi and Tiny Mod which have serial modes (Gemini PR, or TX Bolt), you will have to add yourself to the `uucp` or `dialout` groups depending on your distro. These are the owners of `/dev/ttyACM*`, which is usually where your keyboard will show up. You can run `ls -l /dev/ttyACM*` when your keyboard is plugged in to find out which group owns the port.
 
-To add a user to a group, you can use the command `sudo usermod -aG <group> <user>`.
+To add a user to a group, you can use the command `sudo usermod -aG <group> <user>`. You will need to restart your session for the changes to apply.
 
 For example: `sudo usermod -aG dialout bob` or `sudo usermod -aG uucp sue`.
 
