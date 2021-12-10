@@ -488,7 +488,7 @@ Dropping the -F makes this stroke easier to hit.
 
 `TPHU`
 
-Briefed to avoid conflict with `TPHAOEU` for "knew".
+Briefed to avoid conflict with `TPHAOU` for "knew".
 
 ### 93. want
 
