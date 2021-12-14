@@ -128,7 +128,7 @@ Note: the plugins manager is not part of `plover-git`, and is available as a [se
 
 Currently, only a git ebuild for the `master` branch is provided.
 
-[Personal overlay.](https://framagit.org/3/ebuilds) (out of date)
+[Personal overlay.](https://framagit.org/3/ebuilds) (out of date dependencies)
 
 --------------------
 
