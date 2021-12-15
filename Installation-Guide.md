@@ -81,6 +81,8 @@ If you have [**Homebrew Cask**](https://caskroom.github.io/) installed on your s
 
 ### Install Plover on Linux
 
+[(archlinux)](https://github.com/openstenoproject/plover/wiki/installation-guide#install-plover-on-arch-linux-distribution), [(gentoo)](https://github.com/openstenoproject/plover/wiki/installation-guide#install-plover-on-gentoo-linux-distribution)
+
 An [AppImage](http://appimage.org/) is provided: it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
 
 - Download it
@@ -110,6 +112,10 @@ If the error still persists, run the following:
 `./plover.AppImage -s plover_plugins install -v 'PyQt5==5.14.2' 'PyQt5-sip==12.7.2'`
 
 Note that the exact name of the AppImage will change depending on which version you install.
+
+#### Wayland
+
+Plover does not currently support Wayland [(issue #1050)](https://github.com/openstenoproject/plover/issues/1050). Wayland is used by default in many distributions — you'll need to switch back to X11.
 
 --------------------
 
