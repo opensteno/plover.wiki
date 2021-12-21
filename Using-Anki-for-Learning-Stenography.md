@@ -71,7 +71,7 @@ in the card:
 in the styling:
 ```css
 .diagram {
-  font-family: "Stenodisplay Font"
+  font-family: "Stenodisplay Classic"
 }
 ```
 There are lots of ways you can style your fields, like making the notes smaller
@@ -105,6 +105,7 @@ memory.
 
 ```css
 input[type=text] {
+   /* options are disc, circle, square, none */
   -webkit-text-security: disc;
 }
 ```
