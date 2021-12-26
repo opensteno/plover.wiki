@@ -50,9 +50,11 @@ You can also use [a keyboard with an ortholinear layout](https://github.com/open
 
 Various steno enthusiasts are making and selling machines designed for use with Plover:
 
+* [EcoSteno*](https://nolltronics.com/product/ecosteno/)
 * [Georgi*](https://www.gboards.ca/product/georgi)
 * [Splitography*](https://softhruf.love/products/soft-hruf-erl)
 * [TinyMod*](https://stenomod.blogspot.com/2018/11/tinymod2.html)
+* [The Uni*](https://stenokeyboards.com/)
 
 (* = External link)
 
@@ -66,7 +68,7 @@ See the [[Supported Hardware]] page for a list of supported professional stenogr
 
 ## Confirm it's working
 
-Initially, Plover is set up to use your computer keyboard as a steno machine. If you have a professional stenography  machine or the Stenomod, you'll need to configure Plover to look for your machine.
+Initially, Plover is set up to use your computer's qwerty keyboard by default. If you have a professional stenography machine, EcoSteno, Georgi, Splitography, TinyMod, Uni, etc. you'll need to configure Plover to look for your machine (usually GeminiPR or TX Bolt). See each respective vendor's guides on how to set up your keyboard with Plover.
 
 ### Keyboard
 
