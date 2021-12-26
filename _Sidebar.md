@@ -21,6 +21,6 @@
 
 ### [The Steno Community](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community)
 
-### [In-Browser Demo](https://stenoknight.com/kws.html)
+### [In-Browser Demo](https://www.openstenoproject.org/demo/)
 
 #### [Other Pages](https://github.com/openstenoproject/plover/wiki/Other-Pages)
