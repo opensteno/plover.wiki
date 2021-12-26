@@ -63,6 +63,10 @@ Check out [[Plugins]] for how to install plugins.
 
     Logs suggestions that are more efficient than what you used to type to a file in your plover configuration directory. Useful for finding new briefs, especially for phrases.
 
+ - [Plover Word Tray](https://github.com/Kaoffie/plover_word_tray)
+
+    Automatically looks up efficient outlines for words that start with the current input, much like autocomplete suggestions. It's similar to the [lookup window](https://github.com/openstenoproject/plover/wiki/Built-in-tools#lookup-tool) and [suggestions window](https://github.com/openstenoproject/plover/wiki/Built-in-tools#stroke-suggestions) in one. In addition, if you are stuck on a word, you can start fingerspelling it or sound out the first syllable and it'll try to guess what you're trying to spell.
+
 ## Practice writing using stenography
 
 ### Practice material and tools made for stenography
