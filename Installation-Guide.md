@@ -62,7 +62,7 @@ Plover is available as an installer (recommended) or as a portable ZIP, useful f
 
 ### Install Plover on Mac
 
-1. Download the "macOS: Disk Image" file from the release page.
+1. Download the "macOS: Disk Image" file under "Assets" from the [releases page](https://github.com/openstenoproject/plover/releases).
 1. Open the `.dmg` file.
 1. In the mounted disk, drag the `Plover.app` to your `Applications` folder.
 1. Open the Applications folder, and [follow the guide to launch a program from an unidentified developer.](https://support.apple.com/en-ca/guide/mac-help/mh40616/mac)
