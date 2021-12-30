@@ -175,3 +175,21 @@ Behind the scenes, Benoit Pierre performs major refactoring work to allow Plover
 Don't worry, Plover development continues. You can see the [issues and feature requests on GitHub](https://github.com/openstenoproject/plover/issues), join in the developer discussions by joining the [Plover #devtalk forum](https://discordapp.com/channels/136953735426473984/144999734254370816), and/or watch out for news published on the blog. 
 
 Coming soon - Support for other layouts and chording systems, user plugins, and different GUIs.
+
+### February 2021
+
+> Hardware
+
+Peter from [StenoKeyboards](https://stenokeyboards.com/) starts to sell The Uni, a unibody split ortholinear mechanical keyboard for stenography.
+
+### April 2021
+
+> Hardware
+
+Nathan and Lenno from [Nolltronics](https://nolltronics.com/) releases the EcoSteno and starts to sell them.
+
+### July 2021
+
+> Plover
+
+Plover version 4.0.0 is released with major design and software upgrades from 3.0.0. Most Plover users were already using the weekly/continous pre-release versions of 4.0.0. But July 2021 marks the time when it was officially released as a stable version.
