@@ -3,12 +3,12 @@ Plugins can be made for Plover to extend its functionality in various ways, from
 ## How to Install Plugins
 
 - Right click the plover icon
-- Go to Tools → Plugins Manager
+- Go to Tools → Plugins Manager†
 - The plugins manager window should appear. Here you can browse through the available plugins. You can click on the plugin to view more information and select `Install/Update` to install the plugin.
 - You need to restart plover after installing/updating/removing plugins
 
 
-Note: If you don't see the menu option for the plugins manager, it may not be installed. To install, run `pip install plover-plugins-manager` in the command line.
+† Note: If you don't see the menu option for the plugins manager, it may not be installed. For developers, install the plugins manager by running `pip install plover-plugins-manager` in the command line. Otherwise, try uninstalling Plover and re-[installing a recent version](https://github.com/openstenoproject/plover/wiki/Installation-Guide) (try Plover v4.0.0.dev5 or newer) to automatically add the plugin manager.
 
 **TODO: Information on how to install the plugins manager for non-developers, screenshots, point developers towards the development workflow section which has other options.**
 
