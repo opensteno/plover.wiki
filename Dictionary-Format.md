@@ -16,13 +16,13 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
   - [Capitalizing](#capitalizing)
     - [Capitalize Next Word](#capitalize-next-word)
     - [Capitalize Last Word](#capitalize-last-word)
+  - [Uncapitalzing](#uncapitalizing)
+    - [Uncapitalize Next Word](#uncapitalize-next-word)
+    - [Uncapitalize Last Word](#uncapitalize-last-word)
   - [Carrying Capitalization](#carrying-capitalization)
   - [Uppercasing (CAPS)](#uppercasing-caps)
     - [Uppercase Next Word](#uppercase-next-word)
     - [Uppercase Last Word](#uppercase-last-word)
-  - [Lowercasing](#lowercasing)
-    - [Lowercase Next Char](#lowercase-next-char)
-    - [Lowercase Last Char](#lowercase-last-char)
   - [Spacing](#spacing)
     - [Suppress Next Space](#suppress-next-space)
     - [Manually Add a Space](#manually-add-a-space)
@@ -211,6 +211,24 @@ The last stroke word will have a capitalized first letter. This is useful in cas
 
 **Suggested stroke:** `KA*PD`
 
+### Uncapitalizing
+
+#### Uncapitalize Next Word
+
+- `{>}`
+
+Forces the next letter to be lowercase, e.g. `{>}Plover` → `plover`
+
+**Suggested stroke:** `HRO*ER` (lower)
+
+#### Uncapitalize Last Word
+
+- `{*>}`
+
+Rewrite the last word to start with a lowercase letter, e.g. `Plover{*>}` → `plover`
+
+**Suggested stroke:** `HRO*ERD` (lowered)
+
 ### Carrying Capitalization
 
 - `{~|text}` or `{^~|text^}` where the attach operator is optional and the text can be changed.
@@ -254,24 +272,6 @@ Output next stroke in capital letters, e.g. `{<}cat` → `CAT`
 Rewrite last word in capital letters, e.g. `cat{*<}` → `CAT`
 
 **Suggested stroke:** `*UPD`
-
-### Lowercasing
-
-#### Lowercase Next Char
-
-- `{>}`
-
-Forces the next letter to be lowercase, e.g. `{>}Plover` → `plover`
-
-**Suggested stroke:** `HRO*ER` (lower)
-
-#### Lowercase Last Char
-
-- `{*>}`
-
-Rewrite the last word to start with a lowercase letter, e.g. `Plover{*>}` → `plover`
-
-**Suggested stroke:** `HRO*ERD` (lowered)
 
 
 ### Spacing
