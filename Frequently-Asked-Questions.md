@@ -116,25 +116,11 @@ Unlike the Chopin, this piece is almost entirely chorded. When learning a piece 
 
 ### What does using Plover look like?
 
-*QWERTY versus Stenography on Steno Arcade*<br>
-[![QWERTY versus Stenography on Steno Arcade](https://i.ytimg.com/vi/UtQzTUEuPWo/hqdefault.jpg)](https://youtu.be/UtQzTUEuPWo?t=8s)<br>
-[(click to view video — 3:25)](https://youtu.be/UtQzTUEuPWo?t=8s)
-
-*Plover wins the race!*<br>
-[![Plover Wins the Race!](https://img.youtube.com/vi/jkUyg_uoidY/0.jpg)](https://www.youtube.com/watch?v=jkUyg_uoidY)<br>
-[(click to view video — 0:30)](https://www.youtube.com/watch?v=jkUyg_uoidY)
-
-*Demonstration of Plover with Qwerty Keyboard*<br>
-[![Demonstration of Plover with Qwerty Keyboard](https://img.youtube.com/vi/JXQQzW99cAI/0.jpg)](https://www.youtube.com/watch?v=JXQQzW99cAI)<br>
-[(click to view video — 1:05)](https://www.youtube.com/watch?v=JXQQzW99cAI)
-
-*Realtime Text to Speech with Plover*<br>
-[![Realtime Text to Speech with Plover](https://img.youtube.com/vi/K3MYFT6VZk8/0.jpg)](https://www.youtube.com/watch?v=K3MYFT6VZk8)<br>
-[(click to view video — 3:36)](https://www.youtube.com/watch?v=K3MYFT6VZk8)
-
-*Coding in Stenography, Quick Demo*<br>
-[![Coding in Stenography, Quick Demo](https://i.ytimg.com/vi/RBBiri3CD6w/hqdefault.jpg)](https://www.youtube.com/watch?v=RBBiri3CD6w)<br>
-[(click to view video — 2:00)](https://www.youtube.com/watch?v=RBBiri3CD6w)
+| **QWERTY versus Stenography on Steno Arcade** | **Plover wins the race!** | **Demonstration of Plover with Qwerty Keyboard** |
+| - | - | - |
+| [![QWERTY versus Stenography on Steno Arcade](https://i.ytimg.com/vi/UtQzTUEuPWo/hqdefault.jpg)](https://youtu.be/UtQzTUEuPWo?t=8s)<br>[(click to view video — 3:25)](https://youtu.be/UtQzTUEuPWo?t=8s) | [![Plover Wins the Race!](https://img.youtube.com/vi/jkUyg_uoidY/0.jpg)](https://www.youtube.com/watch?v=jkUyg_uoidY)<br>[(click to view video — 0:30)](https://www.youtube.com/watch?v=jkUyg_uoidY) | [![Demonstration of Plover with Qwerty Keyboard](https://img.youtube.com/vi/JXQQzW99cAI/0.jpg)](https://www.youtube.com/watch?v=JXQQzW99cAI)<br>[(click to view video — 1:05)](https://www.youtube.com/watch?v=JXQQzW99cAI) |
+| **Realtime Text to Speech with Plover** | **Coding in Stenography, Quick Demo** |
+| [![Realtime Text to Speech with Plover](https://img.youtube.com/vi/K3MYFT6VZk8/0.jpg)](https://www.youtube.com/watch?v=K3MYFT6VZk8)<br>[(click to view video — 3:36)](https://www.youtube.com/watch?v=K3MYFT6VZk8) | [![Coding in Stenography, Quick Demo](https://i.ytimg.com/vi/RBBiri3CD6w/hqdefault.jpg)](https://www.youtube.com/watch?v=RBBiri3CD6w)<br>[(click to view video — 2:00)](https://www.youtube.com/watch?v=RBBiri3CD6w)| |
 
 ### How does it compare to alternative layouts like Dvorak and Colemak?
 
@@ -309,10 +295,9 @@ delivery of text with no buffer flushing or time delay.
 1. And, of course, its biggest feature: It's 100% free and open source. You can download it, keep it on a USB key, and have it to hand as a backup in case something happens to your CAT software. You can distribute it to interested friends and potential steno students. You can run it on as many computers as you like, with absolutely no restrictions. And, if you
 know how to program in Python, you can modify it and change it to your heart's delight.
 
-Plover Dictionary Update Demo ([click to view video](https://youtu.be/eSU5JlVXT1A)):
-
-[![Plover Dictionary Update Demo](https://img.youtube.com/vi/eSU5JlVXT1A/0.jpg)](https://youtu.be/eSU5JlVXT1A "Plover Dictionary Update Demo")
-
+Plover Dictionary Update Demo<br>
+[![Plover Dictionary Update Demo](https://img.youtube.com/vi/eSU5JlVXT1A/0.jpg)](https://youtu.be/eSU5JlVXT1A "Plover Dictionary Update Demo")<br>
+[(click to view video — 1:44)](https://youtu.be/eSU5JlVXT1A)
 ### Can I use my Luminex/Stentura/Lightspeed/other stenotype machine?
 
 Yes! See the [stenotype machine section in supported hardware](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#stenotype-machines) for machines that have been confirmed to work with Plover, and any specific setup instructions you may need to follow.
