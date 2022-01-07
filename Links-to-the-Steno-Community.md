@@ -7,6 +7,7 @@ There are many places where you can meet the stenography community. As Plover, w
 - [Ploversteno Facebook Group](https://www.facebook.com/groups/486062194804842/)
 - [Ploversteno Google Group](https://groups.google.com/forum/#!forum/ploversteno)
     The Plover Google Group. Subscribe for updates and conversation.
+- [GitHub Discussions](https://github.com/openstenoproject/plover/discussions)
 - Reddit: [Unofficial Plover Subreddit: /r/Plover](http://reddit.com/r/plover)
 
 ## General Stenography
