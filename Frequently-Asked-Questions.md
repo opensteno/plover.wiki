@@ -92,6 +92,7 @@ Since there are many symbols and modifiers and not all of these are defined in t
 
  - [Emily Symbols](https://github.com/EPLHREU/emily-symbols), for typing symbols (including those not in the main Plover dictionary)
  - [Emily Modifiers](https://github.com/EPLHREU/emily-modifiers), for typing with modifiers (e.g. ALT+D, CTRL+-, SUPER, SHIFT+F5)
+ - [Abby's Left Hand Modifiers](https://github.com/4hrue2kd83f/abby-left-hand-modifiers), for typing with modifiers but keeping the right hand free
  - [Plover Emoji](https://github.com/morinted/plover_emoji), for typing emoji
 
 ### Can I use Plover for programming?
