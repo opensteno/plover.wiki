@@ -11,7 +11,6 @@
 
 ### Stenography
 
-- [Stenography Overview](https://github.com/openstenoproject/plover/wiki/Stenography-overview)
 - [FAQ](https://github.com/openstenoproject/plover/wiki/Frequently-Asked-Questions)
 - [Glossary](https://github.com/openstenoproject/plover/wiki/Glossary)
 - [Learning Stenography](https://github.com/openstenoproject/plover/wiki/Learning-Stenography)
