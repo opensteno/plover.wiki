@@ -29,9 +29,11 @@
 
 ### What is stenography?
 
+*Stan's Quick and Dirty: How Stenography Works*
+
 [![Plover Dictionary Update Demo](https://img.youtube.com/vi/62l64Acfidc/0.jpg)](https://youtu.be/62l64Acfidc "Plover Dictionary Update Demo")
 
-[(click to view video)](https://youtu.be/62l64Acfidc "Plover Dictionary Update Demo")
+[(click to view video— 3:13)](https://youtu.be/62l64Acfidc "Plover Dictionary Update Demo")
 
 ### What is Plover?
 
@@ -181,4 +183,3 @@ Yes! See the [stenotype machine section in supported hardware](https://github.co
 ### Can I use my dictionaries from another program?
 
 Yes, Plover supports the RTF/CRE format, which is exportable from just about any CAT software.
-
