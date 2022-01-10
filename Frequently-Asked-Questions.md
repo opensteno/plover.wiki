@@ -10,6 +10,7 @@
   - [How does Stenography compare to typing?](#how-does-stenography-compare-to-typing)
   - [What does using Plover look like?](#what-does-using-plover-look-like)
   - [How does it compare to alternative layouts like Dvorak and Colemak?](#how-does-it-compare-to-alternative-layouts-like-dvorak-and-colemak)
+  - [If I learn steno, will it make using QWERTY harder?](#if-i-learn-steno-will-it-make-using-qwerty-harder)
   - [Why isn't steno more popular than QWERTY?](#why-isnt-steno-more-popular-than-qwerty)
   - [Will stenography be replaced with automatic voice recognition?](#will-stenography-be-replaced-with-automatic-voice-recognition)
   - [What theory is Plover's default dictionary based on?](#what-theory-is-plovers-default-dictionary-based-on)
@@ -127,6 +128,15 @@ Unlike the Chopin, this piece is almost entirely chorded. When learning a piece 
 In terms of speed, professional stenographers are expected to get to 225wpm at minimum, and the [world record is 360wpm](https://www.guinnessworldrecords.com/world-records/fastest-realtime-court-reporter-(stenotype-writing)). Audiobooks are narrated at around 150wpm ([source from an Audible/iTunes book provider](https://help.acx.com/s/article/how-long-will-my-narrated-audiobook-be)). The world record typist, Barbara Blackburn, has achieved a peak speed of 212wpm on Dvorak.
 
 In terms of comfort, many people say than stenography is more comfortable. Here is [ Mirabai's article on the ergonomic argument for stenography](http://plover.stenoknight.com/2010/05/ergonomic-argument.html). There are fewer keys and therefore less finger movement. You write chords, not letters, so that reduces vertical movement. And you don't write out every single character — spaces are automatically inserted, and you can write whole words and phrases with a single stroke.
+
+### If I learn steno, will it make using QWERTY harder?
+
+If you have used alternative layouts like Dvorak and Colemak, you might have found that learning one would make it harder to use QWERTY (e.g. needing time to warm up when changing layouts, losing speed).
+
+From reports of users in the [Plover discord](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community), people don't seem to experience this with steno and QWERTY in the same way. This could be because:
+
+- Chorded input is very different from typing, so the muscle memory doesn't interfere as much
+- Steno is typically used on hardware that feels very different (e.g. non-staggered, light keys)
 
 ### Why isn't steno more popular than QWERTY?
 
