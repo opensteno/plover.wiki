@@ -9,6 +9,7 @@
   - [Install Plover on Linux](#install-plover-on-linux)
     - [Allowing Access to Serial Ports](#allowing-access-to-serial-ports)
     - [Error relating to xcb](#error-relating-to-xcb)
+    - [Wayland](#wayland)
     - [Install Plover on Arch Linux distribution](#install-plover-on-arch-linux-distribution)
     - [Install Plover on Gentoo Linux distribution](#install-plover-on-gentoo-linux-distribution)
 - [Setting up my machine](#setting-up-my-machine)
