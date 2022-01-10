@@ -57,7 +57,7 @@ Check out [[Plugins]] for how to install plugins.
 
  - [Spectra Lexer](https://github.com/fourshade/spectra_lexer)
 
-    This is like the lookup or suggestions window, but with a lot of extra features such as explanations for why a word is briefed that way and diagrams.
+    This is like the lookup or suggestions window, but with a lot of extra features such as explanations for why a word is briefed that way and diagrams. There is also a [web version](https://spectra.sammdot.ca/) and a bot in the [discord server](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community).
 
  - [Plover-clippy](https://github.com/tckmn/plover_clippy)
 
