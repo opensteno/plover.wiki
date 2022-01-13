@@ -17,10 +17,10 @@
 
 | Learning Level | Suggestion |
 | - | - |
-| Absolute Beginner | **Read a [textbook](#textbooks).** [The Art of Chording](https://www.artofchording.com/) seems to be more popular, but [Learn Plover!](https://sites.google.com/site/learnplover/) is more complete (covering punctuation and numbers as well).<br><br>**Join the [discord](https://discord.com/invite/0lQde43a6dGmAMp2)**. It can be easier to learn with other people. The discord is full of friendly people you can chat to and ask questions about steno.<br><br>**Read the [[Glossary]]**. There may be a bunch of terms that come up in the textbooks and when discussing stenography that you'll want to know. |
-| Learning the Keyboard | [**Learn the Steno Keyboard on Steno Jig**](https://joshuagrams.github.io/steno-jig/learn-keyboard.html). You will need to turn off the dictionaries to use this. This can be a useful set of drills if you are struggling to remember where multiple keys are on the keyboard at the same time. However, some people don't like that you aren't writing real words, so:<br><br>**[Practice Plover](https://practiceplover.com/)** starts off with fingerspelling and the words that can be written with a single key, which will teach you at least the left-hand side of the keyboard.
+| Absolute Beginner | **Start reading a [textbook](#textbooks).** [The Art of Chording](https://www.artofchording.com/) seems to be more popular, but [Learn Plover!](https://sites.google.com/site/learnplover/) is more complete (covering punctuation and numbers as well).<br><br>**Join the [discord](https://discord.com/invite/0lQde43a6dGmAMp2)**. It can be easier to learn with other people. The discord is full of friendly people you can chat to and ask questions about steno.<br><br>**Read the [[Glossary]]**. There may be a bunch of terms that come up in the textbooks and when discussing stenography that you'll want to know. |
+| Learning the Keyboard | [**Learn the Steno Keyboard on Steno Jig**](https://joshuagrams.github.io/steno-jig/learn-keyboard.html). You will need to turn off the dictionaries to use this. This can be a useful set of drills if you are struggling to remember where multiple keys are on the keyboard at the same time. However, some people don't like that you aren't writing real words, so feel free to skip to "Beginner Vocabulary".|
 | Learning the keyboard (QWERTY) | **Download one of the keyboard [cheat sheets](#cheat-sheets)**. |
-| Beginner vocabulary | **Practice writing with a [steno-focused tool](#practice-writing-using-stenography)**. Popular tools are [Typey Type](https://didoesdigital.com/typey-type/) and [Steno Jig](https://joshuagrams.github.io/steno-jig/).<br><br>**Start using [flashcards](../Using-Anki-for-Learning-Stenography)**. Some people like using flashcards to practice vocabulary and identify problem words.<br><br>**Learn to use [tools](#tools) and [plugins](#plugins)**. These can help you discover how to write new words and briefs that may not come up in early lessons.<br><br>**Check out the [[Misleading Strokes in Plover's Dictionary]] and [[Top 100 English Words in Plover's Dictionary]]**. It's common to have questions about why a word is stroked that way, or why you should pick one option over the other. |
+| Beginner vocabulary |**Practice writing with a [steno-focused tool](#practice-writing-using-stenography)**. Popular tools are [Typey Type](https://didoesdigital.com/typey-type/), [Steno Jig](https://joshuagrams.github.io/steno-jig/) and [Practice Plover](https://practiceplover.com/). <br><br>**Start using [flashcards](../Using-Anki-for-Learning-Stenography)**. Some people like using flashcards to practice vocabulary and identify problem words.<br><br>**Learn to use [tools](#tools) and [plugins](#plugins)**. These can help you discover how to write new words and briefs that may not come up in early lessons.<br><br>**Check out the [[Misleading Strokes in Plover's Dictionary]] and [[Top 100 English Words in Plover's Dictionary]]**. It's common to have questions about why a word is stroked that way, or why you should pick one option over the other. |
 | Intermediate vocabulary | **Practice on [other typing sites](#other-typing-sites)**. Many of these will have you practicing quotes with unseen text. It can be useful to learn fingerspelling and punctuation before you try these so you don't get stuck.<br><br>**Start adding your own entries to the dictionary**. Learn how Plover's [[Dictionary Format]] works, and try using the Add Translation dialog to add your own vocabulary and briefs. Every stenographer's dictionary is going to be personal for them (and may be specific to certain contexts). For example, Plover's main dictionary contains many legal and medical briefs which you may want to override with vocabulary you use more often. |
 | ~30wpm | **Start using stenography in your day-to-day writing.** Check out [this FAQ answer](https://github.com/openstenoproject/plover/wiki/Frequently-Asked-Questions#can-i-use-plover-for-normal-computer-use) for tips. (30wpm is roughly where people aren't frustrated with their speed, but this may vary). |
 | ~50wpm | **Practice with [Steno Arcade](https://store.steampowered.com/app/449000/Steno_Arcade/), or other slow [dictation](#dictation)**. (About 50wpm is what you need for the slowest song included with Steno Arcade, but it's possible to add your [own songs](https://timothyaveni.com/wavelyric/) which you may find easier). |
@@ -77,15 +77,17 @@ Check out [[Plugins]] for how to install plugins.
 
     Beginners may want to reduce the word count and/or repetitions in the settings to make the lessons a more reasonable length. (Doing 45×3 words at 5 WPM takes 27 minutes!)
 
-- [Practice Plover](https://practiceplover.com/) has a whole set of interactive beginner exercises, many with audio, taking you most of the way through the material covered by Learn Plover.
-
 - [Steno Jig](https://joshuagrams.github.io/steno-jig/)
 
     Steno Jig has a wide variety of words, sentences, etc that you can practice with optional stroke suggestions. There are several beginner drills, and a large set of vocabulary words, and sentence practice drills that you can work through to gradually learn the top 8,000 most used words. It has [Learn Plover! drills](https://joshuagrams.github.io/steno-jig/learn-plover.html) with stroke hints and lookahead display.
 
+- [Practice Plover](https://practiceplover.com/)
+
+    Practice Plover is a newer tool and still under construction. It has a whole set of interactive beginner exercises, many with audio, taking you most of the way through the material covered by Learn Plover.
+
 - [Qwerty Steno](http://qwertysteno.com/Home/)
 
-    Qwerty Steno is a fantastic resource which has a tutorial on steno theory written by Mike Neale of the Open Steno community.
+    Qwerty Steno is a fantastic resource which has a tutorial on steno theory written by Mike Neale of the Open Steno community. It is made for use with a qwerty keyboard, without needing to download or enable Plover.
 
 - [The Steno Grind](https://noahrayroberts.com/apps/the-steno-grind/)
 
@@ -221,4 +223,3 @@ Quick image and text references.
   - [Numbers](https://steno.sammdot.ca/plover-numbers.png)
   - [Fingerspelling](https://steno.sammdot.ca/plover-fingerspelling.png)
   - charts for popular dictionary systems (e.g. for symbols and phrasing) and other language theories also available on [Steno Explained](https://steno.sammdot.ca/explainers)
-
