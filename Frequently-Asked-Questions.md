@@ -193,10 +193,12 @@ However, some keyboards will be easier to use for stenography than others. Featu
 
 Yes, Mirabai Knight wrote in [her review of the Georgi](http://plover.stenoknight.com/2019/12/georgi-review.html) that she was able to caption 8 hour conferences with no fatigue. General consensus is that this should also be possible with other [hobbyist steno machines](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#commercially-available-hobbyist-machines).
 
-This isn't to say that lever machines do not have some benefits:
+This isn't to say that professional machines do not have some benefits:
 - They do not require a computer, instead they can store text on the machine
 - The pressure and sensitivity can be adjusted on the fly and per key
 - The amount of force you need to use is similar regardless of the number of keys you press. With keyboards, where each key is separate, a stroke that uses 8 keys will require 8 times the amount of force as a single key
+
+[Thomas Baart's post "Exploring Professional Stenotype Machines"](https://thomasbaart.nl/2019/01/24/exploring-professional-stenotype-machines/) goes into more of the features that professional machines have.
 
 ### Can I use Plover for normal computer use?
 
