@@ -718,7 +718,39 @@ A French steno system based on the English steno layout; primarily used in Quebe
 
 ## German
 
-### German Palantype
+### Ruben Moor's German Palantype
+
+<img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/de-gpal.png?raw=true" width="500">
+
+<table>
+  <tr>
+    <th>Type</th>
+    <td>Phonetic</td>
+  </tr>
+  <tr>
+    <th>Development</th>
+    <td>Work In-Progress, Learning Resources Available</td>
+  </tr>
+  <tr>
+    <th>Plugin</th>
+    <td>
+        <a href="https://github.com/rubenmoor/palantype-tools">System Repository</a>
+    </td>
+  </tr>
+
+  <tr>
+    <th>Dictionary</th>
+    <td>Generated Dictionary: 100,000+ Entries, with plans to expand to 2 million</td>
+  </tr>
+  <tr>
+  <th>Resources</th>
+  <td>
+      <a href="https://palantype.com">Tutorial</a>
+  </td>
+  </tr>
+</table>
+
+### Plover German Palantype
 
 <img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/de-pala.png?raw=true" width="500">
 
