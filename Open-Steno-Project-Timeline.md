@@ -176,6 +176,12 @@ Don't worry, Plover development continues. You can see the [issues and feature r
 
 Coming soon - Support for other layouts and chording systems, user plugins, and different GUIs.
 
+### January 2019
+
+> Hardware
+
+Jane from [gBoards](https://www.gboards.ca/) begins to sell the Georgi, a split mechanical keyboard designed for use with Plover.
+
 ### February 2021
 
 > Hardware
