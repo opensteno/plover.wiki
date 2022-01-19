@@ -53,14 +53,14 @@ Real-time machine stenography is a code translation system that lets users enter
 | Method | Typical Speed |
 | ----------|-----------|
 | Handwriting | 30 WPM |
-| Average Typist | 40 WPM |
-| Fast Typist | 120 WPM |
-| Typing World Record | 200 WPM |
+| Average Typist | [40 WPM](https://www.youtube.com/watch?v=P5Ml_y5-KmI&list=PLFCCB3E328121B261) |
+| Fast Typist | [120 WPM](https://www.youtube.com/watch?v=k71XmfDM1dU) |
+| Typing World Record | [200 WPM](https://www.youtube.com/watch?v=FgjivmUE9o8) |
 | Voice Writer | 180 WPM |
 | Average Speech | 200 WPM |
-| Amateur Stenographer | 160 WPM |
-| Professional Stenographer | 225 WPM |
-| Steno World Record | 360 WPM |
+| Amateur Stenographer | [160 WPM](https://www.youtube.com/watch?v=a9hVQ5BT1ls) |
+| Professional Stenographer | [225 WPM](https://www.youtube.com/watch?v=UNmqwUEEJA4) |
+| [Steno World Record](https://www.guinnessworldrecords.com/world-records/fastest-realtime-court-reporter-(stenotype-writing)) | 360 WPM |
 
 In the first year of steno school, many students learn to exceed 100 words per minute. By comparison, top qwerty typists can do 120 WPM, top Dvorak typists around 140 WPM, and voice writers dictating to voice recognition software around 180 WPM. But experienced stenographers can enter text at up to 300 words per minute (the world record is actually 360, but that's an outlier). Conceivably, with practice, amateur steno users could reach 160-200 words per minute.
 
