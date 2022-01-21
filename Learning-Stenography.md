@@ -13,12 +13,12 @@
 
 ## Suggested Learning Route
 
-> :warning: This is just a suggestion for people who are unsure of where to start! The best way to learn is the one you enjoy and can stick to.
+> :warning: This is just a suggestion for people who are unsure of where to start! Feel free to skip parts, or do things out of order, or do other things entirely. The best way to learn is the one you enjoy and can stick to. 
 
 | Learning Level | Suggestion |
 | - | - |
-| Absolute Beginner | **Start reading a [textbook](#textbooks).** [The Art of Chording](https://www.artofchording.com/) seems to be more popular, but [Learn Plover!](https://sites.google.com/site/learnplover/) is more complete (covering punctuation and numbers as well).<br><br>**Join the [discord](https://discord.com/invite/0lQde43a6dGmAMp2)**. It can be easier to learn with other people. The discord is full of friendly people you can chat to and ask questions about steno.<br><br>**Read the [[Glossary]]**. There may be a bunch of terms that come up in the textbooks and when discussing stenography that you'll want to know. |
-| Learning the Keyboard | [**Learn the Steno Keyboard on Steno Jig**](https://joshuagrams.github.io/steno-jig/learn-keyboard.html). You will need to turn off the dictionaries to use this. This can be a useful set of drills if you are struggling to remember where multiple keys are on the keyboard at the same time. However, some people don't like that you aren't writing real words, so feel free to skip to "Beginner Vocabulary".|
+| Absolute Beginner | **Start reading a [textbook](#textbooks).** [The Art of Chording](https://www.artofchording.com/) seems to be more popular, but [Learn Plover!](https://sites.google.com/site/learnplover/) is more complete (covering punctuation and numbers as well).<br><br>**Join the [discord](https://discord.com/invite/0lQde43a6dGmAMp2)**. It can be easier to learn with other people. The discord is full of friendly people you can chat to and ask questions about steno and Plover.<br><br>**Read the [[Glossary]]**. There may be a bunch of terms that come up in the textbooks and when discussing stenography that you'll want to know. |
+| Learning the Keyboard | [**Learn the Steno Keyboard on Steno Jig**](https://joshuagrams.github.io/steno-jig/learn-keyboard.html). It can be easier to learn where all the keys are on the steno keyboard separately from learning vocabulary, and not dive into chording right away. You will need to [turn off the dictionaries](https://joshuagrams.github.io/steno-jig/raw-steno-instructions.html) to use this. |
 | Learning the keyboard (QWERTY) | **Download one of the keyboard [cheat sheets](#cheat-sheets)**. |
 | Beginner vocabulary |**Practice writing with a [steno-focused tool](#practice-writing-using-stenography)**. Popular tools are [Typey Type](https://didoesdigital.com/typey-type/), [Steno Jig](https://joshuagrams.github.io/steno-jig/) and [Practice Plover](https://practiceplover.com/). <br><br>**Start using [flashcards](../Using-Anki-for-Learning-Stenography)**. Some people like using flashcards to practice vocabulary and identify problem words.<br><br>**Learn to use [tools](#tools) and [plugins](#plugins)**. These can help you discover how to write new words and briefs that may not come up in early lessons.<br><br>**Check out the [[Misleading Strokes in Plover's Dictionary]] and [[Top 100 English Words in Plover's Dictionary]]**. It's common to have questions about why a word is stroked that way, or why you should pick one option over the other. |
 | Intermediate vocabulary | **Practice on [other typing sites](#other-typing-sites)**. Many of these will have you practicing quotes with unseen text. It can be useful to learn fingerspelling and punctuation before you try these so you don't get stuck.<br><br>**Start adding your own entries to the dictionary**. Learn how Plover's [[Dictionary Format]] works, and try using the Add Translation dialog to add your own vocabulary and briefs. Every stenographer's dictionary is going to be personal for them (and may be specific to certain contexts). For example, Plover's main dictionary contains many legal and medical briefs which you may want to override with vocabulary you use more often. |
@@ -93,7 +93,7 @@ Check out [[Plugins]] for how to install plugins.
 
     The Steno Grind provides interactive drills for any combination of exercises from _The Art of Chording_.
 
-- [Plover Dojo](http://ploverdojo.appspot.com/)
+- [Plover Dojo](http://ploverdojo.appspot.com/) (unavailable)
 
     A lovely visual approach to learning the keyboard and basic chords, using a standard QWERTY keyboard, by JR, Jay Liu, and Myrntillae Nash.
 
@@ -107,11 +107,7 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
 - [Steno Arcade](http://store.steampowered.com/app/449000/)
 
-   Steno Arcade is a project funded by the Open Steno Project, developed by [For All To Play](http://www.foralltoplay.com/). It contains Steno Hero, a game where you write lyrics in time with a singer and get graded on accuracy. You can create custom song files for use in the game by using [wavelyric](http://timothyaveni.com/wavelyric/).
-
-- YouTube
-
-   YouTube videos will offer a good start for dictation. You can find [dictations on YouTube](http://stenotube.com/category/practice-dictation/), as well as material designed for ESL students, and speeches by your favorite speaker.
+   Steno Arcade is a project funded by the Open Steno Project, developed by [For All To Play](http://www.foralltoplay.com/). It contains Steno Hero, a game where you write lyrics in time with a singer and get graded on accuracy. You can create custom song files for use in the game by using [wavelyric](http://timothyaveni.com/wavelyric/). The easiest song requires a speed of about 50 WPM.
 
 - Television
 
@@ -121,6 +117,12 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
   Game streams can provide a variety of casual vocabulary and, depending on the streamer, have enough pauses to be easier.
 
+- [YouTube](https://youtube.com)
+
+  You can find a variety of videos on YouTube. There are videos specifically for dictation (search "dictation X WPM"), as well as material designed for ESL students, and speeches by your favorite speaker.
+
+  You might want to download a browser extension (available for both Chrome and Firefox) which allows you to control the video playback speed with more fine-tuned control.
+
 - [Platinum steno](https://www.youtube.com/c/PlatinumSteno/playlists)
 
   Platinum steno is a court reporter course that is now free for all on YouTube. It provides theory lessons (although it uses a different theory to Plover's), and a large amount of dictation material from 60 WPM to 225 WPM. Paul Fioravanti has written two excellent blog posts on following their course: [one on doing the theory courses after learning Plover theory](https://www.paulfioravanti.com/blog/going-platinum/), and [one more general post on using Plover with Q&A style dictation](https://www.paulfioravanti.com/blog/plover-for-the-record/).
@@ -129,9 +131,18 @@ If you want to eventually caption speakers, you will need to be able to take dic
 
   This resource page has lots of great resources, including links to many dictation services. It also has information on whether or not they are paid services and what speed they go up to.
 
+- [StenoTube](http://stenotube.com/category/practice-dictation/)
+
+  A selection of dictations, though mostly at higher speeds.
+
 - [Pitman London](http://www.pitmanlondon.co.uk/shorthandspeed/)
 
    Pitman London has a page of dictation for people learning pen shorthand. The dictation ranges in speed from 40WPM to 130WPM.
+
+- [IPS](https://the-ips.org.uk/examinations/dictation-practice/)
+
+  Dictations ranging from 100 WPM to 280 WPM.
+
 - [Court Reporting Help](http://courtreportinghelp.com/)
 
    CRH has some free dictation posts. Especially useful is the [Magic Drill](https://web.archive.org/web/20181107020646/http://courtreportinghelp.com:80/2016/01/02/magic-drills-free-audio-speed-drills/), for beginners and experts alike.
