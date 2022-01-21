@@ -100,15 +100,15 @@ after actually trying it:
 | Infinity Genesis                   | Neutrino Group     | Gemini PR (serial)  |                         |
 | Passport                           | Advantage Software | Passport (USB)      |                         |
 | Passport Touch                     | Advantage Software | USB, Bluetooth | While in "Emulation Mode": Stentura over Bluetooth or TX Bolt over USB ﻿ |
-| Protege                            | Stenograph         | Stentura (serial)   | Connect Serial-to-USB cable to serial port of Protege. Use USB jack for power only (USB drivers not avail.) [Setup Instructions](https://github.com/openstenoproject/plover/wiki/Stentura-Protege-Setup-and-Usage-Instructions)|
 | Revolution Grand                   | Neutrino Group     | Gemini PR (serial)  |                         |
 | Stentura 400 SRT                   | Stenograph         | Stentura (serial)   | [Setup Instructions](https://github.com/openstenoproject/plover/wiki/How-to-setup-and-use-Plover-with-a-Stentura-400SRT)  |
 | Stentura 200 SRT                   | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
-| Stentura 500                   | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
+| Stentura 500                       | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
 | Stentura 8000 and 8000LX           | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
+| Stentura Protégé                   | Stenograph         | Stentura (serial) OR Stenograph USB   | Works with the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin for USB. For Stentura serial: connect Serial-to-USB cable to serial port of Protégé. [Setup Instructions for Serial](https://github.com/openstenoproject/plover/wiki/Stentura-Protege-Setup-and-Usage-Instructions)|
 | Tréal                              | Word technologies  | Treal (USB)         |                         |
-| Wave                               | Stenograph         | Stentura (serial) OR Stenograph USB | Requires stenograph drivers to do serial on windows. All platforms can use the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin. Make sure "serial protocol" on the Wave is set to "Stentura". |
-| Luminex II                         | Stenograph         | Stenograph USB | Works with the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin. |
+| Wave                               | Stenograph         | Stentura (serial) OR Stenograph USB | Requires Stenograph drivers to do serial on Windows. All platforms can use the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin. Make sure "serial protocol" on the Wave is set to "Stentura". |
+| Luminex II                         | Stenograph         | Stenograph USB OR Stenograph Wi-Fi | All platforms can use the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin for USB, or the [plover-stenograph](https://pypi.org/project/plover-stenograph/2.0.3/) plugin for Wi-Fi. Make sure the machine is connected to the same local network to use Wi-Fi. |
 
 # Keyboards
 
