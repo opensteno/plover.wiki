@@ -2,7 +2,7 @@
 
 #### Notes on significant/breaking changes between releases
 
-To suggest changes to the dictionary, please leave a comment on [https://github.com/openstenoproject/plover/issues/400](issue #400).
+To suggest changes to the dictionary, please leave a comment on [issue #400](https://github.com/openstenoproject/plover/issues/400).
 
 ## November 2017
 
