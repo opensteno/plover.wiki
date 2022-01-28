@@ -196,6 +196,7 @@ The following machines have been confirmed by users to work with Plover after ac
 | Planck EZ (swappable switches) | ZSA Technology Labs, Inc. | NKRO over USB  | [ Planck only $180 - W/LED Backlighting $195 ](https://ergodox-ez.com/pages/planck)
 | Model01                     | Keyboard.io            | NKRO over USB   | [$329](https://shop.keyboard.io)
 | Vortex Race 3 | Vortex Keyboard           | NKRO over USB (Only 6KRO on Mac. Untested on Linux)  | [$139](https://mechanicalkeyboards.com/shop/index.php?l=product_detail&p=3917)
+| Iris                        | Keebio                 | NKRO or Gemini PR over USB, needs firmware editing  | [$64 PCB](https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard), [$180 pre-built](https://keeb.io/products/iris-keyboard-pre-built)
 
 ### Which type of key switch should I choose?
 
