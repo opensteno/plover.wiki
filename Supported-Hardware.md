@@ -196,7 +196,6 @@ The following machines have been confirmed by users to work with Plover after ac
 | Planck EZ (swappable switches) | ZSA Technology Labs, Inc. | NKRO over USB  | [ Planck only $180 - W/LED Backlighting $195 ](https://ergodox-ez.com/pages/planck)
 | Model01                     | Keyboard.io            | NKRO over USB   | [$329](https://shop.keyboard.io)
 | Vortex Race 3 | Vortex Keyboard           | NKRO over USB (Only 6KRO on Mac. Untested on Linux)  | [$139](https://mechanicalkeyboards.com/shop/index.php?l=product_detail&p=3917)
-| Iris                        | Keebio                 | NKRO or Gemini PR over USB, needs firmware editing  | [$64 PCB](https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard), [$180 pre-built](https://keeb.io/products/iris-keyboard-pre-built)
 
 ### Which type of key switch should I choose?
 
@@ -274,6 +273,7 @@ The following machines have been confirmed by users to work with Plover after ac
 | [Planck](https://olkb.com/planck/) | OLKB | USB | The Planck is a fully programmable NKRO keyboard with an ortholinear layout. It is 40% the size of a standard keyboard. Read a [guide to starting stenography with a Planck by DiDoesDigital](https://didoesdigital.com/blog/build-your-own-steno-keyboard-its-easier-than-you-think/).  <br /> ![Planck steno keyboard](https://i.imgur.com/e9B2qpO.jpg)|
 |[Preonic](https://olkb.com/preonic/)| OLKB | USB | The Preonic is a fully programmable NKRO keyboard with an ortholinear layout. It is 50% the size of a standard keyboard. |
 | [Gherkin](http://plover.stenoknight.com/2018/05/limited-time-offer-stenogherkins-at-cost.html) | | USB | The Gherkin is a fully programmable NKRO keyboard with an ortholinear layout. It is 30% the size of a standard keyboard.
+| [Iris](https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard) | Keebio | USB | The Iris is a cheaper and slightly smaller alternative to the ErgoDox. It is a fully programmable split NKRO keyboard with 56 keys. The firmware needs to be edited to enable either NKRO or Gemini PR. Available in PCB and pre-built.
 
 <a id="notebooks-with-nkro"></a>
 # Laptops with NKRO
