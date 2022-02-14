@@ -55,13 +55,18 @@ Plover comes with a lot of [[built-in tools]] which are useful for learning, suc
 
 Check out [[Plugins]] for how to install plugins.
 
+Check out the [awesome-plover page list of plugins](https://github.com/openstenoproject/awesome-plover#plugins) for a longer list of awesome plugins.
+
+Here are 3 community favourites.
+
  - [Spectra Lexer](https://github.com/fourshade/spectra_lexer)
 
     This is like the lookup or suggestions window, but with a lot of extra features such as explanations for why a word is briefed that way and diagrams. There is also a [web version](https://spectra.sammdot.ca/) and a bot in the [discord server](https://github.com/openstenoproject/plover/wiki/Links-to-the-Steno-Community), though these only use the default Plover dictionaries and not any additional user dictionaries you may have.
 
- - [Plover-clippy](https://github.com/tckmn/plover_clippy)
+ - [Plover-clippy](https://github.com/tckmn/plover_clippy) or [Plover-clippy-2](https://github.com/Josiah-tan/plover_clippy_2)
 
-    Logs suggestions that are more efficient than what you used to type to a file in your plover configuration directory. Useful for finding new briefs, especially for phrases.
+    Logs suggestions that are more efficient than what you used to type to a file in your plover configuration directory. Useful for finding new briefs, especially for phrases. By default the output of Plover-clippy-2 is written into `clippy_2.org` in your config folder, which you can open from Plover's menu item "Open config folder". Open the clippy file in a text editor and review it from time to time to see what you could type more efficiently.
+        <img width="500" alt="Screenshot of Plover's menu item, Open config folder, under File" src="https://user-images.githubusercontent.com/2476974/153804408-3e4be300-1139-4af4-b3bf-8414752fa7de.png">
 
  - [Plover Word Tray](https://github.com/Kaoffie/plover_word_tray)
 
