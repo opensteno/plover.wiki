@@ -23,7 +23,7 @@ The following screenshots were made on macOS Monterey using Plover 4 (specifical
 - You should see a warning. It's true, installing plugins is a security risk. Before choosing "Yes", you might take the time to learn more about the plugin itself.
 <img width="563" alt="malware-warning" src="https://user-images.githubusercontent.com/2476974/153801708-b5e2eb98-7a35-4e02-a96b-d55d82c23d88.png">
 
-- All of the plugins in the Plugin manager have been vetted by the Plover devs but it doesn't hurt to get a little more info. Ask the generous folks on Discord if they've used the plugin and trust it. You can also follow the link from the Plugins Manager description to the plugin page on GitHub, like this one:
+- Ask the generous folks on Discord if they've used the plugin and trust it. You can also follow the link from the Plugins Manager description to the plugin page on GitHub, like this one:
 <img width="958" alt="GitHub-README" src="https://user-images.githubusercontent.com/2476974/153801740-fd21a8d3-1fa1-478a-b7b7-88f1d5760667.png">
 
 - If you're happy to accept the risk, choose "Yes" to install the plugin. You should see a dialog like this:
