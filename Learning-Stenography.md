@@ -192,13 +192,14 @@ Depending on the site, you might want to adjust Plover's spacing setting (before
 
     You may want to change some settings for steno input to work well:
 
-    | setting name    | setting |
-    | --------------- | ------- |
-    | freedom mode    | on      |
-    | strict space    | on      |
-    | stop on error   | off     |
-    | confidence mode | off     |
-    | quick end       | off     |
+    | setting name    | setting | notes |
+    | --------------- | ------- | - |
+    | freedom mode    | on      | Allows you to delete any word, even if typed wrong |
+    | strict space    | on      | Spaces are strict. This can make it harder, but it's recommended to keep it on so that you know what is/isn't a prefix or suffix stroke |
+    | stop on error   | off     | Allows you to write incorrect characters |
+    | confidence mode | off     | Allow you to backspace |
+    | quick end       | off     | If on, means that the test will end as soon as the last word is is typed, even if incorrect |
+    | indicate typos  | below/replace | Show typos |
 
 - [TypeRacer](http://typeracer.com) *Now bans steno users who show up in leaderboards, a sudden flip after years of steno users being allowed on the site*
 
