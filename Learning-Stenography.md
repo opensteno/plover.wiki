@@ -106,6 +106,10 @@ Here are 3 community favourites.
 
     A small tutorial covering the top 100 English words according to Wikipedia. Many of them are briefs and this text gives some insight as to why these strokes are the way they are.
 
+- [StenoCycle](https://www.stenoshortcake.com/)
+
+    Driving game - early prototype, but does let you drill your own words and phrases.
+
 ### Dictation
 
 If you want to eventually caption speakers, you will need to be able to take dictation.
