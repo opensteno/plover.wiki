@@ -205,6 +205,10 @@ Depending on the site, you might want to adjust Plover's spacing setting (before
     | quick end       | off     | If on, means that the test will end as soon as the last word is is typed, even if incorrect |
     | indicate typos  | below/replace | Show typos |
 
+- [ZType](https://zty.pe/)
+
+    Vertically scrolling shooter: write the words to shoot them. Nice graphics and sound effects. Press enter to save yourself with one of your three bombs, asterisk/backspace to unlock it when it locks onto the wrong word.
+
 - [TypeRacer](http://typeracer.com) *Now bans steno users who show up in leaderboards, a sudden flip after years of steno users being allowed on the site*
 
     Online realtime typing competition. Use the [steno universe](https://play.typeracer.com/?universe=steno) to avoid getting banned (but it does mean racing against fewer real people).
