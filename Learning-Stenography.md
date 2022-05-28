@@ -86,6 +86,10 @@ Here are 3 community favourites.
 
     Steno Jig has a wide variety of words, sentences, etc that you can practice with optional stroke suggestions. There are several beginner drills, and a large set of vocabulary words, and sentence practice drills that you can work through to gradually learn the top 8,000 most used words. It has [Learn Plover! drills](https://joshuagrams.github.io/steno-jig/learn-plover.html) with stroke hints and lookahead display.
 
+- [Steno Grade](https://biffbish.github.io/steno-grade/)
+
+    Steno Grade is a fork of Steno Jig that aims to improve interface and add functionality. It has a built in spectra integration within its hint system and more configurable grading options. The page is in early beta but stay tuned to see updates.
+
 - [Practice Plover](https://practiceplover.com/)
 
     Practice Plover is a newer tool and still under construction. It has a whole set of interactive beginner exercises, many with audio, taking you most of the way through the material covered by Learn Plover.
