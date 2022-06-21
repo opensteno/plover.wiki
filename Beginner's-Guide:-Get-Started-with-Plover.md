@@ -51,7 +51,7 @@ You can also use [a keyboard with an ortholinear layout](https://github.com/open
 Various steno enthusiasts are making and selling machines designed for use with Plover:
 
 * [EcoSteno*](https://nolltronics.com/product/ecosteno/)
-* [Georgi*](https://www.gboards.ca/product/georgi) (Warning: [significant delays](https://blog.gboards.ca/2020/01/blog-post.html?m=1), the community temporarily recommends other keyboards)
+* [Georgi*](https://www.gboards.ca/product/georgi) (Warning: significant delays, the community temporarily recommends other keyboards)
 * [Splitography*](https://softhruf.love/products/soft-hruf-erl)
 * [TinyMod*](https://stenomod.blogspot.com/2018/11/tinymod2.html)
 * [The Uni*](https://stenokeyboards.com/)
