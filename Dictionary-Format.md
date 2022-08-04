@@ -16,7 +16,7 @@ This page contains an explanation for the syntax used in Plover's dictionaries, 
   - [Capitalizing](#capitalizing)
     - [Capitalize Next Word](#capitalize-next-word)
     - [Capitalize Last Word](#capitalize-last-word)
-  - [Uncapitalzing](#uncapitalizing)
+  - [Uncapitalizing](#uncapitalizing)
     - [Uncapitalize Next Word](#uncapitalize-next-word)
     - [Uncapitalize Last Word](#uncapitalize-last-word)
   - [Carrying Capitalization](#carrying-capitalization)
