@@ -6,11 +6,12 @@ Note that not all of these systems have been fully implemented; many of them are
 
 For systems proposed for implementation, check out the [issues list](https://github.com/openstenoproject/plover/issues?q=is%3Aopen+label%3Aplugin-candidate+label%3Asystems).
 
-|     |                                 |
-| --- | ------------------------------- |
-| 🔴  | Not supported in Plover         |
-| 🟡  | Work in progress                |
-| 🟢  | Stable and available for Plover |
+|     |                                                      |
+| --- | ---------------------------------------------------- |
+| 🔴  | Not supported in Plover                              |
+| 🟠  | Work in progress, not actively updated or maintained |
+| 🟡  | Work in progress                                     |
+| 🟢  | Stable and available for Plover                      |
 
 ## Languages
 
@@ -531,7 +532,7 @@ Phenrsteno is a machine shorthand theory implemented as a system for Plover. It'
 
 |                     | Author                                           | Language | Type     | Plugin                                                      | Dictionary | Notes |
 | ------------------- | ------------------------------------------------ | -------- | -------- | ----------------------------------------------------------- | ---------- | ----- |
-| 🟡 **Plover Czech** | [Ashlynn Anderson](https://github.com/lambdadog) | Czech    | Phonetic | [`plover-czech`](https://github.com/lambdadog/plover_czech) |
+| 🟠 **Plover Czech** | [Ashlynn Anderson](https://github.com/lambdadog) | Czech    | Phonetic | [`plover-czech`](https://github.com/lambdadog/plover_czech) |
 
 ## Especias
 
