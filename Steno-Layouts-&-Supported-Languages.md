@@ -16,7 +16,7 @@ For systems proposed for implementation, check out the [issues list](https://git
 
 - English:
   - [Stenotype](#stenotype-ireland)
-  - [Palantype](#palantype)
+  - [Palantype](#possum-palantype)
   - [Michela](#michela)
   - [Phenrsteno](#phenrsteno)
   - [Velotype](#velotype)
@@ -45,7 +45,7 @@ For systems proposed for implementation, check out the [issues list](https://git
   - [Grandjean](#grandjean)
 - German / Deutsch:
   - [Stenotype](#stenotype-ireland)
-  - [Palantype](#palantype)
+  - [Palantype](#possum-palantype)
 - Greek / Ελληνικά: [Stenotype](#stenotype-ireland)
 - Hebrew / עברית: [Stenotype](#stenotype-ireland)
 - Italian / Italiano:
@@ -70,7 +70,7 @@ For systems proposed for implementation, check out the [issues list](https://git
   - [Stenotype](#stenotype-ireland)
   - [Grandjean](#grandjean)
   - [Especias](#especias)
-- Swedish / Svenska: [Palantype](#palantype)
+- Swedish / Svenska: [Palantype](#possum-palantype)
 - Thai / ภาษาไทย: [Stenotype](#stenotype-ireland)
 - Turkish / Türkçe: [Stenotype](#stenotype-ireland)
 - Vietnamese / Tiếng Việt: [Stenotype](#stenotype-ireland)
