@@ -382,6 +382,14 @@ Yawei is the most commonly used Chinese stenotype system - it is widely used in 
 | ------------------- | ------ | ----------------------------------- | ------------------------- | ------ | ---------- | ------------------------------------------------------------------------------- |
 | 🟡 **Yawei** (亚伟) |        | Mandarin (Traditional / Simplified) | Symmetric Toneless Pinyin |        |            | [Wikipedia](https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%9F%E9%80%9F%E5%BD%95) |
 
+### MaaJik
+
+<img src="https://user-images.githubusercontent.com/7952620/191170046-445a18a1-669b-4d58-b26c-cbc04cc648f5.png" width="500">
+
+|                      | Author                                                                                | Language                | Type                        | Plugin                                                      | Dictionary   | Notes |
+| -------------------- | ------------------------------------------------------------------------------------- | ----------------------- | --------------------------- | ----------------------------------------------------------- | ------------ | ----- |
+| 🟡 **MaaJik** (孖翼) | [Sammi de Guzman](https://github.com/sammdot), [Samuel Lo](https://github.com/vatnid) | Cantonese (Traditional) | Symmetric Toneless Jyutping | [`plover-maajik`](https://github.com/sammdot/plover-maajik) | 314k entries |
+
 ### SanSan
 
 <img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/yue-sans.png?raw=true" width="500">
@@ -389,14 +397,6 @@ Yawei is the most commonly used Chinese stenotype system - it is widely used in 
 |                      | Author                                        | Language                | Type                        | Plugin | Dictionary | Notes                                                   |
 | -------------------- | --------------------------------------------- | ----------------------- | --------------------------- | ------ | ---------- | ------------------------------------------------------- |
 | 🟠 **SanSan** (珊々) | [Sammi de Guzman](https://github.com/sammdot) | Cantonese (Traditional) | Symmetric Toneless Jyutping |        |            | [Steno Explainers](https://steno.sammdot.ca/explainers) |
-
-### MaaJik
-
-<img src="https://user-images.githubusercontent.com/7952620/191170046-445a18a1-669b-4d58-b26c-cbc04cc648f5.png" width="500">
-
-|                      | Author | Language                | Type                        | Plugin | Dictionary | Notes |
-| -------------------- | ------ | ----------------------- | --------------------------- | ------ | ---------- | ----- |
-| 🟡 **MaaJik** (孖翼) |        | Cantonese (Traditional) | Symmetric Toneless Jyutping |
 
 ### TCIM
 
