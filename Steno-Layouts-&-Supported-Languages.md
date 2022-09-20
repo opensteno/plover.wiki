@@ -388,7 +388,7 @@ Yawei is the most commonly used Chinese stenotype system - it is widely used in 
 
 |                      | Author                                        | Language                | Type                        | Plugin | Dictionary | Notes                                                   |
 | -------------------- | --------------------------------------------- | ----------------------- | --------------------------- | ------ | ---------- | ------------------------------------------------------- |
-| 🟡 **SanSan** (珊々) | [Sammi de Guzman](https://github.com/sammdot) | Cantonese (Traditional) | Symmetric Toneless Jyutping |        |            | [Steno Explainers](https://steno.sammdot.ca/explainers) |
+| 🟠 **SanSan** (珊々) | [Sammi de Guzman](https://github.com/sammdot) | Cantonese (Traditional) | Symmetric Toneless Jyutping |        |            | [Steno Explainers](https://steno.sammdot.ca/explainers) |
 
 ### MaaJik
 
