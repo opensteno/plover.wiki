@@ -364,6 +364,8 @@ A realtime theory for Russian writing based on the Tréal machine.
 
 ### Trillo West Slavic
 
+<img src="https://user-images.githubusercontent.com/7952620/191169996-5b53de4e-7cd0-4382-8a7c-e3a3e4a6283b.png" width="500">
+
 |                           | Author           | Language              | Type     | Plugin | Dictionary | Notes                                                                                              |
 | ------------------------- | ---------------- | --------------------- | -------- | ------ | ---------- | -------------------------------------------------------------------------------------------------- |
 | 🟢 **Trillo West Slavic** | Priscilla Trillo | Czech, Slovak, Polish | Phonetic |        |            | [Textbook](https://github.com/Plover-Trillo/WestSlavicStenography/releases/tag/%23SlavicLanguages) |
@@ -389,6 +391,8 @@ Yawei is the most commonly used Chinese stenotype system - it is widely used in 
 | 🟡 **SanSan** (珊々) | [Sammi de Guzman](https://github.com/sammdot) | Cantonese (Traditional) | Symmetric Toneless Jyutping |        |            | [Steno Explainers](https://steno.sammdot.ca/explainers) |
 
 ### MaaJik
+
+<img src="https://user-images.githubusercontent.com/7952620/191170046-445a18a1-669b-4d58-b26c-cbc04cc648f5.png" width="500">
 
 |                      | Author | Language                | Type                        | Plugin | Dictionary | Notes |
 | -------------------- | ------ | ----------------------- | --------------------------- | ------ | ---------- | ----- |
