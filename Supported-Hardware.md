@@ -90,7 +90,7 @@ after actually trying it:
 
 | Product Name                       | Manufacturer       | Protocol/Connection | Comments                |
 | ---------------------------------- | ------------------ | ------------------- | ----------------------- |
-| Elan Cybra Student                 | Stenograph         | TX Bolt (serial)    |                         |
+| Elan Cybra Student                 | Stenograph         | Stenograph USB OR TX Bolt (serial)    |                         |
 | Flash, Blaze, Impression, and Xpression | ProCAT        | ProCAT (serial, *maybe*)             | (For Blaze and other Windows CE-based writers) USB cannot be used with Plover, it is only to transfer files created on the Blaze to your PC or CAT software. USB does not work on Windows 10, only Windows XP (with ActiveSync), and Windows Vista/7/8 with WMDC.exe (Windows Mobile Device Center). Both are abandonware. You need an RJ11 (male) to DB9 (female) to use this writer. |
 | Flash Writer                       | ProCAT             | TX Bolt             | Press `Mode` (far right button), click `Setup`, then press the `Emul` button. Display should read `Emulate: Baron` |
 | Gemini2                            | Neutrino Group     | Gemini PR (serial)  |                         |
