@@ -195,7 +195,7 @@ A German steno system based on a modified English stenotype layout; the `-Z` key
 
 |                     | Author                                    | Language | Type     | Plugin                                                                | Dictionary   | Notes                                                         |
 | ------------------- | ----------------------------------------- | -------- | -------- | --------------------------------------------------------------------- | ------------ | ------------------------------------------------------------- |
-| 🟡 **Regenpfeifer** | [Martin Körner](https://github.com/mkrnr) | German   | Phonetic | [`plover-regenpfeifer`](https://github.com/mkrnr/plover_regenpfeifer) | 219k entries | [Dictionary generator](https://github.com/mkrnr/regenpfeifer) |
+| 🟠 **Regenpfeifer** | [Martin Körner](https://github.com/mkrnr) | German   | Phonetic | [`plover-regenpfeifer`](https://github.com/mkrnr/plover_regenpfeifer) | 219k entries | [Dictionary generator](https://github.com/mkrnr/regenpfeifer) |
 
 ### 42triangles' Kana System
 
