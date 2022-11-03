@@ -111,11 +111,11 @@ Shavian is an alternate alphabet for English; the Shavian Stenotype is a steno s
 
 <img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/pt-braz.png?raw=true" width="500">
 
-Brazilian Portuguese system used by [Paulo Paniago](http://openstenoblog.blogspot.ca/2015/04/my-experience-in-open-source.html). Also included in some Stenograph machines.
+Brazilian Portuguese system used by [Paulo Paniago](http://openstenoblog.blogspot.ca/2015/04/my-experience-in-open-source.html), published in the textbook _Transcrição em Tempo Real: Teoria da Estenotipia compatível com o computador_. Also included in some Stenograph machines.
 
-|                             | Author | Language   | Type     | Plugin                                                               | Dictionary                                      | Notes |
-| --------------------------- | ------ | ---------- | -------- | -------------------------------------------------------------------- | ----------------------------------------------- | ----- |
-| 🟢 **Brazilian Stenograph** |        | Portuguese | Phonetic | [`plover-portuguese`](https://github.com/morinted/plover_portuguese) | 4k entries<br>(available on the Plover Discord) |
+|                             | Author                                                | Language   | Type     | Plugin                                                               | Dictionary                                      | Notes |
+| --------------------------- | ----------------------------------------------------- | ---------- | -------- | -------------------------------------------------------------------- | ----------------------------------------------- | ----- |
+| 🟢 **Brazilian Stenograph** | Randall Adam Czerenda, Jucineia J. de Andrade Pereira | Portuguese | Phonetic | [`plover-portuguese`](https://github.com/morinted/plover_portuguese) | 4k entries<br>(available on the Plover Discord) |
 
 ### Czech Stenograph
 
