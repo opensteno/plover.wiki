@@ -105,7 +105,7 @@ Shavian is an alternate alphabet for English; the Shavian Stenotype is a steno s
 
 |               | Author      | Language          | Type         | Plugin | Dictionary | Notes                                                           |
 | ------------- | ----------- | ----------------- | ------------ | ------ | ---------- | --------------------------------------------------------------- |
-| 🟡 **Magpie** | Lynn (Ruma) | English (Shavian) | Orthographic |        |            | Capable of both Shavian and orthodox (Latin script) translation |
+| 🟠 **Magpie** | Lynn (Ruma) | English (Shavian) | Orthographic |        |            | Capable of both Shavian and orthodox (Latin script) translation |
 
 ### Brazilian Stenograph
 
