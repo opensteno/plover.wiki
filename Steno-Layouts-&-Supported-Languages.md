@@ -31,7 +31,7 @@ For systems proposed for implementation, check out the [issues list](https://git
   - [SanSan](#sansan)
   - [MaaJik](#maajik)
 - Czech / Čeština:
-  - [Stenotype](#stenotype-ireland)
+  - [Stenotype](#czech-stenograph)
   - [Trillo](#trillo)
   - [Plover Czech](#plover-czech)
 - Danish / Dansk: [Stenotype](#stenotype-ireland)
