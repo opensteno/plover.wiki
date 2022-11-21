@@ -200,7 +200,7 @@ A German steno system based on a modified English stenotype layout; the `-Z` key
 
 ### German Syllatype
 
-A German steno system based on a modified English stenotype layout; the `-Z` key is replaced with `-N`.
+A syllabic and orthographic system with the mission to be more intuitive and easy to learn.
 
 |            | Author         | Language | Type     | Plugin          | Dictionary   | Notes                                                         |
 | ---------- | -------------- | -------- | -------- | --------------- | ------------ | ------------------------------------------------------------- |
