@@ -47,6 +47,7 @@ For systems proposed for implementation, check out the [issues list](https://git
 - German / Deutsch:
   - [Stenotype](#stenotype-ireland)
   - [Palantype](#possum-palantype)
+  - [Syllatype](#german-syllatype)
 - Greek / Ελληνικά: [Stenotype](#stenotype-ireland)
 - Hebrew / עברית: [Stenotype](#stenotype-ireland)
 - Italian / Italiano:
@@ -196,6 +197,15 @@ A German steno system based on a modified English stenotype layout; the `-Z` key
 |                     | Author                                    | Language | Type     | Plugin                                                                | Dictionary   | Notes                                                         |
 | ------------------- | ----------------------------------------- | -------- | -------- | --------------------------------------------------------------------- | ------------ | ------------------------------------------------------------- |
 | 🟠 **Regenpfeifer** | [Martin Körner](https://github.com/mkrnr) | German   | Phonetic | [`plover-regenpfeifer`](https://github.com/mkrnr/plover_regenpfeifer) | 219k entries | [Dictionary generator](https://github.com/mkrnr/regenpfeifer) |
+
+### German Syllatype
+
+A German steno system based on a modified English stenotype layout; the `-Z` key is replaced with `-N`.
+
+|            | Author         | Language | Type     | Plugin          | Dictionary   | Notes                                                         |
+| ---------- | -------------- | -------- | -------- | --------------- | ------------ | ------------------------------------------------------------- |
+| 🟢 **Syllatype** | [YAMERO](https://github.com/YAMEROOOO) | German   | Orthographic | [`plover-german-syllatype`](https://github.com/YAMEROOOO/plover-german-syllatype) | 5k+ entries (syllables) |  |
+
 
 ### 42triangles' Kana System
 
