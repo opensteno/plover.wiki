@@ -55,7 +55,7 @@ Projects to build your own machine.
 | ---------------------------------- | ----------------------- |
 | [MechWild BB Steno](https://mechwild.com/product/bb-steno/) | <img alt="BB Steno" src="https://user-images.githubusercontent.com/7952620/202928180-c25d7641-1a4a-41b9-ba16-ea93e0bdddb4.png" width="300px" align="right" /> A barebones keyboard kit from MechWild. Comes with a PCB ($10) and optional microcontroller (+$8) and a few other parts; you supply the switches and keycaps.
 | [Stenokey](https://github.com/mike-ady/Stenokey) | <img alt="Stenokey" src="https://raw.githubusercontent.com/mike-ady/Stenokey/master/Documentation/Stenokey.png" width="300px" align="right" /> Stenokey is an open-source do-it-yourself stenographic keyboard project. It is aimed at makers with some electronics experience (soldering) and who own a 3D printer or who have a friend with a 3D printer. |
-| [Yet Another Steno Keyboard](https://github.com/ttempe/YASK)| <img alt="YASK", src="https://github.com/ttempe/YASK/raw/main/YASK_small.jpg" width="300px" align="right"/> YAKS is an easy-to-build open-source design for a steno keyboard. Check out the [build instructions](https://youtu.be/82yD0RMeEw8)|
+| [Yet Another Steno Keyboard](https://github.com/ttempe/YASK)| <img alt="YASK" src="https://github.com/ttempe/YASK/raw/main/YASK_small.jpg" width="300px" align="right"/> YAKS is an easy-to-build open-source design for a steno keyboard. Simple, beautiful, robust, no 3D printed parts needed. Check out the [build instructions](https://youtu.be/82yD0RMeEw8)|
 
 
 ## Out-of-production Machines
