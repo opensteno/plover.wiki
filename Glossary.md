@@ -8,7 +8,10 @@ This glossary will help you with terms that you may come across in the steno com
 - [Conflict](#conflict)
 - [Dragging](#dragging)
 - [JSON](#json)
+- [Mandatory](#mandatory)
 - [Misstroke](#misstroke)
+- [Outline](#outline)
+- [Philly Shift](#philly-shift)
 - [RTF/CRE](#rtfcre)
 - [Shadowing](#shadowing)
 - [Stacking](#stacking)
@@ -30,7 +33,7 @@ A Plover feature enabling a standard keyboard to [stroke](#stroke) a [chord](#ch
 The term "arpeggiate" is analogous to individually playing each note of a musical chord.  See [[Cheat Sheets|Learning-Stenography#cheat-sheets]] for pictures of how keyboard keys correspond to steno keys.
 
 ### Brief
-    
+
 Also known as the "abbreviation", "short form", or "arbitrary".  Briefs
 are simply non-phonetic mappings of steno outlines to English words or
 phrases. Common words and phrases are often briefed for the purpose of speed.
@@ -45,7 +48,7 @@ Or, as a simple brief:
 
 ### Chord
 
-The pressing down of multiple keys at the same time. Contrast with a QWERTY-style typing system which hits only one key at a time.
+A group of keys representing a certain sound. For example, `TPH-` is a chord that represents the initial N sound.
 
 ### Conflict
 
@@ -63,9 +66,21 @@ JSON, in the context of stenography, is a dictionary format which maps steno
 strokes to translations. You will often see strokes expressed in the JSON format,
 such as `"SKP": "and"`.
 
+### Mandatory
+
+A typically arbitrary brief which is the only correct way to write the word. For example, `-T` is the only outline for _the_ in the default dictionary, with no written out outline.
+
 ### Misstroke
 
 A misstroke is like a "chord typo". It's when you mean to write one chord, but stroke another. Often, dictionaries have misstroke entries that are added when a stenographer frequently misstrokes an entry. For example, take the stroke `TKPWAOD` (meaning `GAOD`) which translates to `good`. Sometimes the stenographer may miss a key, so they could have a misstroke entry `TKPAOD` which would also translate to `good`. Then they are protected from these typos in regular writing. There are many misstroke entries in the default dictionary, and you must try to make sense of results when you look up words, instead of blindly accepting the shortest stroke.
+
+### Outline
+
+One or more strokes that translate to an affix, word, or phrase, such as `STPHOG/TPER`, one possible outline for _stenographer_.
+
+### Philly Shift
+
+Shifting the right hand one column to the right, typically in order to write the normally not possible `-TZ` and `-SD` chords.
 
 ### RTF/CRE
 
@@ -98,8 +113,7 @@ top-to-bottom, left to right. The entire steno layout is defined by `STKPWHRAO*E
 
 ### Stroke
 
-Can refer to a [[chord|Glossary#chord]], or a set of chords that you have for a
-given translation. E.g., "my stroke for `steno-dude` is `STOEUPB/TKAOUD`"
+A group of keys that is pressed all at once in order to write a word or a part of a word. For example, the outline `STPHOG/TPER` for _stenographer_ consists of two strokes, `STPHOG` and `TPER`.
 
 ### Steno Theory
 
@@ -120,7 +134,7 @@ Some commonly tucked one-key suffixes are `"-S": "{^s}"`, `"-D": "{^ed}"`, `"-G"
 
 ### Untranslate
 
-When writing in stenography, your strokes map to translations. E.g. `KAT → cat`. However, if a stroke is not in your dictionary, the raw form will be outputted instead. This is called an untranslate. For example, if your dictionary doesn't have `KAT`, Plover will simply output `KAT`.
+Also known as an untran. When writing in stenography, your strokes map to translations. E.g. `KAT → cat`. However, if a stroke is not in your dictionary, the raw form will be outputted instead. This is called an untranslate. For example, if your dictionary doesn't have `KAT`, Plover will simply output `KAT`.
 
 ### Word Boundary
 
