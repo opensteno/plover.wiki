@@ -120,7 +120,7 @@ Plover does not currently support Wayland [(issue #1050)](https://github.com/ope
 
 --------------------
 
-#### Install Plover on Arch Linux distribution
+#### Install Plover on Arch Linux
 
 Two AUR packages are provided:
 
@@ -131,11 +131,19 @@ Note: the plugins manager is not part of `plover-git`, and is available as a [se
 
 --------------------
 
-#### Install Plover on Gentoo Linux distribution
+#### Install Plover on Gentoo Linux
 
 Currently, only a git ebuild for the `master` branch is provided.
 
 [Personal overlay.](https://framagit.org/3/ebuilds) (out of date dependencies)
+
+--------------------
+
+#### Install Plover on Void Linux
+
+Plover is packaged in the Void Linux repositories under the package name `plover`.
+
+Note: the plugins manager has not been packaged yet.
 
 --------------------
 
