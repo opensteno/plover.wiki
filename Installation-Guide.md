@@ -10,8 +10,9 @@
     - [Allowing Access to Serial Ports](#allowing-access-to-serial-ports)
     - [Error relating to xcb](#error-relating-to-xcb)
     - [Wayland](#wayland)
-    - [Install Plover on Arch Linux distribution](#install-plover-on-arch-linux-distribution)
-    - [Install Plover on Gentoo Linux distribution](#install-plover-on-gentoo-linux-distribution)
+    - [Install Plover on Arch Linux](#install-plover-on-arch-linux)
+    - [Install Plover on Gentoo Linux](#install-plover-on-gentoo-linux)
+    - [Install Plover on Void Linux](#install-plover-on-void-linux)
 - [Setting up my machine](#setting-up-my-machine)
 - [For developers: running from source](#for-developers-running-from-source)
 
@@ -82,7 +83,7 @@ If you have [**Homebrew Cask**](https://caskroom.github.io/) installed on your s
 
 ### Install Plover on Linux
 
-[(archlinux)](https://github.com/openstenoproject/plover/wiki/installation-guide#install-plover-on-arch-linux-distribution), [(gentoo)](https://github.com/openstenoproject/plover/wiki/installation-guide#install-plover-on-gentoo-linux-distribution)
+[(Arch Linux)](#install-plover-on-arch-linux), [(Gentoo)](#install-plover-on-gentoo-linux), [(Void Linux)](#install-plover-on-void-linux) 
 
 An [AppImage](http://appimage.org/) is provided: it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
 
