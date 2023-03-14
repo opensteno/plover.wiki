@@ -224,7 +224,7 @@ Most of the mechanical switches have a 2mm actuation point and 4mm travel/bottom
 
 | Switch | Stat | Note | Machines |
 | ------ | ---- | ---- | ------- |
-| Kailh Choc Pink Pro |  20cN linear | The best stock option available | All Nolltronics boards use this switch |
+| Kailh Choc Pink Pro |  20 cN linear | The lightest stock option available, though the reduced travel distance makes it feel comparatively heavier | All Nolltronics boards use this switch |
 | Gateron Clear / White | 35 cN linear | A popular stock option available on the market | Stenomod uses this switch |
 | Matias Red | 35 cN linear | Feels heavier than 35 cN switches due to having a "flat" force curve. Matias also has a different stem from Cherry | SOFT/HRUF uses this switch |
 | Cherry MX Red | 45 cN linear | | |
