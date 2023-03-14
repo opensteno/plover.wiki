@@ -224,7 +224,8 @@ Most of the mechanical switches have a 2mm actuation point and 4mm travel/bottom
 
 | Switch | Stat | Note | Machines |
 | ------ | ---- | ---- | ------- |
-| Gateron Clear / White | 35 cN linear | Best stock option available on the market | Stenomod uses this switch |
+| Kailh Choc Pink Pro |  20cN linear | The best stock option available | All Nolltronics boards use this switch |
+| Gateron Clear / White | 35 cN linear | A popular stock option available on the market | Stenomod uses this switch |
 | Matias Red | 35 cN linear | Feels heavier than 35 cN switches due to having a "flat" force curve. Matias also has a different stem from Cherry | SOFT/HRUF uses this switch |
 | Cherry MX Red | 45 cN linear | | |
 | Kailh Silver | 50 cN spring* linear | Has an early actuation (1.1mm vs 2mm) | |
@@ -235,6 +236,7 @@ Most of the mechanical switches have a 2mm actuation point and 4mm travel/bottom
 
 There are other methods to decrease actuation force for even these switches. This includes:
 
+- Putting SPRiT 15g Choc springs into the Kailh Choc Pink Pro
 - Putting the Gateron Clear's 35 cN spring into the Kailh Silver for its earlier actuation point.
 - Trimming the springs of a linear switch by several mm to reduce force.
 - Using an aftermarket spring with lower forces, such as a prototype 20 cN spring that isn't yet released to the wider market.
