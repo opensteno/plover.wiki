@@ -30,9 +30,9 @@ We also have a [Plover Discord Server](https://discord.gg/0lQde43a6dGmAMp2), the
 
 _**Note:** It is currently recommended to download the unreleased Plover version 4 even if it is not considered "stable" yet. Version 3 is outdated and may not work on some operating systems and contains known bugs._
 
-**[Download the latest recommended release 🚀](https://github.com/openstenoproject/plover/releases/latest)**
+**[Go to this page to download the latest recommended release 🚀](https://github.com/openstenoproject/plover/releases/latest)**
 
-See which file to download and how to install depending on your operating system:
+Scroll down to "assets" download the file for your operating system:
 
 - [Windows](#install-plover-on-windows)
 - [Linux](#install-plover-on-linux)
