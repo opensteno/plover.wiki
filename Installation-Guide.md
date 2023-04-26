@@ -32,7 +32,7 @@ _**Note:** It is currently recommended to download the unreleased Plover version
 
 **[Go to this page to download the latest recommended release 🚀](https://github.com/openstenoproject/plover/releases/latest)**
 
-Scroll down to "assets" download the file for your operating system:
+Scroll down to "assets" to download the file for your operating system:
 
 - [Windows](#install-plover-on-windows)
 - [Linux](#install-plover-on-linux)
