@@ -17,7 +17,7 @@
 
 | Learning Level | Suggestion |
 | - | - |
-| Absolute Beginner | **Start reading a [textbook](#textbooks).** [The Art of Chording](https://www.artofchording.com/) seems to be more popular, but [Learn Plover!](http://www.openstenoproject.org/learn-plover/) is more complete (covering punctuation and numbers as well).<br><br>**Join the [discord](https://discord.com/invite/0lQde43a6dGmAMp2)**. It can be easier to learn with other people. The discord is full of friendly people you can chat to and ask questions about steno and Plover.<br><br>**Read the [[Glossary]]**. There may be a bunch of terms that come up in the textbooks and when discussing stenography that you'll want to know. |
+| Absolute Beginner | **Start reading a [textbook](#textbooks).** [The Art of Chording](https://www.artofchording.com/) seems to be more popular, but [Learn Plover!](https://www.openstenoproject.org/learn-plover/) is more complete (covering punctuation and numbers as well).<br><br>**Join the [discord](https://discord.com/invite/0lQde43a6dGmAMp2)**. It can be easier to learn with other people. The discord is full of friendly people you can chat to and ask questions about steno and Plover.<br><br>**Read the [[Glossary]]**. There may be a bunch of terms that come up in the textbooks and when discussing stenography that you'll want to know. |
 | Learning the Keyboard | [**Learn the Steno Keyboard on Steno Jig**](https://joshuagrams.github.io/steno-jig/learn-keyboard.html). It can be easier to learn where all the keys are on the steno keyboard separately from learning vocabulary, and not dive into chording right away. You will need to [turn off the dictionaries](https://joshuagrams.github.io/steno-jig/raw-steno-instructions.html) to use this. |
 | Learning the keyboard (QWERTY) | **Download one of the keyboard [cheat sheets](#cheat-sheets)**. |
 | Beginner vocabulary |**Practice writing with a [steno-focused tool](#practice-writing-using-stenography)**. Popular tools are [Typey Type](https://didoesdigital.com/typey-type/), [Steno Jig](https://joshuagrams.github.io/steno-jig/) and [Practice Plover](https://practiceplover.com/). <br><br>**Start using [flashcards](../wiki/Using-Anki-for-Learning-Stenography)**. Some people like using flashcards to practice vocabulary and identify problem words.<br><br>**Learn to use [tools](#tools) and [plugins](#plugins)**. These can help you discover how to write new words and briefs that may not come up in early lessons.<br><br>**Check out the [[Misleading Strokes in Plover's Dictionary]] and [[Top 100 English Words in Plover's Dictionary]]**. It's common to have questions about why a word is stroked that way, or why you should pick one option over the other. |
@@ -35,7 +35,7 @@ These sites aim to teach you steno theory, from the layout to the terminology to
 
     _The Art of Chording_ is a textbook that aims to guide the student through their stenography learning by providing a broad amount of knowledge from the first lesson on. The goal is to get students writing real words and sentences as quickly as possible and then delve into the minutiae of how to write with Plover's default dictionary quickly and without conflict. It includes additional sections on approaches borrowed from other steno theories that can be found in Plover's default dictionary.
 
-- [Learn Plover!](http://www.openstenoproject.org/learn-plover/) ([EPUB](https://isidore.co/calibre/get/EPUB/7784), [PDF](https://isidore.co/calibre/get/PDF/7784))
+- [Learn Plover!](https://www.openstenoproject.org/learn-plover/) ([EPUB](https://isidore.co/calibre/get/EPUB/7784), [PDF](https://isidore.co/calibre/get/PDF/7784))
 
     _Learn Plover!_ is a free online textbook by Zack Brown, based on his steno tutoring sessions with Mirabai Knight. It offers a step-by-step introduction to Plover for beginners, with practice material at the end of every chapter. The accompanying exercises are available online in several places, notably [Steno Jig](https://joshuagrams.github.io/steno-jig/learn-plover.html) and [Typey Type](https://didoesdigital.com/typey-type/lessons).
 
@@ -78,7 +78,7 @@ Here are 3 community favourites.
 
 - [Typey Type for Stenographers](https://didoesdigital.com/typey-type/)
 
-    Type Type for Stenographers is a drilling and learning resource with a fair amount of practice material and detailed quantitative feedback. It includes lessons that follow the [Learn Plover!](http://www.openstenoproject.org/learn-plover/) book and lets you [upload your own practice material](https://didoesdigital.com/typey-type/lessons/custom/setup). It also has [dictionaries](https://didoesdigital.com/typey-type/dictionaries), [flashcards](https://didoesdigital.com/typey-type/flashcards), [recommendations](https://didoesdigital.com/typey-type/progress) on how much of which lesson to do next, a [break timer](https://didoesdigital.com/typey-type/break), a [lookup tool](https://didoesdigital.com/typey-type/lookup), and a [diagram generator](https://didoesdigital.com/typey-type/writer).
+    Type Type for Stenographers is a drilling and learning resource with a fair amount of practice material and detailed quantitative feedback. It includes lessons that follow the [Learn Plover!](https://www.openstenoproject.org/learn-plover/) book and lets you [upload your own practice material](https://didoesdigital.com/typey-type/lessons/custom/setup). It also has [dictionaries](https://didoesdigital.com/typey-type/dictionaries), [flashcards](https://didoesdigital.com/typey-type/flashcards), [recommendations](https://didoesdigital.com/typey-type/progress) on how much of which lesson to do next, a [break timer](https://didoesdigital.com/typey-type/break), a [lookup tool](https://didoesdigital.com/typey-type/lookup), and a [diagram generator](https://didoesdigital.com/typey-type/writer).
 
     Beginners may want to reduce the word count and/or repetitions in the settings to make the lessons a more reasonable length. (Doing 45×3 words at 5 WPM takes 27 minutes!)
 
@@ -238,16 +238,16 @@ Quick image and text references.
     - [Faded QWERTY](https://cdn.discordapp.com/attachments/136953735426473984/856464615469875200/Keyboard_Mapping.png)
     - [Faded QWERTY, with finger positions](https://media.discordapp.net/attachments/136953809409802240/908852177873817620/Keyboard_Mapping_2.png)
 
-- [Learn Plover! Cheat sheet](http://www.openstenoproject.org/learn-plover/appendix-cheat-sheet)
+- [Learn Plover! Cheat sheet](https://www.openstenoproject.org/learn-plover/appendix-cheat-sheet)
     - [Chart with all the standard sounds in Plover on the steno board](https://docs.google.com/file/d/1Yi93aHaxe3L-_ePtq3bujv7o1CCLmmgim8iuL_Sx2IY/edit)
     - [Which fingers to use for each key](https://docs.google.com/file/d/1grC3Bv3FCAVeNez4OzjzkGJDwQj4JouclzXNdpWzyF4/edit)
     - [Steno order](https://docs.google.com/file/d/1jhAEN4NfSmbCcuLRug_h1TKdWSKOcQYAxlkFuBopXs4/edit)
     - Quick text references for:
-      - [Fingerspelling](http://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Fingerspelling)
-      - [Briefs](http://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Briefs)
-      - [Prefix/Suffix strokes](http://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Prefix-And-Suffix-Strokes)
-      - [Non-letters](http://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Non-Letters)
-      - [Numbers](http://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Numbers)
+      - [Fingerspelling](https://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Fingerspelling)
+      - [Briefs](https://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Briefs)
+      - [Prefix/Suffix strokes](https://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Prefix-And-Suffix-Strokes)
+      - [Non-letters](https://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Non-Letters)
+      - [Numbers](https://www.openstenoproject.org/learn-plover/appendix-cheat-sheet#TOC-Numbers)
 
 - [Steno Explained](https://steno.sammdot.ca/explainers)
   - [Steno Terminology](https://steno.sammdot.ca/steno-terminology.png)
