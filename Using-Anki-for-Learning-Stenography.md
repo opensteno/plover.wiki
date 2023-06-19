@@ -113,7 +113,7 @@ input[type=text] {
 ## Pre-made Decks
 
 - [rchern/steno-anki](https://github.com/rchern/steno-anki)
-  - [Learn Plover!](https://sites.google.com/site/learnplover/) 
+  - [Learn Plover!](http://www.openstenoproject.org/learn-plover/) 
 lessons
   - Top 10K Words
   - Emily's [Symbols](https://github.com/EPLHREU/emily-symbols) and [Modifiers](https://github.com/EPLHREU/emily-modifiers) dictionaries
