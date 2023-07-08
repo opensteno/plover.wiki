@@ -85,7 +85,7 @@ If you have [**Homebrew Cask**](https://caskroom.github.io/) installed on your s
 
 [(Arch Linux)](#install-plover-on-arch-linux), [(Gentoo)](#install-plover-on-gentoo-linux), [(Void Linux)](#install-plover-on-void-linux) 
 
-An [AppImage](http://appimage.org/) is provided: it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
+An [AppImage](http://appimage.org/) is provided at the bottom of the page [HERE](https://github.com/openstenoproject/plover/releases/tag/v4.0.0.dev12): it includes all the necessary dependencies and should run on most x86 64-bits distributions. To use it:
 
 - Download it
 - [Make it executable](http://discourse.appimage.org/t/how-to-make-an-appimage-executable/80)
