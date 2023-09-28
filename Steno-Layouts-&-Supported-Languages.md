@@ -50,6 +50,7 @@ For systems proposed for implementation, check out the [issues list](https://git
   - [Syllatype](#german-syllatype)
 - Greek / Ελληνικά: [Stenotype](#stenotype-ireland)
 - Hebrew / עברית: [Stenotype](#stenotype-ireland)
+- Hindi / हिन्दी: [Stenotype](#stenotype-ireland)
 - Italian / Italiano:
   - [Stenotype](#stenotype-ireland)
   - [Michela](#michela)
@@ -99,6 +100,7 @@ The default system in Plover. Used internationally for English-language transcri
 | 🟢 **Trillo Finnish** | Priscilla Trillo                                 | Finnish    | Phonetic     |                                                                                                 | [49k entries](https://github.com/Plover-Trillo/pikakirjoitus/blob/master/Suomeksi.rtf)         | [Textbook](https://github.com/Plover-Trillo/pikakirjoitus/blob/master/PIKAKIRJOITUS%20SUOMEKSI.pdf) (in Finnish)                                                                                              |
 | 🟢 **Aerick Vietnamese**        | [Aerick](https://github.com/aerickt)             | Vietnamese    | Orthographic     | Built-in                                                                                        | [7k entries](https://github.com/aerickt/steno-dictionaries/blob/main/viet.json)      | [Learning Resources](https://github.com/aerickt/steno-dictionaries/wiki/Vietnamese-Steno)
 | 🟢 **plover-vi**      | user202729                                       | Vietnamese | Orthographic | [`plover-vi`](https://github.com/user202729/plover_vi)                                          |
+| 🟡 **Hindi Devanagari**      | [winston](https://github.com/winstond/hind_plover_dictionary) | Hindi | Phonetic | N/A| [1,404 entries](https://github.com/winstond/hind_plover_dictionary)|[Home Page](https://github.com/winstond/hind_plover_dictionary)|
 
 ### Shavian
 
