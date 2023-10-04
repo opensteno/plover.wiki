@@ -419,7 +419,7 @@ Yawei is the most commonly used Chinese stenotype system - it is widely used in 
 
 |                        | Author | Language               | Type                      | Plugin                                                   | Dictionary | Notes |
 | ---------------------- | ------ | ---------------------- | ------------------------- | -------------------------------------------------------- | ---------- | ----- |
-| 🟡 **TCIM** (千鳥詞註) |        | Mandarin (Traditional) | Symmetric Toneless Zhuyin | [`plover-tcim`](https://github.com/Quisette/plover-TCIM) |
+| 🟡 **TCIM** (千鳥詞注) |   [Quisette C](https://github.com/Quisette)    | Mandarin (Traditional) | Symmetric Toneless Zhuyin | [`plover-tcim`](https://github.com/Quisette/plover-TCIM) |
 
 ## EXun
 
