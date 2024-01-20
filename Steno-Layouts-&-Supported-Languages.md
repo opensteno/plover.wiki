@@ -98,7 +98,7 @@ The default system in Plover. Used internationally for English-language transcri
 | 🟢 **EO Variant**     | [Eliseo Ocampos](https://github.com/roskoff)     | Spanish    | Phonetic     | [plover-spanish-system-eo-variant](https://github.com/roskoff/plover_spanish_system_eo_variant) | 71k entries                                                                                    | Developed for the default Plover layout, proposes a syllabic system trading-off a little of abbreviations for consistent rules.                                                                               |
 | 🔴 **Marino**         |                                                  | Spanish    | Phonetic     |                                                                                                 |                                                                                                | Spanish theory used in the Argentine Senate, along with Spanish Grandjean.<br>[Overview](https://taquigrafica.ucoz.net/publ/edicion_numero_01/2-1-0-14)<br>[Facebook Page](https://www.facebook.com/stenocap) |
 | 🟢 **Trillo Finnish** | Priscilla Trillo                                 | Finnish    | Phonetic     |                                                                                                 | [49k entries](https://github.com/Plover-Trillo/pikakirjoitus/blob/master/Suomeksi.rtf)         | [Textbook](https://github.com/Plover-Trillo/pikakirjoitus/blob/master/PIKAKIRJOITUS%20SUOMEKSI.pdf) (in Finnish)                                                                                              |
-| 🟢 **Aerick Vietnamese**        | [Aerick](https://github.com/aerickt)             | Vietnamese    | Orthographic     | Built-in                                                                                        | [7k entries](https://github.com/aerickt/steno-dictionaries/blob/main/viet.json)      | [Learning Resources](https://github.com/aerickt/steno-dictionaries/wiki/Vietnamese-Steno)
+| 🟢 **Aerick's**        | [Aerick](https://github.com/aerickt)             | Vietnamese    | Orthographic     | Built-in                                                                                        | [7k entries](https://github.com/aerickt/steno-dictionaries/blob/main/viet.json)      | [Learning Resources](https://github.com/aerickt/steno-dictionaries/wiki/Vietnamese-Steno)
 | 🟢 **plover-vi**      | user202729                                       | Vietnamese | Orthographic | [`plover-vi`](https://github.com/user202729/plover_vi)                                          |
 | 🟡 **Hindi Devanagari**      | [winston](https://github.com/winstond/hind_plover_dictionary) | Hindi | Phonetic | N/A| [1,404 entries](https://github.com/winstond/hind_plover_dictionary)|[Home Page](https://github.com/winstond/hind_plover_dictionary)|
 
@@ -279,17 +279,7 @@ A work-in-progress Thai steno system.
 
 |                   | Author       | Language | Type     | Plugin                                                             | Dictionary | Notes |
 | ----------------- | ------------ | -------- | -------- | ------------------------------------------------------------------ | ---------- | ----- |
-| 🟡 **Thai Steno** | Parnikkapore | Thai     | Phonetic | [`plover-thsteno`](https://github.com/parnikkapore/plover_thsteno) |
-
-### Aerick's Vietnamese System
-
-<img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/vi-aeri.png?raw=true" width="500">
-
-Orthographic Vietnamese system designed to input one syllable per stroke.
-
-|                                   | Author                               | Language   | Type         | Plugin                                                  | Dictionary | Notes |
-| --------------------------------- | ------------------------------------ | ---------- | ------------ | ------------------------------------------------------- | ---------- | ----- |
-| 🟢 **Aerick's Vietnamese System** | [Aerick](https://github.com/aerickt) | Vietnamese | Orthographic | [`plover-viet`](https://github.com/aerickt/plover_viet) |
+| 🟠 **Thai Steno** | Parnikkapore | Thai     | Phonetic | [`plover-thsteno`](https://github.com/parnikkapore/plover_thsteno) |
 
 ### Jade's Dutch System
 
