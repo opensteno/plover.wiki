@@ -39,6 +39,10 @@ These sites aim to teach you steno theory, from the layout to the terminology to
 
     _Learn Plover!_ is a free online textbook by Zack Brown, based on his steno tutoring sessions with Mirabai Knight. It offers a step-by-step introduction to Plover for beginners, with practice material at the end of every chapter. The accompanying exercises are available online in several places, notably [Steno Jig](https://joshuagrams.github.io/steno-jig/learn-plover.html) and [Typey Type](https://didoesdigital.com/typey-type/lessons).
 
+- [Lapwing for Beginners](https://github.com/aerickt/lapwing-for-beginners/wiki)
+
+    _Lapwing for Beginners_ is an online guide for Lapwing theory. It offers exercises to be completed with [Typey Type](https://didoesdigital.com/typey-type/lessons) and covers a wide range of content. However, do note that this theory is not default in the Plover app. Although based off of Plover theory, Lapwing offers more consistency and relies less heavily on memorization.
+
 ## Glossary
 
 For a glossary of terms used in stenography and plover, see the [[Glossary]] page.
