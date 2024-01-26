@@ -46,7 +46,7 @@ Repeat step 4, and remove Plover from the list. **Do not just uncheck Plover; yo
 
 Plover is provided as an AppImage. This is the only officially supported method to using Plover on Linux.
 
-Please note that Plover is not officially supported on systems running Wayland at this moment. Many distros use Wayland by default and you will need to switch back to use Plover. Follow a tutorial such as [this one](https://helpdesk.psionline.com/hc/en-gb/articles/13470827149332-How-to-perform-the-switch-from-the-Wayland-display-server-to-Xorg-X11-on-Linux-Ubuntu-22-04-LTS) for instructions. 
+Please note that **Plover is not officially supported on systems running Wayland at this moment**. Many distros use Wayland by default and you will need to switch back to use Plover. Follow a tutorial like [this one](https://helpdesk.psionline.com/hc/en-gb/articles/13470827149332-How-to-perform-the-switch-from-the-Wayland-display-server-to-Xorg-X11-on-Linux-Ubuntu-22-04-LTS) to determine if you're running Wayland and how to switch. 
 
 ## [Download the Plover AppImage here](https://github.com/openstenoproject/plover/releases/download/v4.0.0rc2/plover-4.0.0rc2-x86_64.AppImage)
 
