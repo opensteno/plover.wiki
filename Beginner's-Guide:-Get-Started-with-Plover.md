@@ -18,21 +18,35 @@ Plover works on **Windows, Mac, and Linux**.
 
 ## Connect a compatible keyboard or stenography machine
 
+Steno involves pressing down groups of keys (called "strokes" or "chords) all at once. Standard QWERTY keyboards usually only recognize a few keys pressed at once. While some steno strokes may contain as many as as 10 keys, it is still possible to learn the basics of steno with a regular keyboard. While a dedicated steno keyboard will make it significantly easier to reach 120+ WPM, we would not recommend buying one until you are sure you want to dedicate the time to learning steno.
+
 ### Use a standard QWERTY keyboard
 
-**You can use Plover with a standard computer keyboard, but there are some important limitations.** Stenography often requires you to press 5 or 6 keys at once, and sometimes as many as 16. Unfortunately, most keyboards only recognize up to 1-6 keys at once. When you need to press more than 6 keys at once, you have to use a technique called "arpeggiating". See ["How it Works" for more information on arpeggiating](http://qwertysteno.com/Basics/HowItWorks.php).
+If you are on a laptop or are using a generic keyboard, chances are it does not have N-key rollover (NKRO). This refers to keyboards that are capable of recognizing any number of keys pressed simultaneously. Most keyboards can only recognize up to 6 simultaneous key presses (and some combinations may only yield 2 simultaneous key presses). To work around the lack of NKRO, you have two options: arpeggiating, and rolling your strokes.
 
-> **Note**: To write quickly, you'll need a keyboard with N-key rollover (NKRO), a machine designed for use with Plover, or a professional stenography machine.
+#### Arpeggiate
+
+With the arpeggiate option enabled, you can write a stroke by pressing each key individually and then the spacebar once you've finished. Plover will not process a chord until after you have pressed the spacebar. This way, you do not have to press multiple keys all at once, thereby working around the lack of NKRO.
+
+To enable arpeggiate, open Plover's main window and press `Configure`. Under "Machine" enable `Arpeggiate` and click `Apply` and `OK` when you are done.
+
+![arpeggiate](https://github.com/openstenoproject/plover/assets/52895314/5467e672-7306-43d8-83fb-6f771a5802ef)
+
+Try the [Hello, world.](#write-hello-world) example later in this page to get a hang of arpeggiating.
+
+#### Rolling your strokes
+
+By default, Plover does not process steno strokes until every single key has been released. You can use this feature to your advantage if you do not have an NKRO keyboard. Instead of pressing the keys in a stroke simultaneously, press only a few. Slowly add one more key in the stroke while releasing another. As long as you keep at least one key pressed down, Plover will not receive your steno stroke, and you can still add in more keys to the stroke.
+
+![](https://cdn.discordapp.com/attachments/136953809409802240/1173317394022801488/keyboard-roll.gif)
 
 ### Use an N-key rollover (NKRO) QWERTY keyboard
 
-An N-key rollover (NKRO) keyboard is specially designed to allow pressing many keys at once. Some gaming or mechanical keyboards have NKRO. 
+An N-key rollover (NKRO) keyboard is specially designed to allow pressing many keys at once. Many gaming/mechanical keyboards have NKRO. With an NKRO keyboard and Plover, you can press down every single key in a stroke all at once (as you're supposed to with steno)
 
 #### Which NKRO keyboard should I get?
 
-> **Warning**: Be wary of false advertising; some keyboards are advertised as NKRO or anti-ghosting, but are limited to certain combinations. Check reviews to get confirmation before making a purchase. Some keyboards might only support full-NKRO over a PS/2 connector (the [old-style plug](https://en.wikipedia.org/wiki/PS/2_port#/media/File:Ps-2-ports.jpg).) 
-
-Full NKRO over USB is possible. Many keyboards do it well, and will work with Plover. 
+Full NKRO over USB is possible, and many keyboards do it well. Generally, searching for "NKRO" or "anti-ghosting" keyboards will result in compatible keyboards. Make sure to check reviews before purchasing a keyboard as some have been known to falsely advertise NKRO (although, this is a rare occurrence).
 
 * See the [[Supported Hardware]] page for a [list of supported keyboards](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#known-supported-keyboards).
 * See also: [Which type of key switch should I choose?](https://github.com/openstenoproject/plover/wiki/Supported-Hardware#which-type-of-key-switch-should-i-choose)
@@ -50,9 +64,11 @@ You can also use [a keyboard with an ortholinear layout](https://github.com/open
 
 Various steno enthusiasts are making and selling machines designed for use with Plover:
 
-* [EcoSteno*](https://nolltronics.com/product/ecosteno/)
-* [Georgi*](https://www.gboards.ca/product/georgi) (Warning: significant delays, the community temporarily recommends other keyboards)
+* [Ecosteno*](https://nolltronics.com/product/ecosteno/)
+* [Multisteno*](https://nolltronics.com/product/multisteno/)
+* [Polyglot*](https://stenokeyboards.com/products/polyglot-keyboard)
 * [Splitography*](https://softhruf.love/products/soft-hruf-erl)
+* [Starboard*](https://www.stenography.store/)
 * [TinyMod*](https://stenomod.blogspot.com/2018/11/tinymod2.html)
 * [The Uni*](https://stenokeyboards.com/)
 
@@ -68,7 +84,7 @@ See the [[Supported Hardware]] page for a list of supported professional stenogr
 
 ## Confirm it's working
 
-Initially, Plover is set up to use your computer's qwerty keyboard by default. If you have a professional stenography machine, EcoSteno, Georgi, Splitography, TinyMod, Uni, etc. you'll need to configure Plover to look for your machine (usually GeminiPR or TX Bolt). See each respective vendor's guides on how to set up your keyboard with Plover.
+Initially, Plover is set up to use your computer's qwerty keyboard by default. If you have a professional stenography machine, or a hobbyist steno keyboard, you'll need to configure Plover to look for your machine (usually GeminiPR or TX Bolt). See each respective vendor's guides on how to set up your keyboard with Plover. See also [this video tutorial](https://www.youtube.com/watch?v=2tp_hSVCKN8) for how to set up a hobbyist steno keyboard that uses Gemini PR.
 
 ### Keyboard
 
@@ -77,22 +93,25 @@ By default, Plover will use your keyboard as its input device.
 1. Run Plover.
 1. Click the Output: **Enable** radio button. 
  
-You may like to go into Plover's `Configure > Display` settings and turn on either the stroke display or the suggestions window.
+### Write "Hello World"
 
-#### Write "Hello World"
+To confirm Plover is working correctly, you may try to write "Hello, world." into a text editor with Plover. Open Plover's main window and, and select Plover's output to be enabled. Open a text editor and write the steno key strokes in the table below, one row at a time.
 
-To confirm Plover is working correctly, you may try to write "Hello, world." into a text editor with Plover, using a QWERTY keyboard:
+> NOTE: Notepad in Windows 11 is quite buggy with fast input and does not work well with Plover. Instead of Notepad, try a different program such as Microsoft Word or Google Docs in a browser.
 
-1. Run Plover. 
-1. Click the **Enable** radio button.
-1. Open a text editor.
-1. Simultaneously press `R`, `N`, and `O` (left index finger on `R`, right thumb on `N`, and right ring finger on `O`), and then lift your fingers off the keys. <br>The word `Hell` appears.
-1. Simultaneously press `R`, `F`, and `V` (left index finger between 'R' and 'F', and left thumb on 'V'), and then lift your fingers off the keys. <br>The `o` appears. 
-1. Simultaneously press `J`, `K`, `L`, and `;` (right index finger on `J`, right middle finger on `K`, right ring finger on `L`, and right little (pinky) finger on `;`), and then lift your fingers off the keys. <br>The comma appears.
-1. Simultaneously press `D`, `V`, `J`, `O`, and `[` (left middle finger on `D`, left thumb on `V`, right index finger on `J`, right ring finger on `O`, and right little (pinky) finger on `[`), and then lift your fingers off the keys. <br>`world` appears.
-1. Simultaneously press `U`, `I`, `O`, and `P` (right index finger on `U`, right middle finger on `I`, right ring finger on `O`, right little (pinky) finger on `P`), and then lift your fingers off the keys. <br>A period appears.
+If you are using a QWERTY keyboard, follow the QWERTY keys on the right column. Otherwise, follow the middle column. Unless you are arpeggiating or rolling your strokes, make sure to press every single key all at once. Remember to release every key after each row.
+ 
+| Output | Steno Key Stroke | QWERTY Keys |
+| ---- | ---- | ---- |
+| hell | `HEL` | `r` (left index index) <br> `n` (right thumb) <br> `o` (right ring finger ) |
+| o | `HRO` | `rf` (left index finger pressing in between) <br> `v` (left thumb) |
+| , | `-RBGS` | `j` (right index finger) <br> `k` (right middle finger) <br> `l` (right ring finger) <br> `;` (right pinkie finger) |
+| world | `WORLD` | `d` (left middle finger) <br> `v` (left thumb) <br> `j` (right index finger) <br> `o` (right ring finger) <br> `[` (right pinkie finger) |
+| . | `-FPLT` | `u` (right index finger) <br> `i` (right middle finger) <br> `o` (right ring finger) <br> `p` (right pinkie finger) |
 
-If you see different output, you might check that you're using the right protocol for your [stenography machine](https://github.com/openstenoproject/plover/wiki/Beginner's-Guide:-Get-Started-with-Plover#stenography-machine).
+If you see different output, open the paper tape (in Plover's main window under `Tools → Paper Tape`) and try the steno strokes again. Verify that the right keys are being registered. If the steno keys shown in the paper tape are not the same as those in the middle column above, first make sure you are pressing the right physical keys. If you are still not getting the right output, have a look at the following:
+* If you are using a steno machine and are not getting the right keys/output, ensure you are using the right protocol for your [stenography machine](https://github.com/openstenoproject/plover/wiki/Beginner's-Guide:-Get-Started-with-Plover#stenography-machine)
+* If you are using a QWERTY keyboard and are not getting the right keys/output, your keyboard may not have NKRO
 
 #### Practice sentences
 
@@ -102,7 +121,7 @@ You can practice sentences that (mostly) only need two keys at once, on the [Ste
 
 Your fingers should be curled slightly, so you press the keys using the tips of your fingers. 
 
-<img src="http://stenoknight.com/plover/stenqwerty.png" width="450">
+![Steno keys on QWERTY keyboard](https://media.discordapp.net/attachments/136953735426473984/856464615469875200/Keyboard_Mapping.png)
 
 On a QWERTY keyboard, you move your hands half an inch up so that your left thumb is resting on the cracks between the `C` and `V` keys and your right thumb is resting between the `N` and `M` keys. The rest should fall into place. 
 
