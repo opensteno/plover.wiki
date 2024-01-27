@@ -36,18 +36,17 @@ Various steno enthusiasts are making and selling machines designed for use with 
 
 Machines that are or will be available for purchase. As of right now, there are no hobbyist lever machines. Instead, most options opt for keyboard switches, such as Cherry-style (Gateron Clear@35g), Kailh Choc (gChoc at 20g), or Matias (Red at 40g).
 
-<!-- The following table is listed alphabetically by product name -->
-<!-- Just noting, it appears to have been listed by ascending price for a while, which seems okay? -->
+<!-- Let's try to keep it alphabetical -->
 
-| Product Name                       | Manufacturer       | About                   | Price |
-| ---------------------------------- | ------------------ | ----------------------- | ----- |
-| [Ecosteno](https://nolltronics.com/product/ecosteno/) | [Nolltronics](https://nolltronics.com/) | <img alt="Nolltronics Ecosteno" src="https://nolltronics.com/wp-content/uploads/2021/04/Ecosteno-Main-e1664569753995-1024x666.png" width="300px" align="right" /> A machine whose mission is to be the best value option on the market. It has low-profile Kailh Choc switches with 20g actuation force. It features USB-C connectivity and an aluminum backplate with a solid tripod mount.<br><br>**Stock status** (as of May 2023): In stock | $95 |
-| [The Uni](https://www.stenokeyboards.com/products/the-uni-v4) | [StenoKeyboards](https://www.stenokeyboards.com) | <img alt="The Uni" src="https://docs.stenokeyboards.com/images/pics/uniAngle.jpg" width="300px" align="right" /> A split, unibody steno keyboard that comes pre-assembled with Gateron Clears (35g). Embedded steno compatible.<br><br>**Stock status** (as of May 2023): In stock | $100 |
-| [Polyglot](https://stenokeyboards.com/products/polyglot-keyboard) | [StenoKeyboards](https://www.stenokeyboards.com) | <img alt="StenoKeyboards Polyglot" src="https://user-images.githubusercontent.com/7952620/208587451-87f9b998-b5a9-429f-bb8c-a90e1eda099b.jpg" width="300px" align="right" />A steno keyboard made for both Steno and Qwerty. More switches enable normal typing in qwerty mode. You can also do things like shift+click in steno mode.<br><br>**Stock status** (as of May 2023): Out of stock | $125 |
-| [SOFT/HRUF Splitography](https://softhruf.love) | Scott Urueta | <img alt="SOFT/HRUF Splitography" src="https://i.imgur.com/pvmzoQy.png" width="300px" align="right" /> Open source hardware. Its keycaps are injection molded and fit on Matias keyboard switches. The name is the steno representation for, and is pronounced as, "soft love". The SOFT/HRUF uses Matias Red switches (~40g actuation). With third-party springs and removing the switch's internal leaflet, it is possible to reduce the force required to actuate.<br><br>**Stock status** (as of May 2023): Out of stock. [(source)](https://softhruf.love/products/soft-hruf-erl) | $138 |
-| [TinyMod](https://stenomod.blogspot.com) | Charley Shattuck | <img alt="TinyMod" src="https://2.bp.blogspot.com/-EtmothiLtUo/XL4RrK7jw5I/AAAAAAAACTU/8TibacoLPuYBu6-nmPhaEQnVZsweVEp5gCLcBGAs/s400/20190422_120223.png" width="300px" align="right" /> Open source hardware. A smaller, nonsplit version of the Stenomod that omits the number bar in order to reduce costs and size. The center vowel key is used as a number bar replacement. See [Mirabai's review](http://plover.stenoknight.com/2019/12/tinymod-review.html).<br><br>**Stock status** (as of May 2023): In stock | $140 (stock)<br>$180 (silent) |
-| [Multisteno](https://nolltronics.com/product/multisteno/) | [Nolltronics](https://nolltronics.com/) | <img alt="Nolltronics Multisteno" src="https://nolltronics.com/wp-content/uploads/2022/05/DSC03181-Multi-Main-1200x1200.jpg" width="300px" align="right" /> The premium version of the Ecosteno, the Multisteno features 42 Kailh Choc (Pro Pink) switches with 20g actuation force, USB-C connectivity, an aluminum backplate, and a solid tripod mount. <br><br>**Stock status** (as of May 2023): In stock | $170 |
-| [Starboard](https://www.stenography.store/) | [Stenography Store](https://www.stenography.store/) | <img alt="Starboard" src="https://cdn.discordapp.com/attachments/136953735426473984/1105663285493243984/starboard-top.png" width="300px" align="right" /> An ergonomic steno keyboard with choc pink keyswitches and can be screwed onto a tripod.<br><br>**Stock status** (as of May 2023): In stock | $90 (+ $10 shipping) |
+| Product Name | Manufacturer | About | Price |
+| - | - | ---- | - |
+| [Ecosteno](https://nolltronics.com/product/ecosteno/) | [Nolltronics](https://nolltronics.com/) | <img alt="Nolltronics Ecosteno" src="https://nolltronics.com/wp-content/uploads/2021/04/Ecosteno-Main-e1664569753995-1024x666.png" width="300px" align="right" /> A machine whose mission is to be the best value option on the market. It has low-profile Kailh Choc switches with 20g actuation force. It features USB-C connectivity and an aluminum backplate with a solid tripod mount.<br><br>**Stock status** (as of January 2024): In stock | $95 |
+| [Multisteno](https://nolltronics.com/product/multisteno/) | [Nolltronics](https://nolltronics.com/) | <img alt="Nolltronics Multisteno" src="https://nolltronics.com/wp-content/uploads/2022/05/DSC03181-Multi-Main-1200x1200.jpg" width="300px" align="right" /> The premium version of the Ecosteno, the Multisteno features 42 Kailh Choc (Pro Pink) switches with 20g actuation force, USB-C connectivity, an aluminum backplate, and a solid tripod mount. <br><br>**Stock status** (as of January 2024): In stock | $170 |
+| [Polyglot](https://stenokeyboards.com/products/polyglot-keyboard) | [StenoKeyboards](https://www.stenokeyboards.com) | <img alt="StenoKeyboards Polyglot" src="https://user-images.githubusercontent.com/7952620/208587451-87f9b998-b5a9-429f-bb8c-a90e1eda099b.jpg" width="300px" align="right" />A steno keyboard made for both Steno and Qwerty. More switches enable normal typing in qwerty mode. You can also do things like shift+click in steno mode.<br><br>**Stock status** (as of January 2024): In stock| $125 |
+| [SOFT/HRUF Splitography](https://softhruf.love) | Scott Urueta | <img alt="SOFT/HRUF Splitography" src="https://i.imgur.com/pvmzoQy.png" width="300px" align="right" /> Open source hardware. Its keycaps are injection molded and fit on Matias keyboard switches. The name is the steno representation for, and is pronounced as, "soft love". The SOFT/HRUF uses Matias Red switches (~40g actuation). With third-party springs and removing the switch's internal leaflet, it is possible to reduce the force required to actuate.<br><br>**Stock status** (as of January 2024): Out of stock. [(source)](https://softhruf.love/products/soft-hruf-erl) | $138 |
+| [Starboard](https://www.stenography.store/) | [Stenography Store](https://www.stenography.store/) | <img alt="Starboard" src="https://cdn.discordapp.com/attachments/136953735426473984/1105663285493243984/starboard-top.png" width="300px" align="right" /> An ergonomic steno keyboard with choc pink keyswitches and can be screwed onto a tripod.<br><br>**Stock status** (as of January 2024): In stock | $90 (+ $10 shipping) |
+| [TinyMod](https://stenomod.blogspot.com) | Charley Shattuck | <img alt="TinyMod" src="https://2.bp.blogspot.com/-EtmothiLtUo/XL4RrK7jw5I/AAAAAAAACTU/8TibacoLPuYBu6-nmPhaEQnVZsweVEp5gCLcBGAs/s400/20190422_120223.png" width="300px" align="right" /> Open source hardware. A smaller, nonsplit version of the Stenomod that omits the number bar in order to reduce costs and size. The center vowel key is used as a number bar replacement. See [Mirabai's review](http://plover.stenoknight.com/2019/12/tinymod-review.html).<br><br>**Stock status** (as of January 2024): In stock | $140 (stock)<br>$180 (silent) |
+| [The Uni](https://www.stenokeyboards.com/products/the-uni-v4) | [StenoKeyboards](https://www.stenokeyboards.com) | <img alt="The Uni" src="https://docs.stenokeyboards.com/images/pics/uniAngle.jpg" width="300px" align="right" /> A split, unibody steno keyboard that comes pre-assembled with Gateron Clears (35g). Embedded steno compatible.<br><br>**Stock status** (as of January 2024): In stock | $100 |
 
 ## DIY Machines
 
@@ -115,10 +114,10 @@ after actually trying it:
 | Stentura 200 SRT                   | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
 | Stentura 500                       | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
 | Stentura 8000 and 8000LX           | Stenograph         | Stentura (serial)   | (same instructions as the 400 SRT)  |
-| Stentura Protégé                   | Stenograph         | Stentura (serial) OR Stenograph USB   | Works with the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin for USB. For Stentura serial: connect Serial-to-USB cable to serial port of Protégé. [Setup Instructions for Serial](https://github.com/openstenoproject/plover/wiki/Stentura-Protege-Setup-and-Usage-Instructions)|
+| Stentura Protégé                   | Stenograph         | Stentura (serial) OR Stenograph USB   | Works with the `plover-stenograph` plugin for USB. For Stentura serial: connect Serial-to-USB cable to serial port of Protégé. [Setup Instructions for Serial](https://github.com/openstenoproject/plover/wiki/Stentura-Protege-Setup-and-Usage-Instructions)|
 | Tréal                              | Word technologies  | Treal (USB)         |                         |
-| Wave                               | Stenograph         | Stentura (serial) OR Stenograph USB | Requires Stenograph drivers to do serial on Windows. All platforms can use the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin. Make sure "serial protocol" on the Wave is set to "Stentura". |
-| Luminex II                         | Stenograph         | Stenograph USB OR Stenograph Wi-Fi | All platforms can use the [plover-stenograph-usb](https://pypi.org/project/plover-stenograph-usb/0.0.3/) plugin for USB, or the [plover-stenograph](https://pypi.org/project/plover-stenograph/2.0.3/) plugin for Wi-Fi. Make sure the machine is connected to the same local network to use Wi-Fi. |
+| Wave                               | Stenograph         | Stentura (serial) OR Stenograph USB | Requires Stenograph drivers to do serial on Windows. All platforms can use the `plover-stenograph` plugin. Make sure "serial protocol" on the Wave is set to "Stentura". |
+| Luminex II                         | Stenograph         | Stenograph USB OR Stenograph Wi-Fi | All platforms can use the `plover-stenograph` plugin for USB or Wi-Fi. Make sure the machine is connected to the same local network to use Wi-Fi. |
 
 # Keyboards
 
@@ -131,43 +130,19 @@ For more information, see the [Wikipedia entry about NKRO](https://en.wikipedia.
 
 ## How do I know if my keyboard has NKRO
 
-In general, most keyboards will not be NKRO. "Gamer" and mechanical keyboards are most likely to have NKRO, while budget as well as laptop keyboards are unlikely to have NKRO.
+In general, most keyboards will not be NKRO. "Gaming" and mechanical keyboards are most likely to have NKRO, while budget as well as laptop keyboards are unlikely to have NKRO.
 
-### Test #1: Double Shift
-
-**Note: this test results in a false positive on some Macbooks**
-
-To test your keyboard for NKRO capability:
-
-1. Open up a text editor.
-2. Hold down both shift keys.
-3. Type each letter on your keyboard (from A-Z).
-
-> **Note**: You must hold down both shift keys while you type each letter on your keyboard.
-
-If all keys are typed into the text editor, your keyboard probably has NKRO.
-
-### Test #2: Keyboard Ghosting Test
-
-The [in-browser steno demo](https://www.openstenoproject.org/demo/) provides a browser-based application that lets you test your keyboard's capabilities for registering multiple key presses with simulated steno output.
-
-To test your keyboard:
-
-1. Open your web browser and go to the [in-browser steno demo](https://www.openstenoproject.org/demo/).
-1. Click in the **Output box** to start
-    * Each key you press will light up in the picture of a keyboard. 
-1. Press the middle row keys `asdfjkl;` **all at once**.
-    * With a normal keyboard only 6 of the 8 keys will light up (likely fewer).
-    * If your keyboard has N-key rollover, all 8 keys will light up. 
-1. Press other multiple-key combinations, such as `yuhj`, and see if they all light up. Ideally, your keyboard should register the entire first two rows of your keyboard at once, plus `c`, `v`, `b`, and ` n`.
+The easiest way to test for NKRO is to visit [https://keyboardchecker.com/](https://keyboardchecker.com/) and press several keys all at once to see if they register. If your keyboard has NKRO, you will be able to press multiple keys with your palm and they will all light up as green on the website. If your keyboard does not have NKRO, several keys will not light up on the website.
 
 ## What if my keyboard is not capable of NKRO?
 
-If you don't have a keyboard that's capable of NKRO, but still want to give Plover a try, you can arpeggiate/roll the keyboard chords. More info can be found at the bottom of [this post](http://plover.stenoknight.com/2011/02/plover-211-released.html).
+If you don't have a keyboard that's capable of NKRO, but still want to give Plover a try, you can arpeggiate/roll the keyboard chords. Have a look at the [Beginner's Guide](https://github.com/openstenoproject/plover/wiki/Beginner's-Guide%3A-Get-Started-with-Plover#use-a-standard-qwerty-keyboard) for more information.
 
 ## Known supported keyboards
 
-> **Warning**: Be wary of false advertising; some keyboards are advertised as NKRO or anti-ghosting, but are limited to certain combinations. Check reviews to get confirmation before making a purchase. Some keyboards might only support full-NKRO over a PS/2 connector (the [old-style plug](https://en.wikipedia.org/wiki/PS/2_port#/media/File:Ps-2-ports.jpg).) Full NKRO over USB is possible. Many keyboards do it well, and will work with Plover.
+You can search for NKRO keyboards compatible with Plover by including "NKRO" or "anti-ghosting" in your search query. Make sure to check reviews before purchasing as some have been known to falsely advertise NKRO (although, this is a rare occurrence).
+
+<!-- Is this table even useful? I'm not sure if it is possible to find some of the cheap keyboards anymore (they always go out of production or change brand names etc). -->
 
 The following machines have been confirmed by users to work with Plover after actually trying it:
 
@@ -209,7 +184,7 @@ The following machines have been confirmed by users to work with Plover after ac
 
 ### Which type of key switch should I choose?
 
-Because you hit many keys with steno at once, there are two properties that are useful to have in a mechanical keyboard switch for steno: a **light actuation force** on a **linear** switch.
+Due to how multiple keys must be pressed simultaneously, there are two properties that are useful to have in a mechanical keyboard switch for steno: a **light actuation force** on a **linear** switch.
 
 The light actuation makes it easier on your hands. For a chord like `TKPWHRAOEUGD` (gliding), you are hitting 8 keys with your left hand. That means that whatever switch force you need to depress one key, you have to push 8-times as much. For a 80cN (~80 grams, ~2.9 oz) switch, that's 640cN (~640g, ~22.6 oz). **For this reason, your wrists will have a much easier time working with your machine if its actuation force is as light as possible.**
 
