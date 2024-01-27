@@ -1,6 +1,16 @@
+# Plugins Manager
+
+In Plover's main window under the `Tools` dropdown menu, select "Plugins Manager". Scroll down to find the plugin you want to install, select it, and click the "Install/Update" button.
+
+![plugins](https://github.com/openstenoproject/plover/assets/52895314/57ee6411-c5ca-47a5-b645-ecbcc6da261b)
+
+**Make sure to restart Plover afterwards by pressing the "Restart" button.** You can also restart Plover in the main window by opening the `File` dropdown menu, and clicking `Quit Plover`, or right clicking the Plover icon in your system tray and selecting `Quit Plover`.
+
+**Note that just closing the main window of Plover will not quit the application.**
+
 # Manually Installing Plugins
 
-Sometimes, it may be necessary to install plugins manually. The plugin manager may not be working and must be reinstalled using this method, or maybe the search isn't working.
+Some plugins are not yet in the registry and do in the show up in the plugins manager list. It is still possible to manually install plugins.
 
 ## Compatible Versions
 
