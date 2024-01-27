@@ -26,11 +26,13 @@ If you are on a laptop or are using a generic keyboard, chances are it does not 
 
 #### Arpeggiate
 
-With the arpeggiate option enabled, you can write a stroke by pressing each key individually and then the spacebar once you've finished. Plover will not process a chord until after you have pressed the spacebar. This way, you do not have to press multiple keys all at once, thereby working around the lack of NKRO.
+With the arpeggiate option enabled, you can write a stroke by pressing smaller groups of keys (or even individually) and then the spacebar once you've finished. Plover will not process a chord until after you have pressed the spacebar. This way, you do not necessarily have to press multiple keys at once, thereby working around the lack of NKRO.
+
+![Arpeggiate gif](https://media.discordapp.net/attachments/1034561065654161478/1200852241993715863/keyboard-arpeggiate.gif)
 
 To enable arpeggiate, open Plover's main window and press `Configure`. Under "Machine" enable `Arpeggiate` and click `Apply` and `OK` when you are done.
 
-![arpeggiate](https://github.com/openstenoproject/plover/assets/52895314/5467e672-7306-43d8-83fb-6f771a5802ef)
+![arpeggiate option](https://github.com/openstenoproject/plover/assets/52895314/5467e672-7306-43d8-83fb-6f771a5802ef)
 
 Try the [Hello, world.](#write-hello-world) example later in this page to get a hang of arpeggiating.
 
@@ -155,7 +157,7 @@ It's time to start learning stenography theory for free, practicing writing usin
 
 There are many steno theories that encompass the rules you use to convert words to steno strokes.
 
-All English language steno theories are derived from the original Stenotype theory devised by Ward Ireland. They all share the same keyboard design and basic method of representing the sounds. Theories mostly differ by how much rote memorization is required. Typically, memorization heavy theories are faster.
+Almost all English language steno theories are derived from the original Stenotype theory devised by Ward Ireland. They all share the same keyboard design and basic method of representing the sounds. Theories mostly differ by how much rote memorization is required. Typically, memorization heavy theories are faster.
 
 The default theory that comes with the Plover app (called Plover theory) is Mirabai Knight's own personal theory that she uses for stenocaptioning—it is very fast, as a result. However, there are a lot of odd inconsistencies that may not make it a great choice for beginners. Using it requires a lot of personal changes and additions very early on in the learning process.
 
