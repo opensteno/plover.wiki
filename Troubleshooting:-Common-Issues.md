@@ -71,7 +71,7 @@ Solution: in the serial settings, uncheck "Xon/Xoff" under "Flow control". This 
 
 ## Plugins Manager
 
-If you're running Plover 4.x and are missing the plugins manager or it's not working as expected, you can try [manually installing plugins](https://github.com/openstenoproject/plover/wiki/Manually-Installing-Plugins)
+If you're running Plover 4.x and are missing the plugins manager or it's not working as expected, you can try [manually installing plugins](https://github.com/openstenoproject/plover/wiki/Installing-Plugins#manually-installing-plugins)
 
 ## Dictionary issues
 
