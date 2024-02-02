@@ -16,7 +16,7 @@ Plover can be installed or ran as a portable ZIP. It may be useful to use the po
 
 Run the installer and follow the onscreen instructions. You may need to [grant permissions for the app to bypass Windows Defender SmartScreen.](https://www.windowscentral.com/how-disable-smartscreen-trusted-app-windows-10)
 
-### [Download the Windows portable ZIP here](https://github.com/openstenoproject/plover/releases/download/v4.0.0rc2/plover-4.0.0rc2-win64.setup.exe)
+### [Download the Windows portable ZIP here](https://github.com/openstenoproject/plover/releases/download/v4.0.0rc2/plover-4.0.0rc2-win64.zip)
 
 Extract the entire folder to the location that you'd like to run Plover from. Inside the folder, run `plover.exe` to start Plover.
 
