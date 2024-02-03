@@ -20,6 +20,13 @@ Plover works on **Windows, Mac, and Linux**.
 
 Steno involves pressing down groups of keys (called "strokes" or "chords) all at once. Standard QWERTY keyboards usually only recognize a few keys pressed at once. While some steno strokes may contain as many as as 10 keys, it is still possible to learn the basics of steno with a regular keyboard. While a dedicated steno keyboard will make it significantly easier to reach 120+ WPM, we would not recommend buying one until you are sure you want to dedicate the time to learning steno.
 
+Feel free to read this entire section, but if you are already familiar with the hardware you have, you can skip to the relevant section:
+* [Use a standard QWERTY keyboard](#use-a-standard-qwerty-keyboard)
+* [Use an N-key rollover (NKRO) QWERTY keyboard](#use-an-n-key-rollover-nkro-qwerty-keyboard)
+* [Adapt a keyboard for steno use](#adapt-a-keyboard-for-steno-use)
+* [Use a machine designed for use with Plover](#use-a-machine-designed-for-use-with-plover)
+* [Use a professional stenography machine](#use-a-professional-stenography-machine)
+
 ### Use a standard QWERTY keyboard
 
 If you are on a laptop or are using a generic keyboard, chances are it does not have N-key rollover (NKRO). This refers to keyboards that are capable of recognizing any number of keys pressed simultaneously. Most keyboards can only recognize up to 6 simultaneous key presses (and some combinations may only yield 2 simultaneous key presses). To work around the lack of NKRO, you have two options: arpeggiating, and rolling your strokes.
@@ -34,17 +41,19 @@ To enable arpeggiate, open Plover's main window and press `Configure`. Under "Ma
 
 ![arpeggiate option](https://github.com/openstenoproject/plover/assets/52895314/5467e672-7306-43d8-83fb-6f771a5802ef)
 
-Try the [Hello, world.](#write-hello-world) example later in this page to get a hang of arpeggiating.
-
 #### Rolling your strokes
 
 By default, Plover does not process steno strokes until every single key has been released. You can use this feature to your advantage if you do not have an NKRO keyboard. Instead of pressing the keys in a stroke simultaneously, press only a few. Slowly add one more key in the stroke while releasing another. As long as you keep at least one key pressed down, Plover will not receive your steno stroke, and you can still add in more keys to the stroke.
 
 ![](https://cdn.discordapp.com/attachments/136953809409802240/1173317394022801488/keyboard-roll.gif)
 
+Regardless of if you roll or arpeggiate your strokes, make sure you [confirm it's working](#confirm-its-working).
+
 ### Use an N-key rollover (NKRO) QWERTY keyboard
 
-An N-key rollover (NKRO) keyboard is specially designed to allow pressing many keys at once. Many gaming/mechanical keyboards have NKRO. With an NKRO keyboard and Plover, you can press down every single key in a stroke all at once (as you're supposed to with steno)
+An N-key rollover (NKRO) keyboard is specially designed to allow pressing many keys at once. Many gaming/mechanical keyboards have NKRO. With an NKRO keyboard and Plover, you can press down every single key in a stroke all at once without needing to use one of the workarounds mentioned above. By default, Plover is set to use your keyboard as a steno machine after you install the app.
+
+Be sure to try the example later in this page to [confirm it's working](#confirm-its-working).
 
 #### Which NKRO keyboard should I get?
 
