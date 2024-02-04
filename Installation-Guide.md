@@ -107,7 +107,7 @@ Initially, Plover is set up to use your computer keyboard as a steno machine. If
 
 You can browse various other releases of Plover by scrolling through the [releases page](https://github.com/openstenoproject/plover/releases). To download a release, click on "Assets" and download the applicable file for your operating system.
 
-![](https://github.com/aerickt/lapwing-for-beginners/wiki/img/2-download.gif)
+![Downloading releases](https://github.com/openstenoproject/plover/assets/52895314/7e886397-e35d-41f9-b23b-2e7d22a658e9)
 
 ## Homebrew Cask
 
