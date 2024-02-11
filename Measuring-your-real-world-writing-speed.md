@@ -9,7 +9,7 @@ This page is a repository of common ways to measure your writing speed. If you h
 
 TODO https://robertmassaioli.medium.com/a-realwpm-for-stenography-be94beffab20
 
-## Kaoffie Test
+## ao10
 
 TODO https://discord.com/channels/136953735426473984/1206012724031787019/1206037333011341374
 
