@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Stentura_Protege_Setup_and_Usage_Instructions>
+
+<!--
+
 Congratulations on getting a Stentura Protege. This page will show you how to connect it to your computer and setup Plover. 
 
 [Photo of my Protege. Note: Mine did not come with the removable name plate.](https://imgur.com/vKbiTOJ)
@@ -60,3 +66,5 @@ My Stentura Protege did not come with a battery. As long as it has power it runs
 The speaker, a Piezo Electric Buzzer makes sound by vibrating a ceramic plate. This can be carefully broken. I used a screw. [Photo.](https://imgur.com/a/BRrsZ) Place it into the hole and gently twist. [Photo.](https://imgur.com/a/mQI5H) You can plug in the machine again to test if you have successfully disabled the speaker. If you no longer hear the chirp then you have been successful.  
 
 Alt option: I did not do this, but it should be possible to desolder the Piezo Electric Buzzer from the board. Since I have not done this I can not confirm that this would be without side effects.
+
+-->
