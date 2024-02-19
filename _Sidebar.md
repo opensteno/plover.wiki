@@ -1,5 +1,3 @@
-<https://plover.wiki>
-<!--
 ### [Plover](https://github.com/openstenoproject/plover/wiki)
 
 - [Homepage (external)](https://www.openstenoproject.org/plover/)
@@ -25,4 +23,3 @@
 ### [In-Browser Demo](https://www.openstenoproject.org/demo/)
 
 #### [Other Pages](https://github.com/openstenoproject/plover/wiki/Other-Pages)
--->
