@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Stenotype_Mnemonics_for_Beginners_(English)>
+
+<!--
+
 ## Learning Steno
 Sometimes the first steps of learning stenotype is an especially steep learning curve -- much like learning the alphabet and basic sounds of a new language. This page presents some mnemonic devices to help ease this initial learning process.
 These mnemonics are for use along with a steno tutorial, such as Qwertysteno, LearnPlover, Steno101, etc. These and more are available here: http://stenoknight.com/wiki/Practice
@@ -69,3 +75,5 @@ eye - AOEU <br>
 * The best mnemonics are always the ones you make up yourself. So feel encouraged to make your own mnemonic sketches, or modify the xcf file with your favorite sound/image associations.
 * Info about mnemonic methods: [ArtOfMemory](http://artofmemory.com/) , [JoshFoerTEDTalk](https://www.ted.com/talks/joshua_foer_feats_of_memory_anyone_can_do?language=en), [WorldMemoryChampionships](https://en.wikipedia.org/wiki/World_Memory_Championships) , 
 * For I guess some of the source images included in the mnemonic montages are under education etc, "[fair use](https://en.wikipedia.org/wiki/Fair_use)". But other than that, feel free to use and abuse. Public domain for any of my contributions!  :)
+
+-->
