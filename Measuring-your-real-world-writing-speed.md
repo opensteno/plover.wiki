@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Measuring_Your_Real_World_Writing_Speed>
+
+<!--
+
 Many discussions in the Plover community centre around writing speed:
 * New starters often focus on how fast they can write, often posting their current top speed (in any test).
 * New starters often want to work out when they will reach their "real world" speed (on a character-based keyboard) while using Steno.
@@ -16,3 +22,5 @@ TODO https://discord.com/channels/136953735426473984/1206012724031787019/1206037
 ## Reuse Character based typing tests
 
 TODO Explain how this is the least preferred of all the options for "real world" but probably where people will start anyway.
+
+-->
