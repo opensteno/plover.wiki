@@ -1,3 +1,8 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Glossary>
+
+<!--
 This glossary will help you with terms that you may come across in the steno community.
 
 **Table of Contents**
@@ -163,3 +168,4 @@ The opposite of a [brief](#brief) is writing out the word according to your theo
 ### Writing
 
 Professional stenographers do not like being referred to as "typists" because it normalizes the complex system that stenography is. On a steno machine, you do not "type". Instead, they call it "writing". Some stenographers are more sensitive to this than others. Generally, you "type" on a keyboard, and "write" on a steno machine. Steno machines were traditionally called "stenotypes", but that usage has died out over time.
+-->
