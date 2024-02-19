@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Using_Anki_for_Learning_Stenography>
+
+<--
+
 1. [What is Anki](#what-is-anki)
 2. [Setting up Anki](#setting-up-anki)
 3. [Making your own deck](#making-your-own-deck)
@@ -176,3 +182,5 @@ extensions that add features to anki. To install them, go to Tools -> Add-ons
 - [Spectra Lexer](https://github.com/fourshade/spectra_lexer)
   - Analyzes strokes and generates stroke diagrams (click save). Useful for
     having stroke diagrams which explain the stroke.
+
+-->
