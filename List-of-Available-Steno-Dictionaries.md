@@ -1,4 +1,8 @@
+# The Plover Wiki has Moved!
 
+<https://plover.wiki/index.php/List_of_Available_Steno_Dictionaries>
+
+<!--
 Plover comes with a free 140,000 word steno dictionary. You can add other dictionaries to Plover, for foreign languages, specialist terminologies, special projects etc. 
 
 In addition to creating your own personal dictionaries, you can download free, open source steno dictionaries that have been developed by others. You'll find links to many of these below.
@@ -61,3 +65,4 @@ Stanley Sakai's repository on GitHub - [Stanley's Steno Dictionaries](https://gi
 ## Commercial stenography dictionaries
 
 Plover can also work with exported dictionaries from commercial stenography applications such as Eclipse, ProCAT and Case CATalyst. See [Dictionary format](https://github.com/openstenoproject/plover/wiki/Dictionary-Format) page for more information. 
+-->
