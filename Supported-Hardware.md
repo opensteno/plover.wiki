@@ -42,7 +42,7 @@ Various steno enthusiasts are making and selling machines designed for use with 
 
 Machines that are or will be available for purchase. As of right now, there are no hobbyist lever machines. Instead, most options opt for keyboard switches, such as Cherry-style (Gateron Clear@35g), Kailh Choc (gChoc at 20g), or Matias (Red at 40g).
 
-<!-- Let's try to keep it alphabetical -->
+Let's try to keep it alphabetical
 
 | Product Name | Manufacturer | About | Price |
 | - | - | ---- | - |
@@ -148,7 +148,7 @@ If you don't have a keyboard that's capable of NKRO, but still want to give Plov
 
 You can search for NKRO keyboards compatible with Plover by including "NKRO" or "anti-ghosting" in your search query. Make sure to check reviews before purchasing as some have been known to falsely advertise NKRO (although, this is a rare occurrence).
 
-<!-- Is this table even useful? I'm not sure if it is possible to find some of the cheap keyboards anymore (they always go out of production or change brand names etc). -->
+Is this table even useful? I'm not sure if it is possible to find some of the cheap keyboards anymore (they always go out of production or change brand names etc).
 
 The following machines have been confirmed by users to work with Plover after actually trying it:
 
