@@ -10,8 +10,6 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
 
 --------------------
 
-<!-- TOC -->
-
 - [Running in Debug Mode](#running-in-debug-mode)
 - [Issues](#issues)
   - [General](#general)
@@ -36,8 +34,6 @@ Also, please make sure to check the [Plover bug tracker](https://github.com/open
     - [Unrecognized keystrokes](#unrecognized-keystrokes-1)
     - [Linux dynamic keyboard layout switching is not working](#linux-dynamic-keyboard-layout-switching-is-not-working)
     - [Delayed/slow output when using gnome-shell and the keyboard machine](#delayedslow-output-when-using-gnome-shell-and-the-keyboard-machine)
-
-<!-- /TOC -->
 
 # Running in Debug Mode
 
