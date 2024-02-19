@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Updating_V3_Dictionaries>
+
+<!--
+
 # Upgrading V3 Dictionaries
 If you've installed Plover version 3 but have later switched to version 4, it is recommended you update the dictionaries to stay up to date with the current learning resources. Since Plover does not remove the dictionaries on uninstallation, it is necessary to do this manually.
 
@@ -58,3 +64,5 @@ The full path is equivalent to navigating to `/Users/<Username>/Library/Applicat
 > NOTE: this location will still work for later versions of Plover due to backwards compatibility, as long as there's no `plover.cfg` file in the latter location.
 #### dev9 and after:
     ~/.config/plover
+
+––>
