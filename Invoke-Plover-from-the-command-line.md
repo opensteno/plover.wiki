@@ -1,3 +1,8 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Invoke_Plover_from_the_Command_Line>
+
+<!--
 Sometimes (for instance, to [manually install plugins](https://github.com/openstenoproject/plover/wiki/Installing-Plugins#manually-installing-plugins)) you're required to run a command from the command-line.
 
 The method is specific for each operating systems and shells. (Powershell, Windows command shell, bash, zsh, etc.)
@@ -51,3 +56,4 @@ Ensure you are running Plover 4.x.
     ```
     plover.AppImage -s plover_plugins install plover-stenograph-usb
     ```
+-->
