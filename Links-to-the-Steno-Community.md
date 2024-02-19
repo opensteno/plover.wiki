@@ -1,3 +1,8 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/The_Steno_Community>
+
+<!--
 There are many places where you can meet the stenography community. As Plover, we are focused on the Open Steno Project's various outlets, but there are also classic closed steno resources online.
 
 ## Open Steno Project
@@ -16,3 +21,4 @@ There are many places where you can meet the stenography community. As Plover, w
 - Twitter: There isn't much steno activity on Twitter, but maybe this list and this hashtag will help you get started.
     + [Steno List](https://twitter.com/morinted/lists/steno)
     + [#stenolife](https://twitter.com/hashtag/stenolife?src=hash)
+-->
