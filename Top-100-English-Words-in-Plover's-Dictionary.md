@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Top_100_Words_in_Plover%27s_Dictionary>
+
+<!--
+
 # Top 100 Words in Plover's Dictionary
 
 What they are, and why they are stroked like that.
@@ -527,3 +533,5 @@ Go with the option you like most.
 ### 100. us
 
 `US`
+
+-->
