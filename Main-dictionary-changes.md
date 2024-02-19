@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Main_Dictionary_Changes>
+
+<!--
+
 # Main dictionary changes
 
 #### Notes on significant/breaking changes between releases
@@ -27,3 +33,5 @@ To suggest changes to the dictionary, please leave a comment on [issue #400](htt
 - `STEUBGS` is now "sticks", use `ST-BGS` for "statistics"
 - `SPEBGT` is "suspect", use `R-PT` for "respect".
 - New vocab: "m8", "vape", "sext", "dociousaliexpilisticfragicalirupes", "dayum", "covfefe", and many others.
+
+-->
