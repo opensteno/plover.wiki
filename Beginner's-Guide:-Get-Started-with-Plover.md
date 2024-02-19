@@ -1,3 +1,8 @@
+# This page has been moved 
+
+<https://plover.wiki/index.php/Beginner%27s_Guide>
+
+<!--
 This guide explains how to **get started with Plover**. Plover is free stenography software. All the learning resources listed below are free-of-charge.
 
 ## Overview
@@ -175,3 +180,4 @@ One alternative to Plover is Lapwing theory. It was created by a community membe
 **We recommend learning either Plover theory or Lapwing theory.**
 
 Other theories also exist, but either cost money, or are not supported by Plover. Ultimately, it does not matter which theory you choose when it comes to speed—it is always possible to add more memorization into the theory you've chosen to squeeze out more speed. Furthermore, we do not recommend spending money on a theory until you're certain you like stenography and see a clear reason to switch.
+-->
