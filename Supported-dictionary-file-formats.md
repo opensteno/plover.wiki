@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Dictionary_Format#Dictionary_File_Formats>
+
+<!--
+
 Plover is (or will be) able to import dictionaries from other steno programs. Here are some technical notes on each file format.
 
 Some formats (including those not listed here) may require installation of a dedicated plugin.
@@ -39,3 +45,5 @@ The stroke follows, as a sequence of four-byte unsigned integers. Each integer i
 Then the text follows, as ordinary ASCII text. Nothing is currently known about coding of text outside the ASCII range. Various non-ASCII characters crop up, apparently as control codes.
 
 Finally, there are zero to three padding bytes, in order to bring us up to a four-byte boundary.
+
+-->
