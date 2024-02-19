@@ -1,3 +1,8 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Plugins>
+
+<!--
 # Plugins Manager
 
 In Plover's main window under the `Tools` dropdown menu, select "Plugins Manager". Scroll down to find the plugin you want to install, select it, and click the "Install/Update" button.
@@ -51,3 +56,4 @@ If the plugin is only available in a git repo (replacing `https://github.com/use
 ```
 plover -s plover_plugins install git+https://github.com/user/plugin
 ```
+-->
