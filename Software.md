@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Software>
+
+<!--
+
 |  Name | Description | Last update | Windows | macOS | Linux | Web | Android | iOS |
 |  ------ | ------ | ------ | :------: | :------: | :------: | :------: | :------: | :------: |
 |  [Plover](http://opensteno.org/) | Desktop application that allows anyone to use stenography to write on their computer | [Nov 2017](https://github.com/openstenoproject/plover/releases) | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
@@ -16,3 +22,5 @@
 |  Fly |  |  |  |  |  |  |  |  |
 |  Steno Typer |  |  |  |  |  |  |  |  |
 |   | http://stenoknight.com/wiki/Practice |  |  |  |  |  |  |  |
+
+-->
