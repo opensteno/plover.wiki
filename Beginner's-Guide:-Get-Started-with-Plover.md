@@ -1,4 +1,4 @@
-# This page has been moved 
+# The Plover Wiki has Moved!
 
 <https://plover.wiki/index.php/Beginner%27s_Guide>
 
