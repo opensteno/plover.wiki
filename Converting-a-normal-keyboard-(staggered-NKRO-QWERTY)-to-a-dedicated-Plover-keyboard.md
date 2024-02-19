@@ -1,3 +1,8 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Converting_a_Normal_Keyboard_(staggered_NKRO_QWERTY)_to_a_Dedicated_Plover_Keyboard>
+
+<!--
 Performed on a LionCast Gaming Keyboard LK10
 
 ## Equipment
@@ -35,3 +40,4 @@ Performed on a LionCast Gaming Keyboard LK10
 1. Start practising with [Qwerty-steno](http://qwertysteno.com), and notice what's least comfortable
 1. For me, those were the bottom 4 keys. Pointy things that dug into my thumbs
 1. See if you can make them more comfortable with Blu Tac
+-->
