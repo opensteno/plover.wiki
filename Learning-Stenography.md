@@ -1,3 +1,8 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Learning_Stenography>
+
+<!--
 - [Suggested Learning Route](#suggested-learning-route)
 - [Textbooks](#textbooks)
 - [Glossary](#glossary)
@@ -259,3 +264,4 @@ Quick image and text references.
   - [Numbers](https://steno.sammdot.ca/plover-numbers.png)
   - [Fingerspelling](https://steno.sammdot.ca/plover-fingerspelling.png)
   - charts for popular dictionary systems (e.g. for symbols and phrasing) and other language theories also available on [Steno Explained](https://steno.sammdot.ca/explainers)
+-->
