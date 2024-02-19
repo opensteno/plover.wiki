@@ -1,3 +1,8 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Stentura_Protege_Setup_and_Usage_Instructions>
+
+<!--
 ## What you need
 
 1. Stentura Stenograph machine
@@ -94,3 +99,4 @@ It is a pretty simple task requiring soldering 6 wires to the I/O Expander board
 top of the steno mechanism, just under the cover that opens. There's a [video](https://youtu.be/ccxri4A-SbM) and an [Arduino sketch](https://github.com/balthamos/steno-arduino). There is a debouncing delay constant in the sketch that may need to be increased if your machine produces multiple outputs in plover for a single stroke. 
 
 Note: this relies on the electronics on the I/O Expander board still working -- it is a collection of shift register ICs and seems likely to work even if the main electronics board at the bottom of the machine is no longer working. It would be a bigger job to wire the Arduino directly to all 24 switches but it could be done if the I/O Expander electronics did not work. See [this thread](https://groups.google.com/forum/#!topic/ploversteno/l6LDaf855hg) for pictures of a rebuild using a Raspberry Pi that interacts directly with the switches.
+-->
