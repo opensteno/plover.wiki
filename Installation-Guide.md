@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Installation_Guide>
+
+<!--
+
 **Table of Contents**
 
 - [Install Plover on Windows](#install-plover-on-windows)
@@ -151,3 +157,5 @@ If you want to build from source (e.g. if you are a developer), follow the guide
 - [`plover/windows`](https://github.com/openstenoproject/plover/tree/master/windows)
 - [`plover/linux`](https://github.com/openstenoproject/plover/tree/master/linux)
 - [`plover/osx`](https://github.com/openstenoproject/plover/tree/master/osx)
+
+-->
