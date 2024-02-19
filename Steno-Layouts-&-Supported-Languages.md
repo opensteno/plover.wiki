@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Steno_Layouts_and_Supported_Languages>
+
+<!--
+
 A chorded system, or _system_ for short, is a set of rules for Plover that determines the keys, language rules, and default dictionaries in Plover. **System Plugins** allow Plover to support different machine types and languages other than English.
 
 The [American Ward Stone Ireland Stenotype](https://en.wikipedia.org/wiki/Stenotype) is the default layout in Plover, and what we teach and recommend by default. However, there are many different chorded systems worldwide and some of them have been implemented in Plover.
@@ -564,3 +570,5 @@ A layout that allows writing two "vowels" and two "consonants" per stroke. It us
 |                 | Author                                               | Language | Type         | Plugin   | Dictionary                                           | Notes |
 | --------------- | ---------------------------------------------------- | -------- | ------------ | -------- | ---------------------------------------------------- | ----- |
 | 🟢 **Especias** | [Lars Rune Præstmark](https://github.com/SeaLiteral) | Spanish  | Orthographic | Built-in | [Dictionary](https://github.com/SeaLiteral/especias) |
+
+-->
