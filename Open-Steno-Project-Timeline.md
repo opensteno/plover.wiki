@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Open_Steno_Project_Timeline>
+
+<!--
+
 The [Open Steno Project](https://www.opensteno.org) has a lot of different goals and projects, and sometimes it's hard to tell what happened when. This page aims to provide a summary of events with dates for anyone curious.
 
 ### September 2005 to March 2007 (18 months)
@@ -199,3 +205,5 @@ Nathan and Lenno from [Nolltronics](https://nolltronics.com/) releases the EcoSt
 > Plover
 
 Plover version 4.0.0 is released with major design and software upgrades from 3.0.0. Most Plover users were already using the weekly/continous pre-release versions of 4.0.0. But July 2021 marks the time when it was officially released as a stable version.
+
+-->
