@@ -1,9 +1,8 @@
 # The Plover Wiki has Moved!
 <https://plover.wiki/index.php/Built-in_Tools>
+
 <!--
 Plover has some useful tools that can show information while you're using it, or to make changes to its configuration or to the dictionaries. Here's a list of some of them. A list of tools you can turn on is shown in the toolbar at the top of Plover's main window.
-
-<!-- TODO: make formatting of button and checkbox names consistent. Right now, the long ones use quotes and the short ones use italics, but that may look a bit odd. -->
 
 ## Configure Plover
 
