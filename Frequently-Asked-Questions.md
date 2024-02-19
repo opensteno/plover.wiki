@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/FAQ>
+
+<!--
+
 **Table of Contents**
 
 - [Plover](#plover)
@@ -321,3 +327,4 @@ Yes! See the [stenotype machine section in supported hardware](https://github.co
 ### Can I use my dictionaries from another program?
 
 Yes, Plover supports the RTF/CRE format, which is exportable from just about any CAT software.
+-->
