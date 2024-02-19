@@ -32,7 +32,7 @@ DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE
 - [Laptops with NKRO](#laptops-with-nkro)
   - [Laptops that don't actually work with Plover](#laptops-that-dont-actually-work-with-plover)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+END doctoc generated TOC please keep comment here to allow auto update
 
 # Dedicated machines designed for use with Plover
 
