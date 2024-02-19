@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Supported_Hardware>
+
+<!--
+
 This page lists the machine known to work with Plover.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -291,3 +297,6 @@ After testing some of the laptops on the list above, they were found to not live
 | -------- | --------------- | ------- | ----- |
 | HP Omen [15](https://store.hp.com/us/en/pdp/omen-by-hp---15-ce051nr) and [17](https://store.hp.com/us/en/pdp/omen-by-hp---17-an053nr) | HP | "26-key rollover anti-ghosting" | Combination "YUHJ" on Qwerty only produces 3 letters |
 | [GF62](https://us.msi.com/Laptop/GF62-7th-Gen-GEFORCE-GTX-1050TI.html) and [GP72](https://us.msi.com/Laptop/GP72-Leopard-Pro-6th-Gen-GTX-960M) | MSI | "anti-ghosting for up to 45 keys" | 99% of chords were OK, certain combinations wouldn't work -- e.g. QWEAS blocked R. Keyboard also responded abnormally slow when writing chords. |
+
+
+-->
