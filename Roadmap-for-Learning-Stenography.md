@@ -1,3 +1,9 @@
+# The Plover Wiki has Moved!
+
+<https://plover.wiki/index.php/Roadmap_for_Learning_Stenography>
+
+<!--
+
 ## Early Intermediate Learners (60 - 80 WPM)
 
 **Vocab Building:**
@@ -22,3 +28,5 @@
 - User.json
     - Define useful briefs for my lexicon
     - Create Anki flashcards for briefs
+
+-->
